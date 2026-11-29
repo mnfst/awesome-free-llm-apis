@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:17:50.803Z",
+  "generatedAt": "2026-11-29T12:20:28.370Z",
   "summary": {
     "facts": 406,
     "sourced": 192,
@@ -2137,7 +2137,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 476,
+      "size": 475,
       "gone": [],
       "new": [
         "baidu/ernie-5.5-flash-preview:free",
@@ -2727,7 +2727,7 @@
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/glm-4.7-flash/index.md",
       "httpStatus": 200,
-      "chars": 9321,
+      "chars": 9317,
       "state": "OK",
       "error": null
     },
@@ -2818,14 +2818,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 623222,
+      "chars": 623311,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 70396,
+      "chars": 70400,
       "state": "OK",
       "error": null
     },
