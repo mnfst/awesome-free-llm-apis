@@ -53,6 +53,16 @@
 			<br>
 			<sub>The next-generation AI Gateway.</sub>
 		</td>
+		<td align="center" width="300">
+			<a href="https://codingpass.ai">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/codingpass-logo-dark.svg">
+					<img src="media/codingpass-logo-light.svg" width="180" alt="CodingPass">
+				</picture>
+			</a>
+			<br>
+			<sub>One subscription for every coding agent.</sub>
+		</td>
 	</tr>
 </table>
 
