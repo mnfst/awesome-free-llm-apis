@@ -37,7 +37,7 @@
 			<a href="https://okapi.bot/go/awesome-free-llm-apis">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/okapi-logo-dark.svg">
-					<img src="media/okapi-logo-light.svg" width="140" alt="Okapi">
+					<img src="media/okapi-logo-light.svg" width="180" alt="Okapi">
 				</picture>
 			</a>
 			<br>
