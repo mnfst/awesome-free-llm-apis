@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-30T12:23:04.367Z",
+  "generatedAt": "2026-12-01T12:20:56.860Z",
   "summary": {
     "facts": 406,
     "sourced": 192,
     "unsourced": 214,
-    "ok": 170,
+    "ok": 192,
     "quoteMissing": 0,
-    "pageError": 22,
+    "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
@@ -1819,7 +1819,7 @@
       "current": "Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible.",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1830,7 +1830,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1841,7 +1841,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1852,7 +1852,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1863,7 +1863,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1874,7 +1874,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1885,7 +1885,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1896,7 +1896,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1907,7 +1907,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1918,7 +1918,7 @@
       "current": "2 RPM (anonymous)",
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "quote": "2 requests per minute, per IP and per model",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1929,7 +1929,7 @@
       "current": "262K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 397B Quantization : fp8 Max. context : 262K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1940,7 +1940,7 @@
       "current": "131K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 70B Quantization : fp8 Max. context : 131K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1951,7 +1951,7 @@
       "current": "262K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 9.7B Quantization : int4 Max. context : 262K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1962,7 +1962,7 @@
       "current": "32K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 72B Quantization : fp8 Max. context : 32K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1973,7 +1973,7 @@
       "current": "128K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 24B Quantization : bf16 Max. context : 128K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1984,7 +1984,7 @@
       "current": "Text + Vision",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Qwen3.5-397B-A17B Function calling Reasoning Streaming Structured output Vision",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -1995,7 +1995,7 @@
       "current": "Text + Vision",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Qwen3.8-27B Function calling Reasoning Streaming Structured output Vision",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2006,7 +2006,7 @@
       "current": "Text + Vision",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Qwen3.6-27B Function calling Reasoning Streaming Structured output Vision",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2017,7 +2017,7 @@
       "current": "Text + Vision",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Qwen3.5-9B Function calling Reasoning Streaming Structured output Vision",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2028,7 +2028,7 @@
       "current": "Text + Vision",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Qwen2.5-VL-72B-Instruct Streaming Structured output Vision",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2072,7 +2072,7 @@
       "current": "131K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 117B Quantization : fp4 Max. context : 131K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2083,7 +2083,7 @@
       "current": "131K",
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "quote": "Parameters : 21B Quantization : fp4 Max. context : 131K",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2269,8 +2269,8 @@
       "where": [
         "OVHcloud AI Endpoints url"
       ],
-      "httpStatus": 307,
-      "state": "UNCHECKED",
+      "httpStatus": 200,
+      "state": "OK",
       "signal": false
     },
     {
@@ -2629,7 +2629,7 @@
     {
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite",
       "httpStatus": 200,
-      "chars": 13312,
+      "chars": 13404,
       "state": "OK",
       "error": null
     },
@@ -2797,7 +2797,7 @@
     {
       "url": "https://console.groq.com/docs/model/openai/gpt-oss-20b.md",
       "httpStatus": 200,
-      "chars": 4045,
+      "chars": 4044,
       "state": "OK",
       "error": null
     },
@@ -2818,14 +2818,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 620873,
+      "chars": 622734,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 73462,
+      "chars": 73466,
       "state": "OK",
       "error": null
     },
@@ -2846,7 +2846,7 @@
     {
       "url": "https://docs.api.nvidia.com/nim/docs/product",
       "httpStatus": 200,
-      "chars": 7987,
+      "chars": 8599,
       "state": "OK",
       "error": null
     },
@@ -2866,16 +2866,16 @@
     },
     {
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
-      "httpStatus": 307,
-      "chars": 0,
-      "state": "PAGE_ERROR",
+      "httpStatus": 200,
+      "chars": 125250,
+      "state": "OK",
       "error": null
     },
     {
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
-      "httpStatus": 307,
-      "chars": 0,
-      "state": "PAGE_ERROR",
+      "httpStatus": 200,
+      "chars": 43984,
+      "state": "OK",
       "error": null
     },
     {
