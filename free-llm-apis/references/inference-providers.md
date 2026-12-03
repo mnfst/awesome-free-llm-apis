@@ -226,17 +226,18 @@ curl -s https://api.groq.com/openai/v1/chat/completions \
 
 ## Kado 🇺🇸
 
-Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, no selling/sharing of data.
+Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, user data is never sold.
 
 **Get a key:** https://kado.so
 
-**OpenAI-compatible base URL:** `https://kado.so/v1`
+**OpenAI-compatible base URL:** `https://api.kado.so/v1`
 
 ### Models
 
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
-| `kado/auto` | 128K | Text | Per-user scaling limits |
+| `kado` | 128K | Text | Per-user scaling limits |
+| `kado-overflow` | 128K | Text | Per-user scaling limits |
 
 ### Environment variable
 
@@ -252,11 +253,11 @@ from openai import OpenAI
 
 client = OpenAI(
     api_key=os.environ["KADO_API_KEY"],
-    base_url="https://kado.so/v1",
+    base_url="https://api.kado.so/v1",
 )
 
 response = client.chat.completions.create(
-    model="kado/auto",
+    model="kado",
     messages=[{"role": "user", "content": "Say hello in one sentence."}],
 )
 print(response.choices[0].message.content)
@@ -265,10 +266,10 @@ print(response.choices[0].message.content)
 ### Quick test
 
 ```bash
-curl -s https://kado.so/v1/chat/completions \
+curl -s https://api.kado.so/v1/chat/completions \
   -H "Authorization: Bearer $KADO_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model": "kado/auto", "messages": [{"role": "user", "content": "Say hello"}]}'
+  -d '{"model": "kado", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
 
 ---

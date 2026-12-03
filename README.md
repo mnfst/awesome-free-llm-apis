@@ -208,13 +208,14 @@ Base URL: `https://api.groq.com/openai/v1`
 
 ### [Kado](https://kado.so) 🇺🇸
 
-Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, no selling/sharing of data.
+Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, user data is never sold.
 
-Base URL: `https://kado.so/v1`
+Base URL: `https://api.kado.so/v1`
 
-| Model Name | Context | Max Output | Modality | Rate Limit              |
-| ---------- | ------- | ---------- | -------- | ----------------------- |
-| kado       | 128K    | —          | Text     | Per-user scaling limits |
+| Model Name    | Context | Max Output | Modality | Rate Limit              |
+| ------------- | ------- | ---------- | -------- | ----------------------- |
+| kado          | 128K    | —          | Text     | Per-user scaling limits |
+| kado-overflow | 128K    | —          | Text     | Per-user scaling limits |
 
 ### [Kilo Code](https://app.kilo.ai/profile) 🇺🇸
 
