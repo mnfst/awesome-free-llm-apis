@@ -644,14 +644,6 @@
           "rateLimit": "20 RPM, 50 RPD"
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "name": "recursive/flint-v1.0:free",
-          "context": "262K",
-          "maxOutput": "235K",
-          "modality": "Text",
-          "rateLimit": "20 RPM, 50 RPD"
-        },
-        {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
           "context": "1M",
