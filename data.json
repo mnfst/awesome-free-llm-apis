@@ -450,6 +450,26 @@
       ]
     },
     {
+      "name": "Kado",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://kado.so",
+      "baseUrl": "https://kado.so/v1",
+      "description": "Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, no selling/sharing of data.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "kado/auto",
+          "name": "kado",
+          "context": "128K",
+          "maxOutput": "—",
+          "modality": "Text",
+          "rateLimit": "Per-user scaling limits"
+        }
+      ]
+    },
+    {
       "name": "Kilo Code",
       "category": "inference_provider",
       "country": "US",

@@ -206,6 +206,16 @@ Base URL: `https://api.groq.com/openai/v1`
 | `openai/gpt-oss-20b`  | 131K    | 65K        | Text         | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | `qwen/qwen3.8-27b`    | 131K    | 16K        | Text + Image | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 
+### [Kado](https://kado.so) 🇺🇸
+
+Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, no selling/sharing of data.
+
+Base URL: `https://kado.so/v1`
+
+| Model Name | Context | Max Output | Modality | Rate Limit              |
+| ---------- | ------- | ---------- | -------- | ----------------------- |
+| kado       | 128K    | —          | Text     | Per-user scaling limits |
+
 ### [Kilo Code](https://app.kilo.ai/profile) 🇺🇸
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool. [^5]
