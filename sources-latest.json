@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-03T12:22:29.534Z",
+  "generatedAt": "2026-12-04T12:26:08.762Z",
   "summary": {
     "facts": 406,
     "sourced": 192,
     "unsourced": 214,
-    "ok": 188,
-    "quoteMissing": 1,
-    "pageError": 3,
+    "ok": 190,
+    "quoteMissing": 2,
+    "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
-    "signals": 1,
+    "signals": 2,
     "modelsGone": 1,
     "modelsNew": 6,
     "links": 46,
@@ -2039,7 +2039,7 @@
       "current": "Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid.",
       "url": "https://siliconflow.cn/pricing",
       "quote": "Hunyuan-MT-7B tencent/Hunyuan-MT-7B 免费 免费",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2050,7 +2050,7 @@
       "current": "yes",
       "url": "https://siliconflow.cn/pricing",
       "quote": "Hunyuan-MT-7B tencent/Hunyuan-MT-7B 免费 免费",
-      "state": "PAGE_ERROR",
+      "state": "OK",
       "signal": false
     },
     {
@@ -2061,8 +2061,8 @@
       "current": "yes",
       "url": "https://siliconflow.cn/pricing",
       "quote": "Xing4.0-29B XingChenAGI/Xing4.0-29B 免费 免费",
-      "state": "PAGE_ERROR",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "OVHcloud AI Endpoints",
@@ -2137,7 +2137,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 468,
+      "size": 469,
       "gone": [
         "recursive/flint-v1.0:free"
       ],
@@ -2427,8 +2427,8 @@
       "where": [
         "footnote 9"
       ],
-      "httpStatus": 0,
-      "state": "UNCHECKED",
+      "httpStatus": 200,
+      "state": "OK",
       "signal": false
     },
     {
@@ -2613,7 +2613,7 @@
     {
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
       "httpStatus": 200,
-      "chars": 7886,
+      "chars": 8258,
       "state": "OK",
       "error": null
     },
@@ -2704,42 +2704,42 @@
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/llama-3.3-70b-instruct-fp8-fast/index.md",
       "httpStatus": 200,
-      "chars": 10629,
+      "chars": 10754,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/llama-4-scout-17b-16e-instruct/index.md",
       "httpStatus": 200,
-      "chars": 11081,
+      "chars": 11206,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/gpt-oss-120b/index.md",
       "httpStatus": 200,
-      "chars": 10194,
+      "chars": 10323,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/gemma-4-26b-a4b-it/index.md",
       "httpStatus": 200,
-      "chars": 12850,
+      "chars": 12979,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/glm-4.7-flash/index.md",
       "httpStatus": 200,
-      "chars": 9321,
+      "chars": 9433,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://developers.cloudflare.com/workers-ai/models/mistral-small-3.1-24b-instruct/index.md",
       "httpStatus": 200,
-      "chars": 8913,
+      "chars": 9038,
       "state": "OK",
       "error": null
     },
@@ -2823,14 +2823,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 627583,
+      "chars": 628875,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 75787,
+      "chars": 77321,
       "state": "OK",
       "error": null
     },
@@ -2865,7 +2865,7 @@
     {
       "url": "https://openrouter.ai/docs/api-reference/limits.md",
       "httpStatus": 200,
-      "chars": 25312,
+      "chars": 25640,
       "state": "OK",
       "error": null
     },
@@ -2885,9 +2885,9 @@
     },
     {
       "url": "https://siliconflow.cn/pricing",
-      "httpStatus": 0,
-      "chars": 0,
-      "state": "PAGE_ERROR",
+      "httpStatus": 200,
+      "chars": 4425,
+      "state": "OK",
       "error": null
     },
     {
