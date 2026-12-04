@@ -18,16 +18,32 @@
 
 <hr>
 
+<p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>
+
 <h3 align="center">Gold sponsors</h3>
 
-<p align="center">
-	<a href="https://opencollective.com/awesome-free-llm-apis">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
-			<img src="media/sponsor-slot-light.svg" width="280" alt="Your logo here">
-		</picture>
-	</a>
-</p>
+<table align="center">
+	<tr>
+		<td align="center" width="400">
+			<a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/byteful-logo.svg">
+					<img src="media/byteful-logo.svg" width="224" alt="Byteful">
+				</picture>
+			</a>
+			<br>
+			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.</sub>
+		</td>
+		<td align="center" width="400">
+			<a href="https://opencollective.com/awesome-free-llm-apis">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
+					<img src="media/sponsor-slot-light.svg" width="224" alt="Your logo here">
+				</picture>
+			</a>
+		</td>
+	</tr>
+</table>
 
 <h3 align="center">Sponsors</h3>
 
@@ -40,8 +56,6 @@
 					<img src="media/okapi-logo-light.svg" width="180" alt="Okapi">
 				</picture>
 			</a>
-			<br>
-			<sub>Free API watcher. No more breaking changes.</sub>
 		</td>
 		<td align="center" width="300">
 			<a href="https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing">
@@ -50,8 +64,6 @@
 					<img src="media/weflayr-logo-light.svg" width="180" alt="Weflayr">
 				</picture>
 			</a>
-			<br>
-			<sub>The next-generation AI Gateway.</sub>
 		</td>
 		<td align="center" width="300">
 			<a href="https://codingpass.ai">
@@ -60,8 +72,6 @@
 					<img src="media/codingpass-logo-light.svg" width="180" alt="CodingPass">
 				</picture>
 			</a>
-			<br>
-			<sub>One subscription for every coding agent.</sub>
 		</td>
 	</tr>
 </table>
