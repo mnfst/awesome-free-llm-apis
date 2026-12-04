@@ -76,7 +76,7 @@
 	</tr>
 </table>
 
-<p align="center"><sub>250,000+ views a month from developers · <a href="https://opencollective.com/awesome-free-llm-apis">Become a sponsor</a></sub></p>
+<p align="center"><sub>200,000 views a month from developers · <a href="https://opencollective.com/awesome-free-llm-apis">Become a sponsor</a></sub></p>
 
 <hr>
 
