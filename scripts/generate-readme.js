@@ -16,9 +16,9 @@ const MONTHLY_VIEWS = '250,000+';
 const SPONSORS = [
 	{name: 'Byteful', url: 'https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship', tier: 'gold', until: '2027-06-04', tagline: 'Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.', logoLight: 'media/byteful-logo.svg', logoDark: 'media/byteful-logo.svg'},
 	{name: 'Handsontable', url: 'https://handsontable.com', tier: 'gold', tagline: 'A JavaScript data grid that feels like a spreadsheet.<br>For React, Angular, and Vue.', logoLight: 'media/handsontable-logo-light.svg', logoDark: 'media/handsontable-logo-dark.svg'},
-	{name: 'Okapi', url: 'https://okapi.bot/go/awesome-free-llm-apis', tier: 'sponsor', tagline: 'Free API watcher. No more breaking changes.', logoLight: 'media/okapi-logo-light.svg', logoDark: 'media/okapi-logo-dark.svg'},
-	{name: 'Weflayr', url: 'https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing', tier: 'sponsor', tagline: 'The next-generation AI Gateway.', logoLight: 'media/weflayr-logo-light.svg', logoDark: 'media/weflayr-logo-dark.svg'},
-	{name: 'CodingPass', url: 'https://codingpass.ai', tier: 'sponsor', tagline: 'One subscription for every coding agent.', logoLight: 'media/codingpass-logo-light.svg', logoDark: 'media/codingpass-logo-dark.svg'},
+	{name: 'Okapi', url: 'https://okapi.bot/go/awesome-free-llm-apis', tier: 'sponsor', logoLight: 'media/okapi-logo-light.svg', logoDark: 'media/okapi-logo-dark.svg'},
+	{name: 'Weflayr', url: 'https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing', tier: 'sponsor', logoLight: 'media/weflayr-logo-light.svg', logoDark: 'media/weflayr-logo-dark.svg'},
+	{name: 'CodingPass', url: 'https://codingpass.ai', tier: 'sponsor', logoLight: 'media/codingpass-logo-light.svg', logoDark: 'media/codingpass-logo-dark.svg'},
 ];
 
 // Logo boxes: 224x62 for gold, 180x50 for sponsors.
