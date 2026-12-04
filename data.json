@@ -840,6 +840,58 @@
           "rateLimit": "—"
         }
       ]
+    },
+    {
+      "name": "NovAI",
+      "category": "inference_provider",
+      "country": "CN",
+      "flag": "🇨🇳",
+      "url": "https://aiapi-pro.com/register",
+      "baseUrl": "https://aiapi-pro.com/v1",
+      "description": "Permanent free tier. No credit card, deposit or phone number required. 10 free-model calls/day and 5 RPM, resetting at 00:00 UTC+8. Five free models are the providers' own production Flash tiers on official endpoints; the remaining catalogue is paid. Free video generation is capped at 5/day separately.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "glm-4.7-flash",
+          "name": "glm-4.7-flash",
+          "context": "202K",
+          "maxOutput": "—",
+          "modality": "Text",
+          "rateLimit": "10 calls/day, 5 RPM"
+        },
+        {
+          "id": "glm-4.1v-thinking-flash",
+          "name": "glm-4.1v-thinking-flash",
+          "context": "128K",
+          "maxOutput": "—",
+          "modality": "Text (reasoning)",
+          "rateLimit": "10 calls/day, 5 RPM"
+        },
+        {
+          "id": "glm-4.6v-flash",
+          "name": "glm-4.6v-flash",
+          "context": "—",
+          "maxOutput": "—",
+          "modality": "Text + vision",
+          "rateLimit": "10 calls/day, 5 RPM"
+        },
+        {
+          "id": "cogview-3-flash",
+          "name": "cogview-3-flash",
+          "context": "—",
+          "maxOutput": "—",
+          "modality": "Image generation",
+          "rateLimit": "10 calls/day, 5 RPM"
+        },
+        {
+          "id": "cogvideox-flash",
+          "name": "cogvideox-flash",
+          "context": "—",
+          "maxOutput": "—",
+          "modality": "Video generation",
+          "rateLimit": "5 generations/day"
+        }
+      ]
     }
   ],
   "footnotes": [
