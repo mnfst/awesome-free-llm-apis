@@ -1,0 +1,18 @@
+{
+	"byteful": {
+		"kind": "sponsor",
+		"url": "https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship"
+	},
+	"okapi": {
+		"kind": "sponsor",
+		"url": "https://okapi.bot/go/awesome-free-llm-apis"
+	},
+	"weflayr": {
+		"kind": "sponsor",
+		"url": "https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing"
+	},
+	"codingpass": {
+		"kind": "sponsor",
+		"url": "https://codingpass.ai"
+	}
+}

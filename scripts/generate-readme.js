@@ -12,6 +12,10 @@ const SPONSORS_PAGE = 'https://opencollective.com/awesome-free-llm-apis';
 // GitHub traffic stats only cover 14 days: refresh this figure once a month.
 const MONTHLY_VIEWS = '250,000+';
 
+// Sponsor links go through go.manifest.build, which counts the click and then
+// redirects to `url`. The list of redirects is written to links.json.
+const CLICK_COUNTER = 'https://go.manifest.build';
+
 // `until` is the last day of the paid term: remove the entry after that date.
 const SPONSORS = [
 	{name: 'Byteful', url: 'https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship', tier: 'gold', until: '2027-06-04', tagline: 'Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.', logoLight: 'media/byteful-logo.svg', logoDark: 'media/byteful-logo.svg'},
@@ -32,8 +36,12 @@ const GOLD_SLOT = {
 	logoDark: 'media/sponsor-slot-dark.svg',
 };
 
-function sponsorLogo({name, url, logoLight, logoDark}, width) {
-	return `\t<a href="${url}">
+const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+function sponsorLogo({name, url, logoLight, logoDark, tier}, width) {
+	// The open slot has no tier: it links straight to the sponsors page.
+	const href = tier ? `${CLICK_COUNTER}/${slug(name)}` : url;
+	return `\t<a href="${href}">
 \t\t<picture>
 \t\t\t<source media="(prefers-color-scheme: dark)" srcset="${logoDark}">
 \t\t\t<img src="${logoLight}" width="${width}" alt="${name}">
@@ -206,4 +214,7 @@ const parts = [
 
 const output = parts.join('\n');
 fs.writeFileSync(path.join(ROOT, 'README.md'), output);
+
+const links = Object.fromEntries(SPONSORS.map(s => [slug(s.name), {kind: 'sponsor', url: s.url}]));
+fs.writeFileSync(path.join(ROOT, 'links.json'), JSON.stringify(links, null, '\t') + '\n');
 console.log('README.md generated successfully.');

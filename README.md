@@ -25,7 +25,7 @@
 <table align="center">
 	<tr>
 		<td align="center" width="400">
-			<a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship">
+			<a href="https://go.manifest.build/byteful">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/byteful-logo.svg">
 					<img src="media/byteful-logo.svg" width="224" alt="Byteful">
@@ -50,7 +50,7 @@
 <table align="center">
 	<tr>
 		<td align="center" width="300">
-			<a href="https://okapi.bot/go/awesome-free-llm-apis">
+			<a href="https://go.manifest.build/okapi">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/okapi-logo-dark.svg">
 					<img src="media/okapi-logo-light.svg" width="180" alt="Okapi">
@@ -58,7 +58,7 @@
 			</a>
 		</td>
 		<td align="center" width="300">
-			<a href="https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing">
+			<a href="https://go.manifest.build/weflayr">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/weflayr-logo-dark.svg">
 					<img src="media/weflayr-logo-light.svg" width="180" alt="Weflayr">
@@ -66,7 +66,7 @@
 			</a>
 		</td>
 		<td align="center" width="300">
-			<a href="https://codingpass.ai">
+			<a href="https://go.manifest.build/codingpass">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/codingpass-logo-dark.svg">
 					<img src="media/codingpass-logo-light.svg" width="180" alt="CodingPass">
