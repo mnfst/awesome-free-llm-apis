@@ -10,7 +10,7 @@ const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data.json'), 'utf8'));
 
 const SPONSORS_PAGE = 'https://opencollective.com/awesome-free-llm-apis';
 // GitHub traffic stats only cover 14 days: refresh this figure once a month.
-const MONTHLY_VIEWS = '250,000+';
+const MONTHLY_VIEWS = '200,000';
 
 // Sponsor links go through go.manifest.build, which counts the click and then
 // redirects to `url`. The list of redirects is written to links.json.
