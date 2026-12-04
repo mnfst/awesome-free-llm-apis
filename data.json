@@ -188,14 +188,6 @@
           "rateLimit": "—"
         },
         {
-          "id": "gemini-2.5-flash",
-          "name": "Gemini 2.5 Flash",
-          "context": "1M",
-          "maxOutput": "65K",
-          "modality": "Text + Image + Audio + Video",
-          "rateLimit": "—"
-        },
-        {
           "id": "gemini-2.5-flash-lite",
           "name": "Gemini 2.5 Flash-Lite",
           "context": "1M",
@@ -652,14 +644,6 @@
           "rateLimit": "20 RPM, 50 RPD"
         },
         {
-          "id": "recursive/flint-v1.0:free",
-          "name": "recursive/flint-v1.0:free",
-          "context": "262K",
-          "maxOutput": "235K",
-          "modality": "Text",
-          "rateLimit": "20 RPM, 50 RPD"
-        },
-        {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
           "context": "1M",
@@ -826,14 +810,6 @@
         {
           "id": "tencent/Hunyuan-MT-7B",
           "name": "tencent/Hunyuan-MT-7B",
-          "context": "—",
-          "maxOutput": "—",
-          "modality": "Text",
-          "rateLimit": "—"
-        },
-        {
-          "id": "XingChenAGI/Xing4.0-29B",
-          "name": "XingChenAGI/Xing4.0-29B",
           "context": "—",
           "maxOutput": "—",
           "modality": "Text",
