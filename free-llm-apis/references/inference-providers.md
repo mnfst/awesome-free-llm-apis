@@ -224,56 +224,6 @@ curl -s https://api.groq.com/openai/v1/chat/completions \
 
 ---
 
-## Kado 🇺🇸
-
-Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, user data is never sold.
-
-**Get a key:** https://kado.so
-
-**OpenAI-compatible base URL:** `https://api.kado.so/v1`
-
-### Models
-
-| Model ID | Context | Modality | Rate limit |
-| --- | --- | --- | --- |
-| `kado` | 128K | Text | Per-user scaling limits |
-| `kado-overflow` | 128K | Text | Per-user scaling limits |
-
-### Environment variable
-
-```bash
-export KADO_API_KEY="your-key-here"
-```
-
-### Usage example
-
-```python
-import os
-from openai import OpenAI
-
-client = OpenAI(
-    api_key=os.environ["KADO_API_KEY"],
-    base_url="https://api.kado.so/v1",
-)
-
-response = client.chat.completions.create(
-    model="kado",
-    messages=[{"role": "user", "content": "Say hello in one sentence."}],
-)
-print(response.choices[0].message.content)
-```
-
-### Quick test
-
-```bash
-curl -s https://api.kado.so/v1/chat/completions \
-  -H "Authorization: Bearer $KADO_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"model": "kado", "messages": [{"role": "user", "content": "Say hello"}]}'
-```
-
----
-
 ## Kilo Code 🇺🇸
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool.
