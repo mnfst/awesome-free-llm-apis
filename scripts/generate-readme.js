@@ -13,7 +13,7 @@ const SPONSORS_PAGE = 'https://opencollective.com/awesome-free-llm-apis';
 const MONTHLY_VIEWS = '200,000';
 
 // Sponsor links go through go.manifest.build, which counts the click and then
-// redirects to `url`. The list of redirects is written to links.json.
+// redirects to `url`. links.json lists every redirect, providers included.
 const CLICK_COUNTER = 'https://go.manifest.build';
 
 // `until` is the last day of the paid term: remove the entry after that date.
@@ -215,6 +215,14 @@ const parts = [
 const output = parts.join('\n');
 fs.writeFileSync(path.join(ROOT, 'README.md'), output);
 
-const links = Object.fromEntries(SPONSORS.map(s => [slug(s.name), {kind: 'sponsor', url: s.url}]));
+const links = {};
+const addLink = (name, kind, url) => {
+	if (links[slug(name)]) {
+		throw new Error(`Two links share the name "${slug(name)}": rename one of them.`);
+	}
+	links[slug(name)] = {kind, url};
+};
+SPONSORS.forEach(s => addLink(s.name, 'sponsor', s.url));
+data.providers.forEach(p => addLink(p.name, 'provider', p.url));
 fs.writeFileSync(path.join(ROOT, 'links.json'), JSON.stringify(links, null, '\t') + '\n');
 console.log('README.md generated successfully.');
