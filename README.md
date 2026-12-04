@@ -90,7 +90,7 @@
 
 APIs run by the companies that train or fine-tune the models themselves.
 
-### [Aion Labs](https://www.aionlabs.ai/app/api-keys/) 🇮🇱
+### [Aion Labs](https://go.manifest.build/aion-labs) 🇮🇱
 
 Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.
 
@@ -103,7 +103,7 @@ Base URL: `https://api.aionlabs.ai/v1`
 | `aion-labs/aion-3.0`             | 128K    | 32K        | Text (reasoning) | 15 RPM, 20K TPD |
 | `aion-labs/aion-3.0-mini`        | 128K    | 32K        | Text (reasoning) | 15 RPM, 20K TPD |
 
-### [Cohere](https://dashboard.cohere.com/api-keys) 🇨🇦
+### [Cohere](https://go.manifest.build/cohere) 🇨🇦
 
 Free "Trial" API key, no credit card. 1,000 API calls/month. Non-commercial use only.
 
@@ -125,7 +125,7 @@ OpenAI-compatible base URL: `https://api.cohere.ai/compatibility/v1`
 | Aya Expanse 32B     | 128K    | 4K         | Text             | 20 RPM     |
 | Aya Vision 32B      | 16K     | 4K         | Text + Image     | 20 RPM     |
 
-### [Google Gemini](https://aistudio.google.com/app/apikey) 🇺🇸
+### [Google Gemini](https://go.manifest.build/google-gemini) 🇺🇸
 
 Free tier, no credit card. Free-tier prompts may be used by Google to improve products. [^1]
 
@@ -144,7 +144,7 @@ OpenAI-compatible base URL: `https://generativelanguage.googleapis.com/v1beta/op
 | Gemma 4 31B           | 256K    | 32K        | Text + Image                 | —          |
 | Gemma 4 26B A4B       | 256K    | 32K        | Text + Image                 | —          |
 
-### [Z AI (Zhipu AI)](https://open.bigmodel.cn/usercenter/apikeys) 🇨🇳
+### [Z AI (Zhipu AI)](https://go.manifest.build/z-ai-zhipu-ai) 🇨🇳
 
 Permanent free models, no credit card required. [^12]
 
@@ -160,7 +160,7 @@ Base URL: `https://open.bigmodel.cn/api/paas/v4`
 
 Third-party platforms that host open-weight models from various sources.
 
-### [AxForge](https://console.axforge.ai/) 🇮🇪
+### [AxForge](https://go.manifest.build/axforge) 🇮🇪
 
 Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]
 
@@ -173,7 +173,7 @@ Base URL: `https://api.axforge.ai/v1`
 | glm-5.3-flash      | 500K    | 64K        | Text + Vision | 3M tokens/30 days (shared) |
 | mimo-v2.6-flash    | 262K    | 64K        | Text + Vision | 3M tokens/30 days (shared) |
 
-### [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) 🇺🇸
+### [Cloudflare Workers AI](https://go.manifest.build/cloudflare-workers-ai) 🇺🇸
 
 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. [^11]
 
@@ -191,7 +191,7 @@ OpenAI-compatible base URL: `https://api.cloudflare.com/client/v4/accounts/{acco
 | `@cf/mistralai/mistral-small-3.1-24b-instruct` | 128K    | Shared w/ context | Text + Vision                  | 10K neurons/day (shared) |
 | + 55 more models                               | Varies  | Varies            | Text, Image, Audio, Embeddings | 10K neurons/day (shared) |
 
-### [Gonka Broker](https://app.gonkabroker.com/signup) 🇺🇸
+### [Gonka Broker](https://go.manifest.build/gonka-broker) 🇺🇸
 
 Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models. [^14]
 
@@ -204,7 +204,7 @@ Base URL: `https://proxy.gonkabroker.com/v1`
 | `zai-org/GLM-5.3-Flash`              | 400K    | 16K        | Text (reasoning) | ~1M tokens/month (shared, varies by model) |
 | `BAAI/bge-m3`                        | 8K      | —          | Embeddings       | ~1M tokens/month (shared, varies by model) |
 
-### [Groq](https://console.groq.com/keys) 🇺🇸
+### [Groq](https://go.manifest.build/groq) 🇺🇸
 
 Free tier, no credit card. Ultra-fast LPU inference. [^2]
 
@@ -216,7 +216,7 @@ Base URL: `https://api.groq.com/openai/v1`
 | `openai/gpt-oss-20b`  | 131K    | 65K        | Text         | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | `qwen/qwen3.8-27b`    | 131K    | 16K        | Text + Image | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 
-### [Kilo Code](https://app.kilo.ai/profile) 🇺🇸
+### [Kilo Code](https://go.manifest.build/kilo-code) 🇺🇸
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool. [^5]
 
@@ -232,7 +232,7 @@ Base URL: `https://api.kilo.ai/api/gateway`
 | `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Multimodal  | 200 req/hr |
 | `stealth/glyph-cluster`                              | 256K    | 256K       | Text (code) | 200 req/hr |
 
-### [LLM7.io](https://token.llm7.io) 🇬🇧
+### [LLM7.io](https://go.manifest.build/llm7-io) 🇬🇧
 
 API gateway whose `turbo` models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice. [^10]
 
@@ -243,7 +243,7 @@ Base URL: `https://api.llm7.io/v1`
 | `gpt-oss:20b`    | 128K    | —          | Text     | Not published |
 | codestral-latest | 32K     | —          | Text     | Not published |
 
-### [ModelScope](https://modelscope.cn/my/myaccesstoken) 🇨🇳
+### [ModelScope](https://go.manifest.build/modelscope) 🇨🇳
 
 Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification. [^6]
 
@@ -255,7 +255,7 @@ Base URL: `https://api-inference.modelscope.cn/v1`
 | `Qwen/Qwen3.5-27B`             | 256K    | —          | Text      | 2,000 RPD total; <=500 RPD/model (dynamic) |
 | + API-Inference-enabled models | Varies  | Varies     | LLM, MLLM | Dynamic quotas + dynamic concurrency       |
 
-### [NVIDIA NIM](https://build.nvidia.com/explore/discover) 🇺🇸
+### [NVIDIA NIM](https://go.manifest.build/nvidia-nim) 🇺🇸
 
 Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model. [^15]
 
@@ -266,7 +266,7 @@ Base URL: `https://integrate.api.nvidia.com/v1`
 | `nvidia/nemotron-3-ultra-550b-a55b` | 1M      | 262K       | Text                                   | —          |
 | + 92 more models                    | Varies  | Varies     | Text, Image, Video, Speech, Embeddings | —          |
 
-### [OpenRouter](https://openrouter.ai/keys) 🇺🇸
+### [OpenRouter](https://go.manifest.build/openrouter) 🇺🇸
 
 17 free models (marked with `:free` suffix). OpenAI SDK-compatible. [^4]
 
@@ -282,7 +282,7 @@ Base URL: `https://openrouter.ai/api/v1`
 | `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Text + Image + Video         | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K    | 65K        | Text + Image + Audio + Video | 20 RPM, 50 RPD |
 
-### [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) 🇫🇷
+### [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) 🇫🇷
 
 Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible. [^7]
 
@@ -300,7 +300,7 @@ Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1`
 | Qwen2.5-VL-72B-Instruct        | 32K     | ~8K        | Text + Vision | 2 RPM (anonymous) |
 | Mistral-Small-3.2-24B-Instruct | 128K    | ~4K        | Text + Vision | 2 RPM (anonymous) |
 
-### [Runcrate](https://www.runcrate.ai/dashboard/api-keys) 🇺🇸
+### [Runcrate](https://go.manifest.build/runcrate) 🇺🇸
 
 Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One allowance per GitHub account at least 30 days old, limited per week (resets every Monday). [^17]
 
@@ -314,7 +314,7 @@ Base URL: `https://api.runcrate.ai/v1`
 | `Qwen/Qwen3.8-Flash`              | 1M      | 1M         | Text (reasoning) | Weekly allowance (shared) |
 | `openai/gpt-oss-120b`             | 131K    | ~118K      | Text (reasoning) | Weekly allowance (shared) |
 
-### [SiliconFlow](https://cloud.siliconflow.cn/account/ak) 🇨🇳
+### [SiliconFlow](https://go.manifest.build/siliconflow) 🇨🇳
 
 Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid. [^9]
 
