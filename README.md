@@ -18,16 +18,32 @@
 
 <hr>
 
+<p align="center"><sub>This list stays free and up to date thanks to these wonderful sponsors.</sub></p>
+
 <h3 align="center">Gold sponsors</h3>
 
-<p align="center">
-	<a href="https://opencollective.com/awesome-free-llm-apis">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
-			<img src="media/sponsor-slot-light.svg" width="280" alt="Your logo here">
-		</picture>
-	</a>
-</p>
+<table align="center">
+	<tr>
+		<td align="center" width="400">
+			<a href="https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/byteful-logo.svg">
+					<img src="media/byteful-logo.svg" width="224" alt="Byteful">
+				</picture>
+			</a>
+			<br>
+			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.</sub>
+		</td>
+		<td align="center" width="400">
+			<a href="https://opencollective.com/awesome-free-llm-apis">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
+					<img src="media/sponsor-slot-light.svg" width="224" alt="Your logo here">
+				</picture>
+			</a>
+		</td>
+	</tr>
+</table>
 
 <h3 align="center">Sponsors</h3>
 

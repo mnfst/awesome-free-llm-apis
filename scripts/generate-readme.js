@@ -12,13 +12,25 @@ const SPONSORS_PAGE = 'https://opencollective.com/awesome-free-llm-apis';
 // GitHub traffic stats only cover 14 days: refresh this figure once a month.
 const MONTHLY_VIEWS = '250,000+';
 
+// `until` is the last day of the paid term: remove the entry after that date.
 const SPONSORS = [
+	{name: 'Byteful', url: 'https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship', tier: 'gold', until: '2027-06-04', tagline: 'Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.', logoLight: 'media/byteful-logo.svg', logoDark: 'media/byteful-logo.svg'},
 	{name: 'Okapi', url: 'https://okapi.bot/go/awesome-free-llm-apis', tier: 'sponsor', tagline: 'Free API watcher. No more breaking changes.', logoLight: 'media/okapi-logo-light.svg', logoDark: 'media/okapi-logo-dark.svg'},
 	{name: 'Weflayr', url: 'https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing', tier: 'sponsor', tagline: 'The next-generation AI Gateway.', logoLight: 'media/weflayr-logo-light.svg', logoDark: 'media/weflayr-logo-dark.svg'},
 	{name: 'CodingPass', url: 'https://codingpass.ai', tier: 'sponsor', tagline: 'One subscription for every coding agent.', logoLight: 'media/codingpass-logo-light.svg', logoDark: 'media/codingpass-logo-dark.svg'},
 ];
 
-const LOGO_WIDTH = {gold: 280, sponsor: 180};
+// Logo boxes: 224x62 for gold, 180x50 for sponsors.
+const LOGO_WIDTH = {gold: 224, sponsor: 180};
+const CELL_WIDTH = {gold: 400, sponsor: 300};
+
+// The open gold slot always sits next to the gold sponsors.
+const GOLD_SLOT = {
+	name: 'Your logo here',
+	url: SPONSORS_PAGE,
+	logoLight: 'media/sponsor-slot-light.svg',
+	logoDark: 'media/sponsor-slot-dark.svg',
+};
 
 function sponsorLogo({name, url, logoLight, logoDark}, width) {
 	return `\t<a href="${url}">
@@ -29,32 +41,25 @@ function sponsorLogo({name, url, logoLight, logoDark}, width) {
 \t</a>`;
 }
 
-function sponsorBlock(sponsor, width) {
-	const tagline = sponsor.tagline ? `\n\t<br>\n\t<sub>${sponsor.tagline}</sub>` : '';
-	return `<p align="center">\n${sponsorLogo(sponsor, width)}${tagline}\n</p>`;
+function sponsorTable(sponsors, tier) {
+	const cells = sponsors.map(s => {
+		const logo = sponsorLogo(s, s.width || LOGO_WIDTH[tier]).replace(/^\t/gm, '\t\t\t');
+		const tagline = s.tagline ? `\n\t\t\t<br>\n\t\t\t<sub>${s.tagline}</sub>` : '';
+		return `\t\t<td align="center" width="${CELL_WIDTH[tier]}">\n${logo}${tagline}\n\t\t</td>`;
+	}).join('\n');
+	return `<table align="center">\n\t<tr>\n${cells}\n\t</tr>\n</table>`;
 }
 
 function sponsorsSection() {
 	const gold = SPONSORS.filter(s => s.tier === 'gold');
 	const sponsors = SPONSORS.filter(s => s.tier === 'sponsor');
-	const goldBlocks = gold.map(s => sponsorBlock(s, LOGO_WIDTH.gold));
-	if (gold.length === 0) {
-		goldBlocks.push(sponsorBlock({
-			name: 'Your logo here',
-			url: SPONSORS_PAGE,
-			logoLight: 'media/sponsor-slot-light.svg',
-			logoDark: 'media/sponsor-slot-dark.svg',
-		}, LOGO_WIDTH.gold));
-	}
 
-	const sections = [`<h3 align="center">Gold sponsors</h3>\n\n${goldBlocks.join('\n\n')}`];
+	const sections = [
+		'<p align="center"><sub>This list stays free and up to date thanks to these wonderful sponsors.</sub></p>',
+		`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable([...gold, GOLD_SLOT], 'gold')}`,
+	];
 	if (sponsors.length > 0) {
-		const cells = sponsors.map(s => {
-			const logo = sponsorLogo(s, s.width || LOGO_WIDTH.sponsor).replace(/^\t/gm, '\t\t\t');
-			const tagline = s.tagline ? `\n\t\t\t<br>\n\t\t\t<sub>${s.tagline}</sub>` : '';
-			return `\t\t<td align="center" width="300">\n${logo}${tagline}\n\t\t</td>`;
-		}).join('\n');
-		sections.push(`<h3 align="center">Sponsors</h3>\n\n<table align="center">\n\t<tr>\n${cells}\n\t</tr>\n</table>`);
+		sections.push(`<h3 align="center">Sponsors</h3>\n\n${sponsorTable(sponsors, 'sponsor')}`);
 	}
 
 	sections.push(`<p align="center"><sub>${MONTHLY_VIEWS} views a month from developers · <a href="${SPONSORS_PAGE}">Become a sponsor</a></sub></p>`);
