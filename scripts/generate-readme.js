@@ -75,7 +75,7 @@ function sponsorsSection() {
 	}
 
 	const sections = [
-		'<p align="center"><sub>This list stays free and up to date thanks to these wonderful sponsors.</sub></p>',
+		'<p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>',
 		`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable(goldCells, 'gold', GOLD_COLUMNS)}`,
 	];
 	if (sponsors.length > 0) {
