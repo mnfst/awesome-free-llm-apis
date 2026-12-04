@@ -12,8 +12,8 @@ const SPONSORS_PAGE = 'https://opencollective.com/awesome-free-llm-apis';
 // GitHub traffic stats only cover 14 days: refresh this figure once a month.
 const MONTHLY_VIEWS = '250,000+';
 
-// Sponsor links go through go.manifest.build, which counts the click and then
-// redirects to `url`. links.json lists every redirect, providers included.
+// Sponsor and provider links go through go.manifest.build, which counts the
+// click and then redirects to `url`. links.json lists every redirect.
 const CLICK_COUNTER = 'https://go.manifest.build';
 
 // `until` is the last day of the paid term: remove the entry after that date.
@@ -144,7 +144,7 @@ function buildProviderSection(provider) {
 		? `${provider.description} [^${provider.footnoteRef}]`
 		: provider.description;
 	const parts = [
-		`### [${provider.name}](${provider.url}) ${provider.flag}`,
+		`### [${provider.name}](${CLICK_COUNTER}/${slug(provider.name)}) ${provider.flag}`,
 		'',
 		desc,
 	];
