@@ -56,7 +56,9 @@ function sponsorTable(sponsors, tier, columns = sponsors.length) {
 	for (let i = 0; i < cells.length; i += columns) {
 		rows.push(`\t<tr>\n${cells.slice(i, i + columns).join('\n')}\n\t</tr>`);
 	}
-	return `<table align="center">\n${rows.join('\n')}\n</table>`;
+	// GitHub shades every second table row. An empty row between two rows keeps
+	// all the visible rows unshaded.
+	return `<table align="center">\n${rows.join('\n\t<tr></tr>\n')}\n</table>`;
 }
 
 const GOLD_COLUMNS = 2;

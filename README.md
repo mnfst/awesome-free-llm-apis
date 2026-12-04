@@ -45,6 +45,7 @@
 			<sub>A JavaScript data grid that feels like a spreadsheet.<br>For React, Angular, and Vue.</sub>
 		</td>
 	</tr>
+	<tr></tr>
 	<tr>
 		<td align="center" width="400">
 			<a href="https://opencollective.com/awesome-free-llm-apis">
