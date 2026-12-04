@@ -452,8 +452,8 @@
     {
       "name": "Kado",
       "category": "inference_provider",
-      "country": "US",
-      "flag": "🇺🇸",
+      "country": "IN",
+      "flag": "🇮🇳",
       "url": "https://kado.so",
       "baseUrl": "https://api.kado.so/v1",
       "description": "Permanent free tier, no credit card required. Commercial use allowed with per-user scaling limits (pass `safety_identifier`). Funded by contextual deals/perks on commercial queries; no training on conversations, user data is never sold.",
@@ -463,17 +463,17 @@
           "id": "kado",
           "name": "kado",
           "context": "128K",
-          "maxOutput": "—",
+          "maxOutput": "16K",
           "modality": "Text",
-          "rateLimit": "Per-user scaling limits"
+          "rateLimit": "60 RPM, 200 RPD / 400K TPD (overflow), 1,000 RPD / 2M TPD cap per user"
         },
         {
           "id": "kado-overflow",
           "name": "kado-overflow",
           "context": "128K",
-          "maxOutput": "—",
+          "maxOutput": "16K",
           "modality": "Text",
-          "rateLimit": "Per-user scaling limits"
+          "rateLimit": "60 RPM, 1,000 RPD / 2M TPD cap per user"
         }
       ]
     },
