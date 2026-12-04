@@ -35,6 +35,18 @@
 			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.</sub>
 		</td>
 		<td align="center" width="400">
+			<a href="https://handsontable.com">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/handsontable-logo-dark.svg">
+					<img src="media/handsontable-logo-light.svg" width="224" alt="Handsontable">
+				</picture>
+			</a>
+			<br>
+			<sub>A JavaScript data grid that feels like a spreadsheet.<br>For React, Angular, and Vue.</sub>
+		</td>
+	</tr>
+	<tr>
+		<td align="center" width="400">
 			<a href="https://opencollective.com/awesome-free-llm-apis">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
@@ -42,6 +54,7 @@
 				</picture>
 			</a>
 		</td>
+		<td width="400"></td>
 	</tr>
 </table>
 

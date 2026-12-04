@@ -15,6 +15,7 @@ const MONTHLY_VIEWS = '250,000+';
 // `until` is the last day of the paid term: remove the entry after that date.
 const SPONSORS = [
 	{name: 'Byteful', url: 'https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship', tier: 'gold', until: '2027-06-04', tagline: 'Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.', logoLight: 'media/byteful-logo.svg', logoDark: 'media/byteful-logo.svg'},
+	{name: 'Handsontable', url: 'https://handsontable.com', tier: 'gold', tagline: 'A JavaScript data grid that feels like a spreadsheet.<br>For React, Angular, and Vue.', logoLight: 'media/handsontable-logo-light.svg', logoDark: 'media/handsontable-logo-dark.svg'},
 	{name: 'Okapi', url: 'https://okapi.bot/go/awesome-free-llm-apis', tier: 'sponsor', tagline: 'Free API watcher. No more breaking changes.', logoLight: 'media/okapi-logo-light.svg', logoDark: 'media/okapi-logo-dark.svg'},
 	{name: 'Weflayr', url: 'https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing', tier: 'sponsor', tagline: 'The next-generation AI Gateway.', logoLight: 'media/weflayr-logo-light.svg', logoDark: 'media/weflayr-logo-dark.svg'},
 	{name: 'CodingPass', url: 'https://codingpass.ai', tier: 'sponsor', tagline: 'One subscription for every coding agent.', logoLight: 'media/codingpass-logo-light.svg', logoDark: 'media/codingpass-logo-dark.svg'},
@@ -41,22 +42,39 @@ function sponsorLogo({name, url, logoLight, logoDark}, width) {
 \t</a>`;
 }
 
-function sponsorTable(sponsors, tier) {
+function sponsorTable(sponsors, tier, columns = sponsors.length) {
 	const cells = sponsors.map(s => {
+		if (s === null) {
+			return `\t\t<td width="${CELL_WIDTH[tier]}"></td>`;
+		}
+
 		const logo = sponsorLogo(s, s.width || LOGO_WIDTH[tier]).replace(/^\t/gm, '\t\t\t');
 		const tagline = s.tagline ? `\n\t\t\t<br>\n\t\t\t<sub>${s.tagline}</sub>` : '';
 		return `\t\t<td align="center" width="${CELL_WIDTH[tier]}">\n${logo}${tagline}\n\t\t</td>`;
-	}).join('\n');
-	return `<table align="center">\n\t<tr>\n${cells}\n\t</tr>\n</table>`;
+	});
+	const rows = [];
+	for (let i = 0; i < cells.length; i += columns) {
+		rows.push(`\t<tr>\n${cells.slice(i, i + columns).join('\n')}\n\t</tr>`);
+	}
+	return `<table align="center">\n${rows.join('\n')}\n</table>`;
 }
+
+const GOLD_COLUMNS = 2;
 
 function sponsorsSection() {
 	const gold = SPONSORS.filter(s => s.tier === 'gold');
 	const sponsors = SPONSORS.filter(s => s.tier === 'sponsor');
 
+	// Gold sponsors sit two per row. One open slot follows them, and empty
+	// cells (null) fill the rest of the last row.
+	const goldCells = [...gold, GOLD_SLOT];
+	while (goldCells.length % GOLD_COLUMNS !== 0) {
+		goldCells.push(null);
+	}
+
 	const sections = [
 		'<p align="center"><sub>This list stays free and up to date thanks to these wonderful sponsors.</sub></p>',
-		`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable([...gold, GOLD_SLOT], 'gold')}`,
+		`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable(goldCells, 'gold', GOLD_COLUMNS)}`,
 	];
 	if (sponsors.length > 0) {
 		sections.push(`<h3 align="center">Sponsors</h3>\n\n${sponsorTable(sponsors, 'sponsor')}`);
