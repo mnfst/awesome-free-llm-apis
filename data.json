@@ -814,14 +814,6 @@
           "maxOutput": "—",
           "modality": "Text",
           "rateLimit": "—"
-        },
-        {
-          "id": "XingChenAGI/Xing4.0-29B",
-          "name": "XingChenAGI/Xing4.0-29B",
-          "context": "—",
-          "maxOutput": "—",
-          "modality": "Text",
-          "rateLimit": "—"
         }
       ]
     }
