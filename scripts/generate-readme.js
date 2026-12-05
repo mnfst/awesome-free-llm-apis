@@ -34,10 +34,18 @@ const CELL_WIDTH = {diamond: 400, gold: 400, sponsor: 300};
 const DIAMOND_PLACES = 1;
 const GOLD_PLACES = 4;
 
-// The open gold slot sits next to the gold sponsors while a place is free.
+// Open slots sit next to the sponsors of their tier while a place is free.
+// Each one links to its tier on Open Collective.
+const DIAMOND_SLOT = {
+	name: 'Your logo here',
+	url: `${SPONSORS_PAGE}/contribute/diamond-108339`,
+	logoLight: 'media/diamond-slot-light.svg',
+	logoDark: 'media/diamond-slot-dark.svg',
+};
+
 const GOLD_SLOT = {
 	name: 'Your logo here',
-	url: SPONSORS_PAGE,
+	url: `${SPONSORS_PAGE}/contribute/gold-sponsor-107646`,
 	logoLight: 'media/sponsor-slot-light.svg',
 	logoDark: 'media/sponsor-slot-dark.svg',
 };
@@ -104,10 +112,9 @@ function sponsorsSection() {
 	const sections = [
 		'<p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>',
 	];
-	// The special partner row shows only when a diamond sponsor is live.
-	if (diamond.length > 0) {
-		sections.push(`<h3 align="center">Special partner</h3>\n\n${sponsorTable(diamond, 'diamond')}`);
-	}
+	// The special partner row holds the diamond sponsor, or its open slot.
+	const diamondCells = diamond.length > 0 ? diamond : [DIAMOND_SLOT];
+	sections.push(`<h3 align="center">Special partner</h3>\n\n${sponsorTable(diamondCells, 'diamond')}`);
 	sections.push(`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable(goldCells, 'gold', GOLD_COLUMNS)}`);
 	if (sponsors.length > 0) {
 		sections.push(`<h3 align="center">Sponsors</h3>\n\n${sponsorTable(sponsors, 'sponsor')}`);
