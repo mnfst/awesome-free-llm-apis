@@ -20,6 +20,21 @@
 
 <p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>
 
+<h3 align="center">Diamond sponsor</h3>
+
+<table align="center">
+	<tr>
+		<td align="center" width="400">
+			<a href="https://opencollective.com/awesome-free-llm-apis/contribute/diamond-108339">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/diamond-slot-dark.svg">
+					<img src="media/diamond-slot-light.svg" width="224" alt="Your logo here">
+				</picture>
+			</a>
+		</td>
+	</tr>
+</table>
+
 <h3 align="center">Gold sponsors</h3>
 
 <table align="center">
@@ -35,7 +50,7 @@
 			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.</sub>
 		</td>
 		<td align="center" width="400">
-			<a href="https://opencollective.com/awesome-free-llm-apis">
+			<a href="https://opencollective.com/awesome-free-llm-apis/contribute/gold-sponsor-107646">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
 					<img src="media/sponsor-slot-light.svg" width="224" alt="Your logo here">
