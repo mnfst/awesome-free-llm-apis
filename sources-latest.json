@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-04T12:26:08.762Z",
+  "generatedAt": "2026-12-05T12:18:43.641Z",
   "summary": {
     "facts": 406,
     "sourced": 192,
     "unsourced": 214,
-    "ok": 190,
-    "quoteMissing": 2,
+    "ok": 189,
+    "quoteMissing": 3,
     "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
-    "signals": 2,
+    "signals": 3,
     "modelsGone": 1,
     "modelsNew": 6,
     "links": 46,
@@ -1676,8 +1676,8 @@
       "current": "yes",
       "url": "https://api.llm7.io/v1/models",
       "quote": "{\"id\":\"codestral-latest\",\"object\":\"model\"",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "ModelScope",
@@ -2137,7 +2137,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 469,
+      "size": 471,
       "gone": [
         "recursive/flint-v1.0:free"
       ],
@@ -2585,7 +2585,7 @@
     {
       "url": "https://docs.cohere.com/docs/rate-limits.md",
       "httpStatus": 200,
-      "chars": 2858,
+      "chars": 3041,
       "state": "OK",
       "error": null
     },
@@ -2823,14 +2823,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 628875,
+      "chars": 631794,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 77321,
+      "chars": 77328,
       "state": "OK",
       "error": null
     },
@@ -2872,7 +2872,7 @@
     {
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "httpStatus": 200,
-      "chars": 125647,
+      "chars": 125681,
       "state": "OK",
       "error": null
     },
