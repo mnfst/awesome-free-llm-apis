@@ -20,7 +20,7 @@
 
 <p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>
 
-<h3 align="center">Special partner</h3>
+<h3 align="center">Diamond sponsor</h3>
 
 <table align="center">
 	<tr>

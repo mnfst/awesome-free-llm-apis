@@ -112,9 +112,9 @@ function sponsorsSection() {
 	const sections = [
 		'<p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>',
 	];
-	// The special partner row holds the diamond sponsor, or its open slot.
+	// The diamond row holds the diamond sponsor, or its open slot.
 	const diamondCells = diamond.length > 0 ? diamond : [DIAMOND_SLOT];
-	sections.push(`<h3 align="center">Special partner</h3>\n\n${sponsorTable(diamondCells, 'diamond')}`);
+	sections.push(`<h3 align="center">Diamond sponsor</h3>\n\n${sponsorTable(diamondCells, 'diamond')}`);
 	sections.push(`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable(goldCells, 'gold', GOLD_COLUMNS)}`);
 	if (sponsors.length > 0) {
 		sections.push(`<h3 align="center">Sponsors</h3>\n\n${sponsorTable(sponsors, 'sponsor')}`);
