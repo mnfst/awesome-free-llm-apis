@@ -13,6 +13,7 @@ const SETUP = {
                              openaiBaseUrl: 'https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1' },
   'gonka broker':          { env: 'GONKA_API_KEY' },
   'groq':                  { env: 'GROQ_API_KEY' },
+  'inpherio':             { env: 'INPHERIO_API_KEY' },
   'hugging face':          { env: 'HF_API_KEY' },
   // Kilo Code rejects placeholder keys such as "none" and only accepts the literal "anonymous".
   'kilo code':             { env: 'KILO_API_KEY', keyless: true, anonymousKey: 'anonymous' },
