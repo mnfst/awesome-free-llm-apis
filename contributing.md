@@ -30,12 +30,22 @@ Open a pull request that adds an entry to `data.json`. Your entry should include
 - Permanent free tiers only. No trial credits, no time-limited promotions, no "free for 90 days."
 - No credit card required to sign up.
 - The provider must offer a REST API for text/LLM inference (not just a playground or chat UI).
+- Each free model is open-weight, trained by the provider, or resold under an agreement the provider states.
+- Requests and responses are left untouched: no ads, no sponsored content.
+
+These are fine and never count against an entry: a free tier that can end without notice (the entry leaves the list when it does), non-commercial or other usage restrictions, and models served on a decentralized network.
 
 ## What doesn't count
 
 - "$X in free credits" that expire.
 - Free tiers that require a credit card on file.
 - Providers that only offer free access through a web UI, not an API.
+- Services that give away closed frontier models (Claude, GPT, Gemini, Grok) with no stated agreement, and gateways that only relay other vendors' free tiers.
+- Services that inject ads or sponsored offers into the conversation.
+
+## How a pull request ends
+
+A pull request that adds a provider gets one answer: merged, or closed with the reason and the page it comes from. Keep it to `data.json`, plus one line in `scripts/provider-setup.js` if the provider needs one.
 
 ## Format
 
