@@ -256,7 +256,7 @@
       "flag": "🇮🇪",
       "url": "https://console.axforge.ai/",
       "baseUrl": "https://api.axforge.ai/v1",
-      "description": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible.",
+      "description": "Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden and Málaga, Spain). OpenAI SDK-compatible.",
       "footnoteRef": 16,
       "models": [
         {
@@ -289,6 +289,54 @@
           "context": "262K",
           "maxOutput": "64K",
           "modality": "Text + Vision",
+          "rateLimit": "3M tokens/30 days (shared)"
+        },
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "deepseek-v4.1-flash",
+          "context": "1M",
+          "maxOutput": "64K",
+          "modality": "Text",
+          "rateLimit": "3M tokens/30 days (shared)"
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "name": "qwen4-35b-a3b",
+          "context": "262K",
+          "maxOutput": "64K",
+          "modality": "Text + Vision",
+          "rateLimit": "3M tokens/30 days (shared)"
+        },
+        {
+          "id": "inkling-2-mini",
+          "name": "inkling-2-mini",
+          "context": "262K",
+          "maxOutput": "64K",
+          "modality": "Text + Vision",
+          "rateLimit": "3M tokens/30 days (shared)"
+        },
+        {
+          "id": "gemma-4-26b-a4b",
+          "name": "gemma-4-26b-a4b",
+          "context": "131K",
+          "maxOutput": "64K",
+          "modality": "Text + Vision",
+          "rateLimit": "3M tokens/30 days (shared)"
+        },
+        {
+          "id": "nemotron-3.5-lightning",
+          "name": "nemotron-3.5-lightning",
+          "context": "262K",
+          "maxOutput": "64K",
+          "modality": "Text",
+          "rateLimit": "3M tokens/30 days (shared)"
+        },
+        {
+          "id": "phi-4",
+          "name": "phi-4",
+          "context": "16K",
+          "maxOutput": "16K",
+          "modality": "Text",
           "rateLimit": "3M tokens/30 days (shared)"
         }
       ]
@@ -897,7 +945,7 @@
     },
     {
       "id": 16,
-      "text": "AxForge's free tier: every new account gets 3M tokens every 30 days, counted across all its serverless models, after a card check: a card is required but nothing is charged ([pricing](https://axforge.ai/pricing/)). After that, calls are paid from a prepaid balance. `qwen3.8-27b` serves up to 16 concurrent sequences, then requests queue. Hosted on AxForge's own hardware in Stockholm, Sweden; prompts and completions are not stored, not logged and never used for training."
+      "text": "AxForge's free tier: every new account gets 3M tokens every 30 days, counted across all its serverless models, after a card check: a card is required but nothing is charged ([pricing](https://axforge.ai/pricing/)). After that, calls are paid from a prepaid balance. `qwen3.8-27b` serves up to 16 concurrent sequences, then requests queue. Hosted on AxForge's own hardware in Stockholm, Sweden and Málaga, Spain; prompts and completions are not stored, not logged and never used for training."
     },
     {
       "id": 17,
