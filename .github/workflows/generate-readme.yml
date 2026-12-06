@@ -23,6 +23,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md free-llm-apis
+          git add README.md links.json free-llm-apis
           git diff --staged --quiet || git commit -m "docs: regenerate README and skill from data.json"
           git push

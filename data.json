@@ -442,6 +442,42 @@
       ]
     },
     {
+      "name": "Inpherio",
+      "category": "inference_provider",
+      "country": "GB",
+      "flag": "🇬🇧",
+      "url": "https://inpherio.co.uk/register",
+      "baseUrl": "https://inpherio.co.uk/v1",
+      "description": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.",
+      "footnoteRef": 18,
+      "models": [
+        {
+          "id": "qwen3.5:2b",
+          "name": "qwen3.5:2b",
+          "context": "262K",
+          "maxOutput": "1K",
+          "modality": "Text + Vision",
+          "rateLimit": "30 requests/hour, 100 RPD (shared)"
+        },
+        {
+          "id": "qwen3.5:0.8b",
+          "name": "qwen3.5:0.8b",
+          "context": "262K",
+          "maxOutput": "1K",
+          "modality": "Text + Vision",
+          "rateLimit": "30 requests/hour, 100 RPD (shared)"
+        },
+        {
+          "id": "granite3.3:2b",
+          "name": "granite3.3:2b",
+          "context": "131K",
+          "maxOutput": "300",
+          "modality": "Text",
+          "rateLimit": "15 requests/hour, 100 RPD (shared)"
+        }
+      ]
+    },
+    {
       "name": "Kilo Code",
       "category": "inference_provider",
       "country": "US",
@@ -874,6 +910,10 @@
     {
       "id": 17,
       "text": "Runcrate's free usage is the workspace's: every key and member of the workspace shares it. It is counted by the week, which resets every Monday, and free requests stop until it resets when it runs out. The API keys page shows how much is used and when it resets. The no-card free usage applies to GitHub sign-ins only; with a Google sign-up a card on file is needed to use free models. Past the free usage, requests stop unless the workspace has added credit. Details on the [free inference page](https://www.runcrate.ai/inference/free)."
+    },
+    {
+      "id": 18,
+      "text": "Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change."
     }
   ],
   "glossary": [

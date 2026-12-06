@@ -224,6 +224,59 @@ curl -s https://api.groq.com/openai/v1/chat/completions \
 
 ---
 
+## Inpherio 🇬🇧
+
+Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.
+
+**Notes:** Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
+
+**Get a key:** https://inpherio.co.uk/register
+
+**OpenAI-compatible base URL:** `https://inpherio.co.uk/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `qwen3.5:2b` | 262K | Text + Vision | 30 requests/hour, 100 RPD (shared) |
+| `qwen3.5:0.8b` | 262K | Text + Vision | 30 requests/hour, 100 RPD (shared) |
+| `granite3.3:2b` | 131K | Text | 15 requests/hour, 100 RPD (shared) |
+
+### Environment variable
+
+```bash
+export INPHERIO_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["INPHERIO_API_KEY"],
+    base_url="https://inpherio.co.uk/v1",
+)
+
+response = client.chat.completions.create(
+    model="qwen3.5:2b",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://inpherio.co.uk/v1/chat/completions \
+  -H "Authorization: Bearer $INPHERIO_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "qwen3.5:2b", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
 ## Kilo Code 🇺🇸
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool.

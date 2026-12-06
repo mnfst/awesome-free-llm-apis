@@ -18,55 +18,80 @@
 
 <hr>
 
+<p align="center">This list stays free and up to date thanks to these wonderful sponsors.</p>
+
+<h3 align="center">Diamond sponsor</h3>
+
+<table align="center">
+	<tr>
+		<td align="center" width="400">
+			<a href="https://opencollective.com/awesome-free-llm-apis/contribute/diamond-108339">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/diamond-slot-dark.svg">
+					<img src="media/diamond-slot-light.svg" width="224" alt="Your logo here">
+				</picture>
+			</a>
+		</td>
+	</tr>
+</table>
+
 <h3 align="center">Gold sponsors</h3>
 
-<p align="center">
-	<a href="https://opencollective.com/awesome-free-llm-apis">
-		<picture>
-			<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
-			<img src="media/sponsor-slot-light.svg" width="280" alt="Your logo here">
-		</picture>
-	</a>
-</p>
+<table align="center">
+	<tr>
+		<td align="center" width="400">
+			<a href="https://go.manifest.build/byteful">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/byteful-logo.svg">
+					<img src="media/byteful-logo.svg" width="224" alt="Byteful">
+				</picture>
+			</a>
+			<br>
+			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.</sub>
+		</td>
+		<td align="center" width="400">
+			<a href="https://opencollective.com/awesome-free-llm-apis/contribute/gold-sponsor-107646">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
+					<img src="media/sponsor-slot-light.svg" width="224" alt="Your logo here">
+				</picture>
+			</a>
+		</td>
+	</tr>
+</table>
 
 <h3 align="center">Sponsors</h3>
 
 <table align="center">
 	<tr>
 		<td align="center" width="300">
-			<a href="https://okapi.bot/go/awesome-free-llm-apis">
+			<a href="https://go.manifest.build/okapi">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/okapi-logo-dark.svg">
 					<img src="media/okapi-logo-light.svg" width="180" alt="Okapi">
 				</picture>
 			</a>
-			<br>
-			<sub>Free API watcher. No more breaking changes.</sub>
 		</td>
 		<td align="center" width="300">
-			<a href="https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing">
+			<a href="https://go.manifest.build/weflayr">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/weflayr-logo-dark.svg">
 					<img src="media/weflayr-logo-light.svg" width="180" alt="Weflayr">
 				</picture>
 			</a>
-			<br>
-			<sub>The next-generation AI Gateway.</sub>
 		</td>
 		<td align="center" width="300">
-			<a href="https://codingpass.ai">
+			<a href="https://go.manifest.build/codingpass">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/codingpass-logo-dark.svg">
 					<img src="media/codingpass-logo-light.svg" width="180" alt="CodingPass">
 				</picture>
 			</a>
-			<br>
-			<sub>One subscription for every coding agent.</sub>
 		</td>
 	</tr>
 </table>
 
-<p align="center"><sub>250,000+ views a month from developers · <a href="https://opencollective.com/awesome-free-llm-apis">Become a sponsor</a></sub></p>
+<p align="center"><sub>200,000 views a month from developers · <a href="https://opencollective.com/awesome-free-llm-apis">Become a sponsor</a></sub></p>
 
 <hr>
 
@@ -80,7 +105,7 @@
 
 APIs run by the companies that train or fine-tune the models themselves.
 
-### [Aion Labs](https://www.aionlabs.ai/app/api-keys/) 🇮🇱
+### [Aion Labs](https://go.manifest.build/aion-labs) 🇮🇱
 
 Permanent free tier. API access requires verifying a payment card, which is never charged. 15 RPM, 20K tokens/day. Specialized for roleplay and storytelling.
 
@@ -93,7 +118,7 @@ Base URL: `https://api.aionlabs.ai/v1`
 | `aion-labs/aion-3.0`             | 128K    | 32K        | Text (reasoning) | 15 RPM, 20K TPD |
 | `aion-labs/aion-3.0-mini`        | 128K    | 32K        | Text (reasoning) | 15 RPM, 20K TPD |
 
-### [Cohere](https://dashboard.cohere.com/api-keys) 🇨🇦
+### [Cohere](https://go.manifest.build/cohere) 🇨🇦
 
 Free "Trial" API key, no credit card. 1,000 API calls/month. Non-commercial use only.
 
@@ -115,7 +140,7 @@ OpenAI-compatible base URL: `https://api.cohere.ai/compatibility/v1`
 | Aya Expanse 32B     | 128K    | 4K         | Text             | 20 RPM     |
 | Aya Vision 32B      | 16K     | 4K         | Text + Image     | 20 RPM     |
 
-### [Google Gemini](https://aistudio.google.com/app/apikey) 🇺🇸
+### [Google Gemini](https://go.manifest.build/google-gemini) 🇺🇸
 
 Free tier, no credit card. Free-tier prompts may be used by Google to improve products. [^1]
 
@@ -134,7 +159,7 @@ OpenAI-compatible base URL: `https://generativelanguage.googleapis.com/v1beta/op
 | Gemma 4 31B           | 256K    | 32K        | Text + Image                 | —          |
 | Gemma 4 26B A4B       | 256K    | 32K        | Text + Image                 | —          |
 
-### [Z AI (Zhipu AI)](https://open.bigmodel.cn/usercenter/apikeys) 🇨🇳
+### [Z AI (Zhipu AI)](https://go.manifest.build/z-ai-zhipu-ai) 🇨🇳
 
 Permanent free models, no credit card required. [^12]
 
@@ -150,7 +175,7 @@ Base URL: `https://open.bigmodel.cn/api/paas/v4`
 
 Third-party platforms that host open-weight models from various sources.
 
-### [AxForge](https://console.axforge.ai/) 🇮🇪
+### [AxForge](https://go.manifest.build/axforge) 🇮🇪
 
 Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]
 
@@ -163,7 +188,7 @@ Base URL: `https://api.axforge.ai/v1`
 | glm-5.3-flash      | 500K    | 64K        | Text + Vision | 3M tokens/30 days (shared) |
 | mimo-v2.6-flash    | 262K    | 64K        | Text + Vision | 3M tokens/30 days (shared) |
 
-### [Cloudflare Workers AI](https://dash.cloudflare.com/profile/api-tokens) 🇺🇸
+### [Cloudflare Workers AI](https://go.manifest.build/cloudflare-workers-ai) 🇺🇸
 
 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. [^11]
 
@@ -181,7 +206,7 @@ OpenAI-compatible base URL: `https://api.cloudflare.com/client/v4/accounts/{acco
 | `@cf/mistralai/mistral-small-3.1-24b-instruct` | 128K    | Shared w/ context | Text + Vision                  | 10K neurons/day (shared) |
 | + 55 more models                               | Varies  | Varies            | Text, Image, Audio, Embeddings | 10K neurons/day (shared) |
 
-### [Gonka Broker](https://app.gonkabroker.com/signup) 🇺🇸
+### [Gonka Broker](https://go.manifest.build/gonka-broker) 🇺🇸
 
 Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models. [^14]
 
@@ -194,7 +219,7 @@ Base URL: `https://proxy.gonkabroker.com/v1`
 | `zai-org/GLM-5.3-Flash`              | 400K    | 16K        | Text (reasoning) | ~1M tokens/month (shared, varies by model) |
 | `BAAI/bge-m3`                        | 8K      | —          | Embeddings       | ~1M tokens/month (shared, varies by model) |
 
-### [Groq](https://console.groq.com/keys) 🇺🇸
+### [Groq](https://go.manifest.build/groq) 🇺🇸
 
 Free tier, no credit card. Ultra-fast LPU inference. [^2]
 
@@ -206,7 +231,19 @@ Base URL: `https://api.groq.com/openai/v1`
 | `openai/gpt-oss-20b`  | 131K    | 65K        | Text         | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 | `qwen/qwen3.8-27b`    | 131K    | 16K        | Text + Image | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
 
-### [Kilo Code](https://app.kilo.ai/profile) 🇺🇸
+### [Inpherio](https://go.manifest.build/inpherio) 🇬🇧
+
+Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible. [^18]
+
+Base URL: `https://inpherio.co.uk/v1`
+
+| Model Name      | Context | Max Output | Modality      | Rate Limit                         |
+| --------------- | ------- | ---------- | ------------- | ---------------------------------- |
+| `qwen3.5:2b`    | 262K    | 1K         | Text + Vision | 30 requests/hour, 100 RPD (shared) |
+| `qwen3.5:0.8b`  | 262K    | 1K         | Text + Vision | 30 requests/hour, 100 RPD (shared) |
+| `granite3.3:2b` | 131K    | 300        | Text          | 15 requests/hour, 100 RPD (shared) |
+
+### [Kilo Code](https://go.manifest.build/kilo-code) 🇺🇸
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool. [^5]
 
@@ -222,7 +259,7 @@ Base URL: `https://api.kilo.ai/api/gateway`
 | `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Multimodal  | 200 req/hr |
 | `stealth/glyph-cluster`                              | 256K    | 256K       | Text (code) | 200 req/hr |
 
-### [LLM7.io](https://token.llm7.io) 🇬🇧
+### [LLM7.io](https://go.manifest.build/llm7-io) 🇬🇧
 
 API gateway whose `turbo` models answer with no key and no account. LLM7 no longer documents this free access or its limits, so it can end without notice. [^10]
 
@@ -233,7 +270,7 @@ Base URL: `https://api.llm7.io/v1`
 | `gpt-oss:20b`    | 128K    | —          | Text     | Not published |
 | codestral-latest | 32K     | —          | Text     | Not published |
 
-### [ModelScope](https://modelscope.cn/my/myaccesstoken) 🇨🇳
+### [ModelScope](https://go.manifest.build/modelscope) 🇨🇳
 
 Free API-Inference for registered users. Requires Alibaba Cloud account binding + real-name verification. [^6]
 
@@ -245,7 +282,7 @@ Base URL: `https://api-inference.modelscope.cn/v1`
 | `Qwen/Qwen3.5-27B`             | 256K    | —          | Text      | 2,000 RPD total; <=500 RPD/model (dynamic) |
 | + API-Inference-enabled models | Varies  | Varies     | LLM, MLLM | Dynamic quotas + dynamic concurrency       |
 
-### [NVIDIA NIM](https://build.nvidia.com/explore/discover) 🇺🇸
+### [NVIDIA NIM](https://go.manifest.build/nvidia-nim) 🇺🇸
 
 Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model. [^15]
 
@@ -256,7 +293,7 @@ Base URL: `https://integrate.api.nvidia.com/v1`
 | `nvidia/nemotron-3-ultra-550b-a55b` | 1M      | 262K       | Text                                   | —          |
 | + 92 more models                    | Varies  | Varies     | Text, Image, Video, Speech, Embeddings | —          |
 
-### [OpenRouter](https://openrouter.ai/keys) 🇺🇸
+### [OpenRouter](https://go.manifest.build/openrouter) 🇺🇸
 
 17 free models (marked with `:free` suffix). OpenAI SDK-compatible. [^4]
 
@@ -272,7 +309,7 @@ Base URL: `https://openrouter.ai/api/v1`
 | `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Text + Image + Video         | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K    | 65K        | Text + Image + Audio + Video | 20 RPM, 50 RPD |
 
-### [OVHcloud AI Endpoints](https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/) 🇫🇷
+### [OVHcloud AI Endpoints](https://go.manifest.build/ovhcloud-ai-endpoints) 🇫🇷
 
 Free anonymous tier (no API key, no signup): 2 RPM per IP per model. 20+ open-weight models hosted in EU. OpenAI SDK-compatible. [^7]
 
@@ -290,7 +327,7 @@ Base URL: `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1`
 | Qwen2.5-VL-72B-Instruct        | 32K     | ~8K        | Text + Vision | 2 RPM (anonymous) |
 | Mistral-Small-3.2-24B-Instruct | 128K    | ~4K        | Text + Vision | 2 RPM (anonymous) |
 
-### [Runcrate](https://www.runcrate.ai/dashboard/api-keys) 🇺🇸
+### [Runcrate](https://go.manifest.build/runcrate) 🇺🇸
 
 Free usage on five open models with a GitHub sign-in, no credit card required (the no-card free usage applies to GitHub sign-ins only; a Google sign-up needs a card on file). One allowance per GitHub account at least 30 days old, limited per week (resets every Monday). [^17]
 
@@ -304,7 +341,7 @@ Base URL: `https://api.runcrate.ai/v1`
 | `Qwen/Qwen3.8-Flash`              | 1M      | 1M         | Text (reasoning) | Weekly allowance (shared) |
 | `openai/gpt-oss-120b`             | 131K    | ~118K      | Text (reasoning) | Weekly allowance (shared) |
 
-### [SiliconFlow](https://cloud.siliconflow.cn/account/ak) 🇨🇳
+### [SiliconFlow](https://go.manifest.build/siliconflow) 🇨🇳
 
 Permanently free models, no credit card required. Identity verification required. 100+ models in the catalog, most of them paid. [^9]
 
@@ -343,3 +380,4 @@ Know a free tier that's missing? [Open a PR](contributing.md). Include the provi
 [^15]: NVIDIA does not publish a public RPM/RPD table for hosted NIM endpoints. The official FAQ says the rate of requests varies per model and may vary with the number of concurrent users, and that you should check your account at build.nvidia.com ([NIM FAQ](https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317)). Hosted endpoints are for prototyping, research, development, and testing; production use requires an NVIDIA AI Enterprise license.
 [^16]: AxForge's free tier: every new account gets 3M tokens every 30 days, counted across all its serverless models, after a card check: a card is required but nothing is charged ([pricing](https://axforge.ai/pricing/)). After that, calls are paid from a prepaid balance. `qwen3.8-27b` serves up to 16 concurrent sequences, then requests queue. Hosted on AxForge's own hardware in Stockholm, Sweden; prompts and completions are not stored, not logged and never used for training.
 [^17]: Runcrate's free usage is the workspace's: every key and member of the workspace shares it. It is counted by the week, which resets every Monday, and free requests stop until it resets when it runs out. The API keys page shows how much is used and when it resets. The no-card free usage applies to GitHub sign-ins only; with a Google sign-up a card on file is needed to use free models. Past the free usage, requests stop unless the workspace has added credit. Details on the [free inference page](https://www.runcrate.ai/inference/free).
+[^18]: Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.

@@ -1,0 +1,86 @@
+{
+	"byteful": {
+		"kind": "sponsor",
+		"url": "https://byteful.com/?utm_source=github&utm_medium=github-sponsor&utm_campaign=awesome_free_llm_apis_github_sponsorship"
+	},
+	"okapi": {
+		"kind": "sponsor",
+		"url": "https://okapi.bot/go/awesome-free-llm-apis"
+	},
+	"weflayr": {
+		"kind": "sponsor",
+		"url": "https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing"
+	},
+	"codingpass": {
+		"kind": "sponsor",
+		"url": "https://codingpass.ai"
+	},
+	"aion-labs": {
+		"kind": "provider",
+		"url": "https://www.aionlabs.ai/app/api-keys/"
+	},
+	"cohere": {
+		"kind": "provider",
+		"url": "https://dashboard.cohere.com/api-keys"
+	},
+	"google-gemini": {
+		"kind": "provider",
+		"url": "https://aistudio.google.com/app/apikey"
+	},
+	"z-ai-zhipu-ai": {
+		"kind": "provider",
+		"url": "https://open.bigmodel.cn/usercenter/apikeys"
+	},
+	"axforge": {
+		"kind": "provider",
+		"url": "https://console.axforge.ai/"
+	},
+	"cloudflare-workers-ai": {
+		"kind": "provider",
+		"url": "https://dash.cloudflare.com/profile/api-tokens"
+	},
+	"gonka-broker": {
+		"kind": "provider",
+		"url": "https://app.gonkabroker.com/signup"
+	},
+	"groq": {
+		"kind": "provider",
+		"url": "https://console.groq.com/keys"
+	},
+	"inpherio": {
+		"kind": "provider",
+		"url": "https://inpherio.co.uk/register"
+	},
+	"kilo-code": {
+		"kind": "provider",
+		"url": "https://app.kilo.ai/profile"
+	},
+	"llm7-io": {
+		"kind": "provider",
+		"url": "https://token.llm7.io"
+	},
+	"modelscope": {
+		"kind": "provider",
+		"url": "https://modelscope.cn/my/myaccesstoken"
+	},
+	"nvidia-nim": {
+		"kind": "provider",
+		"url": "https://build.nvidia.com/explore/discover"
+	},
+	"openrouter": {
+		"kind": "provider",
+		"url": "https://openrouter.ai/keys"
+	},
+	"ovhcloud-ai-endpoints": {
+		"kind": "provider",
+		"url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+	},
+	"runcrate": {
+		"kind": "provider",
+		"url": "https://www.runcrate.ai/dashboard/api-keys"
+	},
+	"siliconflow": {
+		"kind": "provider",
+		"url": "https://cloud.siliconflow.cn/account/ak"
+	}
+}
