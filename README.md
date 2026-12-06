@@ -175,6 +175,8 @@ Base URL: `https://open.bigmodel.cn/api/paas/v4`
 
 Third-party platforms that host open-weight models from various sources.
 
+- [OpenRouter LLM Pricing MCP](https://www.mcpstamp.com/free-servers/openrouter-llm-pricing-mcp/) - Free MCP server for querying live LLM model catalogs, context windows, and free-tier pricing across OpenRouter without an API key.
+
 ### [AxForge](https://go.manifest.build/axforge) 🇮🇪
 
 Permanent free tier: 3M tokens every 30 days, shared across models, after a card check (nothing charged). Open models hosted in the EU (Stockholm, Sweden). OpenAI SDK-compatible. [^16]
