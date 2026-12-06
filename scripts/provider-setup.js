@@ -2,6 +2,7 @@
 
 // Shared by the README and Skill generators.
 const SETUP = {
+  'aethercomputee':        { env: 'AETHERCOMPUTEE_API_KEY', openaiBaseUrl: 'https://api.aethercomputee.com/v1' },
   'aion labs':             { env: 'AION_API_KEY' },
   'axforge':               { env: 'AXFORGE_API_KEY' },
   'cohere':                { env: 'COHERE_API_KEY', openaiBaseUrl: 'https://api.cohere.ai/compatibility/v1' },
