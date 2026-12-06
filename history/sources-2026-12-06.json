@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:19:22.961Z",
+  "generatedAt": "2026-12-06T13:21:42.903Z",
   "summary": {
     "facts": 422,
     "sourced": 192,
@@ -2850,14 +2850,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 624576,
+      "chars": 624572,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 77331,
+      "chars": 77330,
       "state": "OK",
       "error": null
     },
