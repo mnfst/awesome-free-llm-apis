@@ -2,6 +2,23 @@
   "lastUpdated": "2026-11-15",
   "providers": [
     {
+      "name": "AetherComputee",
+      "category": "inference_provider",
+      "country": "IN",
+      "flag": "🇮🇳",
+      "url": "https://aethercomputee.com",
+      "baseUrl": "https://api.aethercomputee.com/v1",
+      "description": "Free tier with 5M tokens/day (50M tokens/month), no credit card required (+ 20 req/day on claude-fable-5.2). OpenAI (/v1) and Anthropic (/v1/messages) compatible.",
+      "footnoteRef": null,
+      "models": [
+        { "id": "deepseek-v4.1-flash", "name": "DeepSeek V4.1 Flash", "context": "200K", "maxOutput": "128K", "modality": "Text", "rateLimit": "5M TPD / 50M TPMo" },
+        { "id": "glm-5.3-flash", "name": "GLM 5.3 Flash", "context": "200K", "maxOutput": "128K", "modality": "Text", "rateLimit": "5M TPD / 50M TPMo" },
+        { "id": "mimo-2.6-flash", "name": "MiMo 2.6 Flash", "context": "200K", "maxOutput": "128K", "modality": "Text", "rateLimit": "5M TPD / 50M TPMo" },
+        { "id": "gpt-6-luna", "name": "GPT-6 Luna", "context": "200K", "maxOutput": "128K", "modality": "Text", "rateLimit": "5M TPD / 50M TPMo" },
+        { "id": "claude-fable-5.2", "name": "Claude Fable 5.2", "context": "200K", "maxOutput": "128K", "modality": "Text", "rateLimit": "20 RPD" }
+      ]
+    },
+    {
       "name": "Aion Labs",
       "category": "provider_api",
       "country": "IL",
