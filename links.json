@@ -47,6 +47,10 @@
 		"kind": "provider",
 		"url": "https://console.groq.com/keys"
 	},
+	"inpherio": {
+		"kind": "provider",
+		"url": "https://inpherio.co.uk/register"
+	},
 	"kilo-code": {
 		"kind": "provider",
 		"url": "https://app.kilo.ai/profile"
