@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-05T12:18:43.641Z",
+  "generatedAt": "2026-12-06T12:19:22.961Z",
   "summary": {
-    "facts": 406,
+    "facts": 422,
     "sourced": 192,
-    "unsourced": 214,
+    "unsourced": 230,
     "ok": 189,
     "quoteMissing": 3,
     "pageError": 0,
@@ -13,7 +13,7 @@
     "signals": 3,
     "modelsGone": 1,
     "modelsNew": 6,
-    "links": 46,
+    "links": 49,
     "linksBroken": 0,
     "linkSignals": 0
   },
@@ -2137,7 +2137,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 471,
+      "size": 464,
       "gone": [
         "recursive/flint-v1.0:free"
       ],
@@ -2219,6 +2219,15 @@
       "url": "https://console.groq.com/keys",
       "where": [
         "Groq url"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://inpherio.co.uk/register",
+      "where": [
+        "Inpherio url"
       ],
       "httpStatus": 200,
       "state": "OK",
@@ -2565,6 +2574,24 @@
       "httpStatus": 200,
       "state": "OK",
       "signal": false
+    },
+    {
+      "url": "https://inpherio.co.uk/free-models",
+      "where": [
+        "footnote 18"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://inpherio.co.uk/free-terms",
+      "where": [
+        "footnote 18"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
     }
   ],
   "pages": [
@@ -2823,14 +2850,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 631794,
+      "chars": 624576,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 77328,
+      "chars": 77331,
       "state": "OK",
       "error": null
     },
@@ -2886,7 +2913,7 @@
     {
       "url": "https://siliconflow.cn/pricing",
       "httpStatus": 200,
-      "chars": 4425,
+      "chars": 4424,
       "state": "OK",
       "error": null
     },
@@ -3318,6 +3345,86 @@
       "provider": "Groq",
       "model": "openai/gpt-oss-20b",
       "fact": "modality"
+    },
+    {
+      "provider": "Inpherio",
+      "model": null,
+      "fact": "freeTier"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:2b",
+      "fact": "listed"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:2b",
+      "fact": "context"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:2b",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:2b",
+      "fact": "modality"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:2b",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:0.8b",
+      "fact": "listed"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:0.8b",
+      "fact": "context"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:0.8b",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:0.8b",
+      "fact": "modality"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "qwen3.5:0.8b",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "granite3.3:2b",
+      "fact": "listed"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "granite3.3:2b",
+      "fact": "context"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "granite3.3:2b",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "granite3.3:2b",
+      "fact": "modality"
+    },
+    {
+      "provider": "Inpherio",
+      "model": "granite3.3:2b",
+      "fact": "rateLimit"
     },
     {
       "provider": "Kilo Code",
