@@ -154,7 +154,6 @@ OpenAI-compatible base URL: `https://generativelanguage.googleapis.com/v1beta/op
 | Gemini 3.6 Flash      | 1M      | 65K        | Text + Image + Audio + Video | —          |
 | Gemini 3.5 Flash-Lite | 1M      | 65K        | Text + Image + Audio + Video | —          |
 | Gemini 3.1 Flash-Lite | 1M      | 65K        | Text + Image + Audio + Video | —          |
-| Gemini 2.5 Flash      | 1M      | 65K        | Text + Image + Audio + Video | —          |
 | Gemini 2.5 Flash-Lite | 1M      | 65K        | Text + Image + Audio + Video | —          |
 | Gemma 4 31B           | 256K    | 32K        | Text + Image                 | —          |
 | Gemma 4 26B A4B       | 256K    | 32K        | Text + Image                 | —          |
@@ -265,10 +264,9 @@ API gateway whose `turbo` models answer with no key and no account. LLM7 no long
 
 Base URL: `https://api.llm7.io/v1`
 
-| Model Name       | Context | Max Output | Modality | Rate Limit    |
-| ---------------- | ------- | ---------- | -------- | ------------- |
-| `gpt-oss:20b`    | 128K    | —          | Text     | Not published |
-| codestral-latest | 32K     | —          | Text     | Not published |
+| Model Name    | Context | Max Output | Modality | Rate Limit    |
+| ------------- | ------- | ---------- | -------- | ------------- |
+| `gpt-oss:20b` | 128K    | —          | Text     | Not published |
 
 ### [ModelScope](https://go.manifest.build/modelscope) 🇨🇳
 
@@ -305,7 +303,6 @@ Base URL: `https://openrouter.ai/api/v1`
 | `google/gemma-4-31b-it:free`                         | 262K    | 32K        | Text + Image + Video         | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3.5-lightning:free`                 | 1M      | 65K        | Text                         | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3-ultra-550b-a55b:free`             | 1M      | 65K        | Text                         | 20 RPM, 50 RPD |
-| `recursive/flint-v1.0:free`                          | 262K    | 235K       | Text                         | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Text + Image + Video         | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K    | 65K        | Text + Image + Audio + Video | 20 RPM, 50 RPD |
 
@@ -347,10 +344,9 @@ Permanently free models, no credit card required. Identity verification required
 
 Base URL: `https://api.siliconflow.cn/v1`
 
-| Model Name                | Context | Max Output | Modality | Rate Limit |
-| ------------------------- | ------- | ---------- | -------- | ---------- |
-| `tencent/Hunyuan-MT-7B`   | —       | —          | Text     | —          |
-| `XingChenAGI/Xing4.0-29B` | —       | —          | Text     | —          |
+| Model Name              | Context | Max Output | Modality | Rate Limit |
+| ----------------------- | ------- | ---------- | -------- | ---------- |
+| `tencent/Hunyuan-MT-7B` | —       | —          | Text     | —          |
 
 ## Glossary
 

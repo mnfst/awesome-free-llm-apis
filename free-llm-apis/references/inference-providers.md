@@ -349,7 +349,6 @@ API gateway whose `turbo` models answer with no key and no account. LLM7 no long
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
 | `gpt-oss:20b` | 128K | Text | Not published |
-| `codestral-latest` | 32K | Text | Not published |
 
 ### Environment variable
 
@@ -508,7 +507,6 @@ curl -s https://integrate.api.nvidia.com/v1/chat/completions \
 | `google/gemma-4-31b-it:free` | 262K | Text + Image + Video | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3.5-lightning:free` | 1M | Text | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M | Text | 20 RPM, 50 RPD |
-| `recursive/flint-v1.0:free` | 262K | Text | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3.5-super-vl:free` | 1M | Text + Image + Video | 20 RPM, 50 RPD |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | Text + Image + Audio + Video | 20 RPM, 50 RPD |
 
@@ -677,7 +675,6 @@ Permanently free models, no credit card required. Identity verification required
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
 | `tencent/Hunyuan-MT-7B` | — | Text | — |
-| `XingChenAGI/Xing4.0-29B` | — | Text | — |
 
 ### Environment variable
 
