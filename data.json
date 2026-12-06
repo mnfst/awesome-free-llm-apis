@@ -562,14 +562,6 @@
           "maxOutput": "—",
           "modality": "Text",
           "rateLimit": "Not published"
-        },
-        {
-          "id": "codestral-latest",
-          "name": "codestral-latest",
-          "context": "32K",
-          "maxOutput": "—",
-          "modality": "Text",
-          "rateLimit": "Not published"
         }
       ]
     },
