@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-06T13:21:42.903Z",
+  "generatedAt": "2026-12-07T12:22:15.632Z",
   "summary": {
-    "facts": 422,
-    "sourced": 192,
-    "unsourced": 230,
-    "ok": 189,
-    "quoteMissing": 3,
+    "facts": 402,
+    "sourced": 185,
+    "unsourced": 217,
+    "ok": 185,
+    "quoteMissing": 0,
     "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
-    "signals": 3,
-    "modelsGone": 1,
-    "modelsNew": 6,
+    "signals": 0,
+    "modelsGone": 0,
+    "modelsNew": 5,
     "links": 49,
     "linksBroken": 0,
     "linkSignals": 0
@@ -785,50 +785,6 @@
       "current": "Text + Image + Audio + Video",
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite",
       "quote": "Inputs Text, Image, Video, Audio, and PDF",
-      "state": "OK",
-      "signal": false
-    },
-    {
-      "provider": "Google Gemini",
-      "model": "gemini-2.5-flash",
-      "fact": "listed",
-      "value": "yes",
-      "current": "yes",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "quote": "Input price Free of charge $0.30 (text / image / video) $1.00 (audio)",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
-      "provider": "Google Gemini",
-      "model": "gemini-2.5-flash",
-      "fact": "context",
-      "value": "1M",
-      "current": "1M",
-      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash",
-      "quote": "Input token limit 1,048,576",
-      "state": "OK",
-      "signal": false
-    },
-    {
-      "provider": "Google Gemini",
-      "model": "gemini-2.5-flash",
-      "fact": "maxOutput",
-      "value": "65K",
-      "current": "65K",
-      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash",
-      "quote": "Output token limit 65,536",
-      "state": "OK",
-      "signal": false
-    },
-    {
-      "provider": "Google Gemini",
-      "model": "gemini-2.5-flash",
-      "fact": "modality",
-      "value": "Text + Image + Audio + Video",
-      "current": "Text + Image + Audio + Video",
-      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash",
-      "quote": "Inputs Text, Images, Video, Audio",
       "state": "OK",
       "signal": false
     },
@@ -1669,17 +1625,6 @@
       "signal": false
     },
     {
-      "provider": "LLM7.io",
-      "model": "codestral-latest",
-      "fact": "listed",
-      "value": "yes",
-      "current": "yes",
-      "url": "https://api.llm7.io/v1/models",
-      "quote": "{\"id\":\"codestral-latest\",\"object\":\"model\"",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
       "provider": "ModelScope",
       "model": "Qwen/Qwen3.5-35B-A3B",
       "fact": "context",
@@ -1770,17 +1715,6 @@
     {
       "provider": "OpenRouter",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "rateLimit",
-      "value": "20 RPM, 50 RPD",
-      "current": "20 RPM, 50 RPD",
-      "url": "https://openrouter.ai/docs/api-reference/limits.md",
-      "quote": "Less than 10 | 20 | 50",
-      "state": "OK",
-      "signal": false
-    },
-    {
-      "provider": "OpenRouter",
-      "model": "recursive/flint-v1.0:free",
       "fact": "rateLimit",
       "value": "20 RPM, 50 RPD",
       "current": "20 RPM, 50 RPD",
@@ -2054,17 +1988,6 @@
       "signal": false
     },
     {
-      "provider": "SiliconFlow",
-      "model": "XingChenAGI/Xing4.0-29B",
-      "fact": "listed",
-      "value": "yes",
-      "current": "yes",
-      "url": "https://siliconflow.cn/pricing",
-      "quote": "Xing4.0-29B XingChenAGI/Xing4.0-29B 免费 免费",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
       "provider": "OVHcloud AI Endpoints",
       "model": "gpt-oss-120b",
       "fact": "context",
@@ -2138,14 +2061,11 @@
       "httpStatus": 200,
       "state": "OK",
       "size": 464,
-      "gone": [
-        "recursive/flint-v1.0:free"
-      ],
+      "gone": [],
       "new": [
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
-        "baidu/ernie-5.5-flash-preview:free",
         "liquid/lfm-3-1.7b:free",
         "particle-ai/particle-1:free"
       ]
@@ -2553,8 +2473,8 @@
       "where": [
         "footnote 15"
       ],
-      "httpStatus": 200,
-      "state": "OK",
+      "httpStatus": 429,
+      "state": "UNCHECKED",
       "signal": false
     },
     {
@@ -2662,13 +2582,6 @@
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-lite",
       "httpStatus": 200,
       "chars": 13404,
-      "state": "OK",
-      "error": null
-    },
-    {
-      "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash",
-      "httpStatus": 200,
-      "chars": 4199,
       "state": "OK",
       "error": null
     },
@@ -2850,14 +2763,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 624572,
+      "chars": 624730,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 77330,
+      "chars": 77329,
       "state": "OK",
       "error": null
     },
@@ -2906,14 +2819,14 @@
     {
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "httpStatus": 200,
-      "chars": 43870,
+      "chars": 43911,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://siliconflow.cn/pricing",
       "httpStatus": 200,
-      "chars": 4424,
+      "chars": 4381,
       "state": "OK",
       "error": null
     },
@@ -3064,11 +2977,6 @@
     {
       "provider": "Google Gemini",
       "model": "gemini-3.1-flash-lite",
-      "fact": "rateLimit"
-    },
-    {
-      "provider": "Google Gemini",
-      "model": "gemini-2.5-flash",
       "fact": "rateLimit"
     },
     {
@@ -3562,26 +3470,6 @@
       "fact": "rateLimit"
     },
     {
-      "provider": "LLM7.io",
-      "model": "codestral-latest",
-      "fact": "context"
-    },
-    {
-      "provider": "LLM7.io",
-      "model": "codestral-latest",
-      "fact": "maxOutput"
-    },
-    {
-      "provider": "LLM7.io",
-      "model": "codestral-latest",
-      "fact": "modality"
-    },
-    {
-      "provider": "LLM7.io",
-      "model": "codestral-latest",
-      "fact": "rateLimit"
-    },
-    {
       "provider": "ModelScope",
       "model": null,
       "fact": "freeTier"
@@ -3724,26 +3612,6 @@
     {
       "provider": "OpenRouter",
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "modality"
-    },
-    {
-      "provider": "OpenRouter",
-      "model": "recursive/flint-v1.0:free",
-      "fact": "listed"
-    },
-    {
-      "provider": "OpenRouter",
-      "model": "recursive/flint-v1.0:free",
-      "fact": "context"
-    },
-    {
-      "provider": "OpenRouter",
-      "model": "recursive/flint-v1.0:free",
-      "fact": "maxOutput"
-    },
-    {
-      "provider": "OpenRouter",
-      "model": "recursive/flint-v1.0:free",
       "fact": "modality"
     },
     {
@@ -4054,26 +3922,6 @@
     {
       "provider": "SiliconFlow",
       "model": "tencent/Hunyuan-MT-7B",
-      "fact": "rateLimit"
-    },
-    {
-      "provider": "SiliconFlow",
-      "model": "XingChenAGI/Xing4.0-29B",
-      "fact": "context"
-    },
-    {
-      "provider": "SiliconFlow",
-      "model": "XingChenAGI/Xing4.0-29B",
-      "fact": "maxOutput"
-    },
-    {
-      "provider": "SiliconFlow",
-      "model": "XingChenAGI/Xing4.0-29B",
-      "fact": "modality"
-    },
-    {
-      "provider": "SiliconFlow",
-      "model": "XingChenAGI/Xing4.0-29B",
       "fact": "rateLimit"
     }
   ]
