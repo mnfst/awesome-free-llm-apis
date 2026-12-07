@@ -20,6 +20,8 @@ jobs:
         run: node scripts/generate-readme.js
       - name: Verify generated endpoint labels
         run: node --test scripts/test-generated-endpoints.js
+      - name: Sponsor check rules
+        run: node --test scripts/test-check-sponsors.js
       - name: Sources and links still match data.json
         run: |
           git fetch -q origin main

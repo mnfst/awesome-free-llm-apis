@@ -16,6 +16,7 @@ try {
   for (const file of ['generate-readme.js', 'provider-setup.js']) {
     fs.copyFileSync(path.join(__dirname, file), path.join(root, 'scripts', file));
   }
+  fs.copyFileSync(path.join(__dirname, '..', 'sponsors.json'), path.join(root, 'sponsors.json'));
   const provider = (name, baseUrl) => ({
     name, baseUrl, category: 'provider_api', url: 'https://example.invalid/key', flag: '',
     description: 'Fictional fixture.', footnoteRef: null, models: [],
