@@ -15,6 +15,10 @@
 		"kind": "sponsor",
 		"url": "https://codingpass.ai"
 	},
+	"testmu": {
+		"kind": "sponsor",
+		"url": "https://www.testmuai.com/?utm_medium=sponsor&utm_source=awesome-free-llm-apis"
+	},
 	"aion-labs": {
 		"kind": "provider",
 		"url": "https://www.aionlabs.ai/app/api-keys/"
