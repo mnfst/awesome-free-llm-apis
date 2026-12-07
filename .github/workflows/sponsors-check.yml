@@ -1,0 +1,78 @@
+name: Sponsors check
+
+# Once a day, scripts/check-sponsors.js reads the contributions on Open
+# Collective and the dates in sponsors.json. When a sponsor has reached the end
+# of its paid term, this workflow opens a pull request that removes its logo.
+# Nothing is merged here. With the SLACK_WEBHOOK_URL secret, the pull request
+# and the warnings are also posted on Slack.
+
+on:
+  schedule:
+    - cron: '0 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sponsors-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.SEB_GITHUB_TOKEN }}
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      REPO: ${{ github.repository }}
+      BRANCH: sponsors/ended
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Check the sponsors
+        run: node scripts/check-sponsors.js --apply | tee "$RUNNER_TEMP/result.json"
+      - name: Open the pull request that removes the ended sponsors
+        id: pr
+        run: |
+          set -euo pipefail
+          result="$RUNNER_TEMP/result.json"
+          if [ "$(jq '.remove | length' "$result")" = "0" ]; then
+            echo "No sponsor to remove."
+            exit 0
+          fi
+          node scripts/generate-readme.js
+          node scripts/generate-skill.js
+          names="$(jq -r '[.remove[].name] | join(", ")' "$result")"
+          reasons="$(jq -r '.remove[] | "- \(.name): \(.reason)"' "$result")"
+          title="Remove $names: sponsorship ended"
+          body="$(printf '%s\n\n%s\n' "The sponsorship of $names has ended:" "$reasons")"
+          git config user.name "$(gh api user --jq '.name // .login')"
+          git config user.email "$(gh api user --jq '"\(.id)+\(.login)@users.noreply.github.com"')"
+          git checkout -q -B "$BRANCH"
+          git add sponsors.json README.md links.json free-llm-apis
+          git commit -q -m "$title" -m "$body"
+          git push -q --force origin "$BRANCH"
+          url="$(gh api "repos/$REPO/pulls?state=open&head=${REPO%%/*}:$BRANCH" --jq '.[0].html_url // empty')"
+          if [ -n "$url" ]; then
+            echo "The pull request is already open: $url"
+            exit 0
+          fi
+          url="$(gh pr create --repo "$REPO" --base main --head "$BRANCH" --title "$title" --body "$body")"
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+      - name: Post on Slack
+        if: env.SLACK_WEBHOOK_URL != ''
+        env:
+          PR_URL: ${{ steps.pr.outputs.url }}
+          PR_NAMES: ${{ steps.pr.outputs.names }}
+        run: |
+          set -euo pipefail
+          text="$(jq -r '.warn[] | "• \(.name): \(.message)"' "$RUNNER_TEMP/result.json")"
+          if [ -n "$PR_URL" ]; then
+            text="$(printf '%s\n%s' "• $PR_NAMES: the sponsorship ended. Merge this pull request to remove the logo: $PR_URL" "$text")"
+          fi
+          if [ -z "$text" ]; then exit 0; fi
+          jq -n --arg text "$(printf '*Sponsors of awesome-free-llm-apis*\n%s' "$text")" '{text: $text}' \
+            | curl -sS -f -X POST -H 'Content-Type: application/json' --data @- "$SLACK_WEBHOOK_URL" > /dev/null
