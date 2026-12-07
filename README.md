@@ -88,6 +88,14 @@
 				</picture>
 			</a>
 		</td>
+		<td align="center" width="300">
+			<a href="https://go.manifest.build/testmu">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/testmu-logo-dark.svg">
+					<img src="media/testmu-logo-light.svg" width="180" alt="TestMu AI">
+				</picture>
+			</a>
+		</td>
 	</tr>
 </table>
 
