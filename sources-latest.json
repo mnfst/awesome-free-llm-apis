@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:23:32.670Z",
+  "generatedAt": "2026-12-10T12:22:09.001Z",
   "summary": {
     "facts": 402,
     "sourced": 185,
@@ -12,7 +12,7 @@
     "rowGone": 0,
     "signals": 0,
     "modelsGone": 0,
-    "modelsNew": 6,
+    "modelsNew": 5,
     "links": 49,
     "linksBroken": 0,
     "linkSignals": 0
@@ -2060,15 +2060,14 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 475,
+      "size": 474,
       "gone": [],
       "new": [
         "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
-        "liquid/lfm-3-1.7b:free",
-        "particle-ai/particle-1:free"
+        "liquid/lfm-3-1.7b:free"
       ]
     }
   ],
@@ -2638,7 +2637,7 @@
     {
       "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/index.md",
       "httpStatus": 200,
-      "chars": 16362,
+      "chars": 16047,
       "state": "OK",
       "error": null
     },
@@ -2757,21 +2756,21 @@
     {
       "url": "https://kilo.ai/docs/gateway/authentication",
       "httpStatus": 200,
-      "chars": 4278,
+      "chars": 4411,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 647646,
+      "chars": 646167,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 75827,
+      "chars": 78099,
       "state": "OK",
       "error": null
     },
