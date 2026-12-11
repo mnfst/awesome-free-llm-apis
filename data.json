@@ -844,6 +844,50 @@
           "rateLimit": "—"
         }
       ]
+    },
+    {
+      "name": "Vaaya",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://vaaya.ai/free-llm-api/key",
+      "baseUrl": "https://vaaya.ai/api/llm/v1",
+      "description": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.",
+      "footnoteRef": 19,
+      "models": [
+        {
+          "id": "openai/gpt-oss-120b:free",
+          "name": "openai/gpt-oss-120b:free",
+          "context": "131K",
+          "maxOutput": "8K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 200,000 TPD"
+        },
+        {
+          "id": "deepseek/deepseek-v4-flash:free",
+          "name": "deepseek/deepseek-v4-flash:free",
+          "context": "1M",
+          "maxOutput": "8K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 200,000 TPD"
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "name": "google/gemma-4-26b-a4b-it:free",
+          "context": "262K",
+          "maxOutput": "8K",
+          "modality": "Text + Image",
+          "rateLimit": "30 RPM, 200,000 TPD"
+        },
+        {
+          "id": "openai/gpt-oss-20b:free",
+          "name": "openai/gpt-oss-20b:free",
+          "context": "131K",
+          "maxOutput": "8K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 200,000 TPD"
+        }
+      ]
     }
   ],
   "footnotes": [
@@ -906,6 +950,10 @@
     {
       "id": 18,
       "text": "Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change."
+    },
+    {
+      "id": 19,
+      "text": "The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api))."
     }
   ],
   "glossary": [
