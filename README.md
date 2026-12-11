@@ -47,7 +47,7 @@
 				</picture>
 			</a>
 			<br>
-			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools. Use code AWESOMELLM10: 10% off residential proxies.</sub>
+			<sub>Byteful supplies ethical residential, mobile, ISP, and datacenter proxies, plus scraping and AI automation tools.</sub>
 		</td>
 		<td align="center" width="400">
 			<a href="https://go.manifest.build/mozhenzhen">
