@@ -214,6 +214,34 @@
       ]
     },
     {
+      "name": "Inola",
+      "category": "provider_api",
+      "country": "LU",
+      "flag": "🇱🇺",
+      "url": "https://console.inola.ai/api-keys",
+      "baseUrl": "https://api.inola.ai/v1",
+      "description": "Permanent free plan, no credit card. About 25,000 documents (~25M input tokens) per month across all models. Specialized models trained by Inola that return answer probabilities instead of generated text: a decision model and an indirect prompt injection detector.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "decider-mini",
+          "name": "decider-mini",
+          "context": "~33K",
+          "maxOutput": "N/A (probabilities)",
+          "modality": "Text",
+          "rateLimit": "~25M tokens/month (shared)"
+        },
+        {
+          "id": "cordon-mini",
+          "name": "cordon-mini",
+          "context": "32K",
+          "maxOutput": "N/A (probabilities)",
+          "modality": "Text",
+          "rateLimit": "~25M tokens/month (shared)"
+        }
+      ]
+    },
+    {
       "name": "Z AI (Zhipu AI)",
       "category": "provider_api",
       "country": "CN",
