@@ -448,7 +448,7 @@
       "flag": "🇬🇧",
       "url": "https://inpherio.co.uk/register",
       "baseUrl": "https://inpherio.co.uk/v1",
-      "description": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.",
+      "description": "Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 25 free calls a day across them. One free account per person (no disposable inboxes; VPN and hosting sign-ups get no free models). A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.",
       "footnoteRef": 18,
       "models": [
         {
@@ -457,15 +457,15 @@
           "context": "262K",
           "maxOutput": "1K",
           "modality": "Text + Vision",
-          "rateLimit": "30 requests/hour, 100 RPD (shared)"
+          "rateLimit": "10 requests/hour, 25 RPD (shared)"
         },
         {
           "id": "qwen3.5:0.8b",
           "name": "qwen3.5:0.8b",
           "context": "262K",
-          "maxOutput": "1K",
+          "maxOutput": "600",
           "modality": "Text + Vision",
-          "rateLimit": "30 requests/hour, 100 RPD (shared)"
+          "rateLimit": "10 requests/hour, 25 RPD (shared)"
         },
         {
           "id": "granite3.3:2b",
@@ -473,7 +473,7 @@
           "context": "131K",
           "maxOutput": "300",
           "modality": "Text",
-          "rateLimit": "15 requests/hour, 100 RPD (shared)"
+          "rateLimit": "10 requests/hour, 25 RPD (shared)"
         }
       ]
     },
@@ -905,7 +905,7 @@
     },
     {
       "id": 18,
-      "text": "Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change."
+      "text": "Inpherio's free use: an account needs a verified email address; no card or credit. One free account per person: sign-ups from temporary/disposable inboxes are refused, Gmail-style aliases (dots, +tags) count as one address, accounts are limited per device and per network, and sign-ups from VPNs, proxies or hosting/cloud networks don't get free models. Each free model has its own hourly limit (10 calls an hour per person for chat models), and there are up to 25 free calls and 20,000 free tokens a day across all free models, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change."
     }
   ],
   "glossary": [
