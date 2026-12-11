@@ -9,6 +9,15 @@
 		"logoDark": "media/byteful-logo.svg"
 	},
 	{
+		"name": "Mozhenzhen",
+		"url": "https://mozhenzhen.com/go/awesome-free-llm-apis",
+		"tier": "gold",
+		"manual": true,
+		"tagline": "Compare AI prices & verify models free",
+		"logoLight": "media/mozhenzhen-logo-light.png",
+		"logoDark": "media/mozhenzhen-logo-dark.png"
+	},
+	{
 		"name": "Okapi",
 		"url": "https://okapi.bot/go/awesome-free-llm-apis",
 		"tier": "sponsor",
