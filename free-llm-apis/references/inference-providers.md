@@ -708,3 +708,57 @@ curl -s https://api.siliconflow.cn/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{"model": "tencent/Hunyuan-MT-7B", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
+
+---
+
+## Vaaya 🇺🇸
+
+Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.
+
+**Notes:** The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)).
+
+**Get a key:** https://vaaya.ai/free-llm-api/key
+
+**OpenAI-compatible base URL:** `https://vaaya.ai/api/llm/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `openai/gpt-oss-120b:free` | 131K | Text (reasoning) | 30 RPM, 200,000 TPD |
+| `deepseek/deepseek-v4-flash:free` | 1M | Text (reasoning) | 30 RPM, 200,000 TPD |
+| `google/gemma-4-26b-a4b-it:free` | 262K | Text + Image | 30 RPM, 200,000 TPD |
+| `openai/gpt-oss-20b:free` | 131K | Text (reasoning) | 30 RPM, 200,000 TPD |
+
+### Environment variable
+
+```bash
+export VAAYA_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["VAAYA_API_KEY"],
+    base_url="https://vaaya.ai/api/llm/v1",
+)
+
+response = client.chat.completions.create(
+    model="openai/gpt-oss-120b:free",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://vaaya.ai/api/llm/v1/chat/completions \
+  -H "Authorization: Bearer $VAAYA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "openai/gpt-oss-120b:free", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
