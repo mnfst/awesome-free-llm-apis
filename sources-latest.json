@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:23:12.461Z",
+  "generatedAt": "2026-12-13T12:20:10.233Z",
   "summary": {
     "facts": 423,
     "sourced": 185,
@@ -2781,14 +2781,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 634822,
+      "chars": 634819,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 73456,
+      "chars": 78904,
       "state": "OK",
       "error": null
     },
@@ -2809,7 +2809,7 @@
     {
       "url": "https://docs.api.nvidia.com/nim/docs/product",
       "httpStatus": 200,
-      "chars": 8599,
+      "chars": 7987,
       "state": "OK",
       "error": null
     },
