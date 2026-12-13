@@ -888,6 +888,66 @@
           "rateLimit": "30 RPM, 200,000 TPD"
         }
       ]
+    },
+    {
+      "name": "WowRouter",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://wowrouter.org/free",
+      "baseUrl": "https://api.wowrouter.org/v1",
+      "description": "Permanent free tier, no credit card and no balance needed. 31 models priced $0 in the public catalog; the open-weight ones are listed below. 1,000 RPM per API key, no daily cap. OpenAI-compatible.",
+      "footnoteRef": 20,
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-free",
+          "name": "deepseek/deepseek-v4.1-flash-free",
+          "context": "1M",
+          "maxOutput": "920K",
+          "modality": "Text",
+          "rateLimit": "1,000 RPM"
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro:free",
+          "name": "moonshotai/kimi-k3.1-pro:free",
+          "context": "1M",
+          "maxOutput": "676K",
+          "modality": "Text",
+          "rateLimit": "1,000 RPM"
+        },
+        {
+          "id": "mistralai/mistral-large-4-0:free",
+          "name": "mistralai/mistral-large-4-0:free",
+          "context": "1M",
+          "maxOutput": "256K",
+          "modality": "Text",
+          "rateLimit": "1,000 RPM"
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "context": "1M",
+          "maxOutput": "64K",
+          "modality": "Text",
+          "rateLimit": "1,000 RPM"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning:free",
+          "name": "nvidia/nemotron-3.5-lightning:free",
+          "context": "1M",
+          "maxOutput": "64K",
+          "modality": "Text",
+          "rateLimit": "1,000 RPM"
+        },
+        {
+          "id": "stepfun/step-5:free",
+          "name": "stepfun/step-5:free",
+          "context": "1M",
+          "maxOutput": "62K",
+          "modality": "Text",
+          "rateLimit": "1,000 RPM"
+        }
+      ]
     }
   ],
   "footnotes": [
@@ -954,6 +1014,10 @@
     {
       "id": 19,
       "text": "The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api))."
+    },
+    {
+      "id": 20,
+      "text": "WowRouter's free tier has no end date and needs no credit card or account balance: a new account with a zero balance can call the $0 models (see the [free page](https://wowrouter.org/free), which renders the live limits). The limit is 1,000 requests per minute per API key, with no tokens-per-minute or daily cap. Only open-weight free models are listed here; the full free catalog (31 models) is at [wowrouter.org/models?price=free](https://wowrouter.org/models?price=free) and in the public [GET /v1/models](https://api.wowrouter.org/v1/models) response (`pricing.is_free`). The catalog can add or remove free models over time."
     }
   ],
   "glossary": [
