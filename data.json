@@ -888,6 +888,25 @@
           "rateLimit": "30 RPM, 200,000 TPD"
         }
       ]
+    },
+    {
+      "name": "aichat.fyi",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://aichat.fyi",
+      "baseUrl": "https://aichat.fyi/v1",
+      "description": "Permanent free tier, no credit card, no signup, and no API key required. Open-weight inference gated by lightweight per-request SHA-256 micro-PoW (solved automatically in-process by the zero-dependency localhost proxy `https://aichat.fyi/proxy.mjs` or `pip install qwencoin`, speaking OpenAI, Anthropic, OpenRouter, and Ollama simultaneously).",
+      "models": [
+        {
+          "id": "staccs/Qwen3.5-9B-Ablit-Qwencoin-GGUF",
+          "name": "Qwen3.5 9B Ablit (Qwencoin)",
+          "context": "65K",
+          "maxOutput": "4K",
+          "modality": "Text, Image -> Text",
+          "rateLimit": "Per-request SHA-256 micro-PoW (no daily credit expiry)"
+        }
+      ]
     }
   ],
   "footnotes": [

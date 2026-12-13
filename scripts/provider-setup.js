@@ -27,6 +27,7 @@ const SETUP = {
   'ovhcloud ai endpoints': { env: 'OVH_API_KEY', keyless: true, noBearer: true },
   'siliconflow':           { env: 'SILICONFLOW_API_KEY' },
   'vaaya':                 { env: 'VAAYA_API_KEY' },
+  'aichat.fyi':            { env: 'AICHAT_API_KEY', keyless: true, noBearer: true },
 };
 
 module.exports = SETUP;
