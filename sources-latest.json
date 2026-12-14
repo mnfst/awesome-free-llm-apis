@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-13T12:20:10.233Z",
+  "generatedAt": "2026-12-14T12:21:37.786Z",
   "summary": {
     "facts": 423,
     "sourced": 185,
     "unsourced": 238,
-    "ok": 185,
-    "quoteMissing": 0,
+    "ok": 179,
+    "quoteMissing": 6,
     "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
-    "signals": 0,
+    "signals": 6,
     "modelsGone": 0,
-    "modelsNew": 5,
+    "modelsNew": 7,
     "links": 51,
     "linksBroken": 0,
     "linkSignals": 0
@@ -1335,8 +1335,8 @@
       "current": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD",
       "url": "https://console.groq.com/docs/rate-limits",
       "quote": "openai/gpt-oss-120b 30 1k 8k 200k",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Groq",
@@ -1346,8 +1346,8 @@
       "current": "yes",
       "url": "https://console.groq.com/docs/rate-limits",
       "quote": "openai/gpt-oss-120b 30 1k 8k 200k",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Groq",
@@ -1379,8 +1379,8 @@
       "current": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD",
       "url": "https://console.groq.com/docs/rate-limits",
       "quote": "openai/gpt-oss-20b 30 1k 8k 200k",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Groq",
@@ -1390,8 +1390,8 @@
       "current": "yes",
       "url": "https://console.groq.com/docs/rate-limits",
       "quote": "openai/gpt-oss-20b 30 1k 8k 200k",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Groq",
@@ -1423,8 +1423,8 @@
       "current": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD",
       "url": "https://console.groq.com/docs/rate-limits",
       "quote": "qwen/qwen3.8-27b 30 1k 8k 200k",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Groq",
@@ -1434,8 +1434,8 @@
       "current": "yes",
       "url": "https://console.groq.com/docs/rate-limits",
       "quote": "qwen/qwen3.8-27b 30 1k 8k 200k",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Groq",
@@ -2060,14 +2060,16 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 466,
+      "size": 468,
       "gone": [],
       "new": [
         "meta/muse-ember-1.1:free",
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
-        "liquid/lfm-3-1.7b:free"
+        "liquid/lfm-3-1.7b:free",
+        "~z-ai/glm-latest:free",
+        "z-ai/glm-5.3:free"
       ]
     }
   ],
@@ -2781,14 +2783,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 634819,
+      "chars": 639135,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 78904,
+      "chars": 78898,
       "state": "OK",
       "error": null
     },
@@ -2844,7 +2846,7 @@
     {
       "url": "https://siliconflow.cn/pricing",
       "httpStatus": 200,
-      "chars": 5499,
+      "chars": 5523,
       "state": "OK",
       "error": null
     },
