@@ -421,7 +421,7 @@
           "context": "131K",
           "maxOutput": "65K",
           "modality": "Text",
-          "rateLimit": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD"
+          "rateLimit": "10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD"
         },
         {
           "id": "openai/gpt-oss-20b",
@@ -429,7 +429,7 @@
           "context": "131K",
           "maxOutput": "65K",
           "modality": "Text",
-          "rateLimit": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD"
+          "rateLimit": "10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD"
         },
         {
           "id": "qwen/qwen3.8-27b",
@@ -437,7 +437,7 @@
           "context": "131K",
           "maxOutput": "16K",
           "modality": "Text + Image",
-          "rateLimit": "30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD"
+          "rateLimit": "10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD"
         }
       ]
     },
@@ -897,7 +897,7 @@
     },
     {
       "id": 2,
-      "text": "Groq shut down qwen/qwen3.6-27b on September 14, 2026 (replaced by qwen/qwen3.8-27b) and groq/compound and groq/compound-mini on September 21, 2026 ([deprecations](https://console.groq.com/docs/deprecations)). Free-plan limits vary by model; the chat models listed get 30 RPM, 1,000 RPD, 8,000 TPM, and 200,000 TPD on the official [Free Plan Limits](https://console.groq.com/docs/rate-limits) table. Exact organization limits are on the account limits page."
+      "text": "Groq shut down qwen/qwen3.6-27b on September 14, 2026 (replaced by qwen/qwen3.8-27b) and groq/compound and groq/compound-mini on September 21, 2026 ([deprecations](https://console.groq.com/docs/deprecations)). Free-plan limits vary by model; the chat models listed get 10 RPM, 100 RPD, 8,000 TPM, and 200,000 TPD on the official [Free Plan Limits](https://console.groq.com/docs/rate-limits) table. Exact organization limits are on the account limits page."
     },
     {
       "id": 4,
