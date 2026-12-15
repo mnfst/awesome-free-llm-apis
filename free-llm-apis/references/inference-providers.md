@@ -175,7 +175,7 @@ curl -s https://proxy.gonkabroker.com/v1/chat/completions \
 
 Free tier, no credit card. Ultra-fast LPU inference.
 
-**Notes:** Groq shut down qwen/qwen3.6-27b on September 14, 2026 (replaced by qwen/qwen3.8-27b) and groq/compound and groq/compound-mini on September 21, 2026 ([deprecations](https://console.groq.com/docs/deprecations)). Free-plan limits vary by model; the chat models listed get 30 RPM, 1,000 RPD, 8,000 TPM, and 200,000 TPD on the official [Free Plan Limits](https://console.groq.com/docs/rate-limits) table. Exact organization limits are on the account limits page.
+**Notes:** Groq shut down qwen/qwen3.6-27b on September 14, 2026 (replaced by qwen/qwen3.8-27b) and groq/compound and groq/compound-mini on September 21, 2026 ([deprecations](https://console.groq.com/docs/deprecations)). Free-plan limits vary by model; the chat models listed get 10 RPM, 100 RPD, 8,000 TPM, and 200,000 TPD on the official [Free Plan Limits](https://console.groq.com/docs/rate-limits) table. Exact organization limits are on the account limits page.
 
 **Get a key:** https://console.groq.com/keys
 
@@ -185,9 +185,9 @@ Free tier, no credit card. Ultra-fast LPU inference.
 
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
-| `openai/gpt-oss-120b` | 131K | Text | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
-| `openai/gpt-oss-20b` | 131K | Text | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
-| `qwen/qwen3.8-27b` | 131K | Text + Image | 30 RPM, 1,000 RPD, 8,000 TPM, 200,000 TPD |
+| `openai/gpt-oss-120b` | 131K | Text | 10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD |
+| `openai/gpt-oss-20b` | 131K | Text | 10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD |
+| `qwen/qwen3.8-27b` | 131K | Text + Image | 10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD |
 
 ### Environment variable
 
