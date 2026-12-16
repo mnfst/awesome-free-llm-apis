@@ -45,9 +45,10 @@ Ask the user what matters most, then recommend accordingly:
 After setup, use this to verify any provider:
 
 ```python
+import os
 from openai import OpenAI
 
-client = OpenAI(api_key="KEY", base_url="BASE_URL")
+client = OpenAI(api_key=os.environ["PROVIDER_API_KEY"], base_url="BASE_URL")
 
 response = client.chat.completions.create(
     model="MODEL_NAME",
@@ -57,7 +58,7 @@ response = client.chat.completions.create(
 print(response.choices[0].message.content)
 ```
 
-Replace KEY, BASE_URL, and MODEL_NAME with values from the provider's setup guide.
+Replace BASE_URL and MODEL_NAME with values from the provider's setup guide, and `PROVIDER_API_KEY` with the environment variable named there. The key stays in the environment: never write it in the code or in the chat.
 
 ## Key Notes
 
@@ -67,3 +68,7 @@ Replace KEY, BASE_URL, and MODEL_NAME with values from the provider's setup guid
 - Free tiers, model lists, and limits change often. The reference files are generated from `data.json`; check the provider's own docs before relying on a limit.
 - "Limits undocumented" = the provider doesn't publish rate limits.
 - Don't hardcode API keys. Use environment variables or a secrets manager.
+
+## About
+
+Maintained by [Manifest](https://manifest.build). Source: [mnfst/awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis).
