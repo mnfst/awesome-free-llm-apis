@@ -63,6 +63,16 @@
 	<tr></tr>
 	<tr>
 		<td align="center" width="400">
+			<a href="https://go.manifest.build/scrapely">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/scrapely-logo-dark.png">
+					<img src="media/scrapely-logo-light.png" width="224" alt="Scrape.ly">
+				</picture>
+			</a>
+			<br>
+			<sub>Scrape.ly: web scraping and live web data for AI agents, via MCP or API.</sub>
+		</td>
+		<td align="center" width="400">
 			<a href="https://opencollective.com/awesome-free-llm-apis/contribute/gold-sponsor-107646">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/sponsor-slot-dark.svg">
@@ -70,7 +80,6 @@
 				</picture>
 			</a>
 		</td>
-		<td width="400"></td>
 	</tr>
 </table>
 
