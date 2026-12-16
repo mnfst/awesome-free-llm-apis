@@ -131,6 +131,8 @@
 - [Provider APIs](#provider-apis)
 - [Inference providers](#inference-providers)
 - [Glossary](#glossary)
+- [Agent skill](#agent-skill)
+- [Python package](#python-package)
 
 ## Provider APIs
 
@@ -401,6 +403,25 @@ Base URL: `https://vaaya.ai/api/llm/v1`
 | **TPM**      | Tokens per minute   |
 | **TPD**      | Tokens per day      |
 | **RPS**      | Requests per second |
+
+## Agent skill
+
+[![skills.sh](https://skills.sh/b/mnfst/awesome-free-llm-apis)](https://skills.sh/mnfst/awesome-free-llm-apis)
+
+This list ships as an agent skill. Your agent picks a free provider with you and sets up the key.
+
+```bash
+npx skills add mnfst/awesome-free-llm-apis
+```
+
+## Python package
+
+The same data is on [PyPI](https://pypi.org/project/free-llm-apis/), as a library and a command line tool.
+
+```bash
+pip install free-llm-apis
+free-llm-apis groq
+```
 
 ## Contributing
 

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "free-llm-apis"
+version = "0.1.0"
+description = "LLM APIs with a permanent free tier: providers, models, rate limits and base URLs, from the Awesome Free LLM APIs list."
+readme = "README.md"
+license = "CC0-1.0"
+requires-python = ">=3.9"
+authors = [{ name = "Sébastien Conejo" }]
+keywords = ["llm", "free", "api", "openai-compatible", "free tier", "ai agents"]
+classifiers = [
+	"Programming Language :: Python :: 3",
+	"Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/mnfst/awesome-free-llm-apis"
+Repository = "https://github.com/mnfst/awesome-free-llm-apis"
+Issues = "https://github.com/mnfst/awesome-free-llm-apis/issues"
+
+[project.scripts]
+free-llm-apis = "free_llm_apis.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["free_llm_apis"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"../data.json" = "free_llm_apis/data.json"
+
+[tool.hatch.build.targets.sdist.force-include]
+"../data.json" = "free_llm_apis/data.json"
