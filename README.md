@@ -132,6 +132,7 @@
 - [Inference providers](#inference-providers)
 - [Glossary](#glossary)
 - [Agent skill](#agent-skill)
+- [Python package](#python-package)
 
 ## Provider APIs
 
@@ -411,6 +412,15 @@ This list ships as an agent skill. Your agent picks a free provider with you and
 
 ```bash
 npx skills add mnfst/awesome-free-llm-apis
+```
+
+## Python package
+
+The same data is on [PyPI](https://pypi.org/project/free-llm-apis/), as a library and a command line tool.
+
+```bash
+pip install free-llm-apis
+free-llm-apis groq
 ```
 
 ## Contributing
