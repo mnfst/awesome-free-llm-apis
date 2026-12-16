@@ -383,6 +383,8 @@ Base URL: `https://vaaya.ai/api/llm/v1`
 | `google/gemma-4-26b-a4b-it:free`  | 262K    | 8K         | Text + Image     | 30 RPM, 200,000 TPD |
 | `openai/gpt-oss-20b:free`         | 131K    | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD |
 
+  * [GrexLabs](https://grexlabs.in) - OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint. Free unlimited tier with 21 keyless free models, no API key required, no credit card. [#opensource](https://github.com/grexlabs/Grexlabs)
+
 ## Glossary
 
 | Abbreviation | Meaning             |
