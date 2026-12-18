@@ -226,9 +226,9 @@ curl -s https://api.groq.com/openai/v1/chat/completions \
 
 ## Inpherio 🇬🇧
 
-Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.
+Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.
 
-**Notes:** Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
+**Notes:** Inpherio's free use: an account needs a verified email address and two-factor sign-in (2FA); no card or credit (accounts that have topped up don't need 2FA). Free use is for one account per person and one per device: email aliases count as the same address, disposable email sign-ups are refused, and accounts created from a VPN, cloud server or hosting network get no free models. Each free model has its own hourly limit and reply cap, shown on its model page; across all free models an account gets up to 25 free calls and 20,000 tokens a day, one free request at a time, with prompts up to about 4,000 tokens. While an account has credit, its free limits are 3 times larger. The limits are on the [free models page](https://inpherio.co.uk/free-models) and each model page (e.g. [gemma4:e4b](https://inpherio.co.uk/models/gemma4:e4b)); full rules in the [free usage terms](https://inpherio.co.uk/free-terms). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
 
 **Get a key:** https://inpherio.co.uk/register
 
@@ -238,9 +238,10 @@ Permanent free tier, no credit card: any account with a verified email can call 
 
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
-| `qwen3.5:2b` | 262K | Text + Vision | 30 requests/hour, 100 RPD (shared) |
-| `qwen3.5:0.8b` | 262K | Text + Vision | 30 requests/hour, 100 RPD (shared) |
-| `granite3.3:2b` | 131K | Text | 15 requests/hour, 100 RPD (shared) |
+| `gemma4:e4b` | 131K | Text + Vision | 15 requests/hour, 25 RPD (shared) |
+| `qwen3.5:2b` | 262K | Text + Vision | 8 requests/hour, 25 RPD (shared) |
+| `qwen3.5:0.8b` | 262K | Text + Vision | 10 requests/hour, 25 RPD (shared) |
+| `granite3.3:2b` | 131K | Text | 8 requests/hour, 25 RPD (shared) |
 
 ### Environment variable
 
@@ -260,7 +261,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="qwen3.5:2b",
+    model="gemma4:e4b",
     messages=[{"role": "user", "content": "Say hello in one sentence."}],
 )
 print(response.choices[0].message.content)
@@ -272,7 +273,7 @@ print(response.choices[0].message.content)
 curl -s https://inpherio.co.uk/v1/chat/completions \
   -H "Authorization: Bearer $INPHERIO_API_KEY" \
   -H "Content-Type: application/json" \
-  -d '{"model": "qwen3.5:2b", "messages": [{"role": "user", "content": "Say hello"}]}'
+  -d '{"model": "gemma4:e4b", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
 
 ---

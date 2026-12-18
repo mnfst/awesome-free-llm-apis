@@ -264,15 +264,16 @@ Base URL: `https://api.groq.com/openai/v1`
 
 ### [Inpherio](https://go.manifest.build/inpherio) 🇬🇧
 
-Permanent free tier, no credit card: any account with a verified email can call the models marked Free*, up to 100 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible. [^18]
+Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible. [^18]
 
 Base URL: `https://inpherio.co.uk/v1`
 
-| Model Name      | Context | Max Output | Modality      | Rate Limit                         |
-| --------------- | ------- | ---------- | ------------- | ---------------------------------- |
-| `qwen3.5:2b`    | 262K    | 1K         | Text + Vision | 30 requests/hour, 100 RPD (shared) |
-| `qwen3.5:0.8b`  | 262K    | 1K         | Text + Vision | 30 requests/hour, 100 RPD (shared) |
-| `granite3.3:2b` | 131K    | 300        | Text          | 15 requests/hour, 100 RPD (shared) |
+| Model Name      | Context | Max Output | Modality      | Rate Limit                        |
+| --------------- | ------- | ---------- | ------------- | --------------------------------- |
+| `gemma4:e4b`    | 131K    | 1K         | Text + Vision | 15 requests/hour, 25 RPD (shared) |
+| `qwen3.5:2b`    | 262K    | 1K         | Text + Vision | 8 requests/hour, 25 RPD (shared)  |
+| `qwen3.5:0.8b`  | 262K    | 600        | Text + Vision | 10 requests/hour, 25 RPD (shared) |
+| `granite3.3:2b` | 131K    | 400        | Text          | 8 requests/hour, 25 RPD (shared)  |
 
 ### [Kilo Code](https://go.manifest.build/kilo-code) 🇺🇸
 
@@ -431,5 +432,5 @@ Know a free tier that's missing? [Open a PR](contributing.md). Include the provi
 [^15]: NVIDIA does not publish a public RPM/RPD table for hosted NIM endpoints. The official FAQ says the rate of requests varies per model and may vary with the number of concurrent users, and that you should check your account at build.nvidia.com ([NIM FAQ](https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317)). Hosted endpoints are for prototyping, research, development, and testing; production use requires an NVIDIA AI Enterprise license.
 [^16]: AxForge's free tier: every new account gets 3M tokens every 30 days, counted across all its serverless models, after a card check: a card is required but nothing is charged ([pricing](https://axforge.ai/pricing/)). After that, calls are paid from a prepaid balance. `qwen3.8-27b` serves up to 16 concurrent sequences, then requests queue. Hosted on AxForge's own hardware in Stockholm, Sweden; prompts and completions are not stored, not logged and never used for training.
 [^17]: Runcrate's free usage is the workspace's: every key and member of the workspace shares it. It is counted by the week, which resets every Monday, and free requests stop until it resets when it runs out. The API keys page shows how much is used and when it resets. The no-card free usage applies to GitHub sign-ins only; with a Google sign-up a card on file is needed to use free models. Past the free usage, requests stop unless the workspace has added credit. Details on the [free inference page](https://www.runcrate.ai/inference/free).
-[^18]: Inpherio's free use: an account needs a verified email address; no card or credit. Each free model has its own hourly limit, and there are up to 100 free calls a day across all free models plus a daily token allowance, one free request at a time; free calls also cap the reply and prompt length. The per-model limits are listed on the [free models page](https://inpherio.co.uk/free-models) ([terms](https://inpherio.co.uk/free-terms)). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
+[^18]: Inpherio's free use: an account needs a verified email address and two-factor sign-in (2FA); no card or credit (accounts that have topped up don't need 2FA). Free use is for one account per person and one per device: email aliases count as the same address, disposable email sign-ups are refused, and accounts created from a VPN, cloud server or hosting network get no free models. Each free model has its own hourly limit and reply cap, shown on its model page; across all free models an account gets up to 25 free calls and 20,000 tokens a day, one free request at a time, with prompts up to about 4,000 tokens. While an account has credit, its free limits are 3 times larger. The limits are on the [free models page](https://inpherio.co.uk/free-models) and each model page (e.g. [gemma4:e4b](https://inpherio.co.uk/models/gemma4:e4b)); full rules in the [free usage terms](https://inpherio.co.uk/free-terms). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
 [^19]: The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)).
