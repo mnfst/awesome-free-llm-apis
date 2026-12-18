@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Add a provider
+    url: https://github.com/mnfst/awesome-free-llm-apis/blob/main/contributing.md
+    about: Providers are added through a pull request on data.json. The contributing guide gives the rules and the format.
+  - name: Report a security problem
+    url: https://github.com/mnfst/awesome-free-llm-apis/security/advisories/new
+    about: Report it privately, not in a public issue.
