@@ -1,0 +1,33 @@
+name: Wrong or outdated entry
+description: A provider or model in the list no longer matches what the provider says.
+labels: [bug]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider
+      placeholder: Groq
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Leave empty if the change concerns the whole provider.
+      placeholder: openai/gpt-oss-120b
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+      description: What the list says, and what the provider says today.
+      placeholder: The list says 30 RPM. The rate limits page now says 10 RPM.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A page the provider controls, or its public model catalog. Without one, the entry stays as it is.
+      placeholder: https://console.groq.com/docs/rate-limits
+    validations:
+      required: true

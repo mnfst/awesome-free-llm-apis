@@ -1,0 +1,20 @@
+name: Something else
+description: A problem or an idea about the README, the agent skill or the scripts.
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where
+      options:
+        - README
+        - Agent skill (free-llm-apis)
+        - Scripts or CI
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens, or what you suggest
+    validations:
+      required: true
