@@ -260,7 +260,7 @@ const parts = [
 	'',
 	'## Contributing',
 	'',
-	'Know a free tier that\'s missing? [Open a PR](contributing.md). Include the provider, endpoint, rate limits (link to their docs), and a few notable models. Trial credits and time-limited promos don\'t count.',
+	'Know a free tier that\'s missing? Read the [contributing guide](contributing.md) and open a pull request.',
 	'',
 	footnoteLines,
 	'',
