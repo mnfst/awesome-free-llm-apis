@@ -58,6 +58,59 @@ curl -s https://api.axforge.ai/v1/chat/completions \
 
 ---
 
+## CLōD 🇨🇦
+
+Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible.
+
+**Notes:** CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing)).
+
+**Get a key:** https://app.clod.io
+
+**OpenAI-compatible base URL:** `https://api.clod.io/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `clod/gemma-4-31b-it` | 256K | Text + Image | 50 RPD, 200K TPD (shared) |
+| `clod/qwen3p5-9b` | 262K | Text + Image | 50 RPD, 200K TPD (shared) |
+| `clod/trinity-mini` | 128K | Text (reasoning) | 50 RPD, 200K TPD (shared) |
+
+### Environment variable
+
+```bash
+export CLOD_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["CLOD_API_KEY"],
+    base_url="https://api.clod.io/v1",
+)
+
+response = client.chat.completions.create(
+    model="clod/gemma-4-31b-it",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.clod.io/v1/chat/completions \
+  -H "Authorization: Bearer $CLOD_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "clod/gemma-4-31b-it", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
 ## Cloudflare Workers AI 🇺🇸
 
 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier.

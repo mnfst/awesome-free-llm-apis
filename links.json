@@ -47,6 +47,10 @@
 		"kind": "provider",
 		"url": "https://console.axforge.ai/"
 	},
+	"cl-d": {
+		"kind": "provider",
+		"url": "https://app.clod.io"
+	},
 	"cloudflare-workers-ai": {
 		"kind": "provider",
 		"url": "https://dash.cloudflare.com/profile/api-tokens"

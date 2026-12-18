@@ -219,6 +219,18 @@ Base URL: `https://api.axforge.ai/v1`
 | glm-5.3-flash      | 500K    | 64K        | Text + Vision | 3M tokens/30 days (shared) |
 | mimo-v2.6-flash    | 262K    | 64K        | Text + Vision | 3M tokens/30 days (shared) |
 
+### [CLōD](https://go.manifest.build/cl-d) 🇨🇦
+
+Permanent free tier, no credit card: 50 requests and 200K tokens per day, shared across the free text models. Open models hosted on CLōD's own infrastructure. OpenAI SDK-compatible. [^20]
+
+Base URL: `https://api.clod.io/v1`
+
+| Model Name            | Context | Max Output | Modality         | Rate Limit                |
+| --------------------- | ------- | ---------- | ---------------- | ------------------------- |
+| `clod/gemma-4-31b-it` | 256K    | 2K         | Text + Image     | 50 RPD, 200K TPD (shared) |
+| `clod/qwen3p5-9b`     | 262K    | 2K         | Text + Image     | 50 RPD, 200K TPD (shared) |
+| `clod/trinity-mini`   | 128K    | 2K         | Text (reasoning) | 50 RPD, 200K TPD (shared) |
+
 ### [Cloudflare Workers AI](https://go.manifest.build/cloudflare-workers-ai) 🇺🇸
 
 10,000 Neurons/day free, no credit card required. 60+ models available on the free tier. [^11]
@@ -434,3 +446,4 @@ Know a free tier that's missing? [Open a PR](contributing.md). Include the provi
 [^17]: Runcrate's free usage is the workspace's: every key and member of the workspace shares it. It is counted by the week, which resets every Monday, and free requests stop until it resets when it runs out. The API keys page shows how much is used and when it resets. The no-card free usage applies to GitHub sign-ins only; with a Google sign-up a card on file is needed to use free models. Past the free usage, requests stop unless the workspace has added credit. Details on the [free inference page](https://www.runcrate.ai/inference/free).
 [^18]: Inpherio's free use: an account needs a verified email address and two-factor sign-in (2FA); no card or credit (accounts that have topped up don't need 2FA). Free use is for one account per person and one per device: email aliases count as the same address, disposable email sign-ups are refused, and accounts created from a VPN, cloud server or hosting network get no free models. Each free model has its own hourly limit and reply cap, shown on its model page; across all free models an account gets up to 25 free calls and 20,000 tokens a day, one free request at a time, with prompts up to about 4,000 tokens. While an account has credit, its free limits are 3 times larger. The limits are on the [free models page](https://inpherio.co.uk/free-models) and each model page (e.g. [gemma4:e4b](https://inpherio.co.uk/models/gemma4:e4b)); full rules in the [free usage terms](https://inpherio.co.uk/free-terms). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
 [^19]: The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)).
+[^20]: CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing)).
