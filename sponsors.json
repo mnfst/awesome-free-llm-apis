@@ -12,7 +12,7 @@
 		"name": "Mozhenzhen",
 		"url": "https://mozhenzhen.com/go/awesome-free-llm-apis",
 		"tier": "gold",
-		"manual": true,
+		"until": "2027-01-11",
 		"tagline": "Compare AI prices & verify models free",
 		"logoLight": "media/mozhenzhen-logo-light.png",
 		"logoDark": "media/mozhenzhen-logo-dark.png"
@@ -22,7 +22,7 @@
 		"link": "scrapely",
 		"url": "https://scrape.ly/mcp?utm_source=awesome-free-llm-apis&utm_medium=sponsor&utm_campaign=gold-2026-12",
 		"tier": "gold",
-		"manual": true,
+		"collective": "guest-6eadf2ee",
 		"tagline": "Scrape.ly: web scraping and live web data for AI agents, via MCP or API.",
 		"logoLight": "media/scrapely-logo-light.png",
 		"logoDark": "media/scrapely-logo-dark.png"
