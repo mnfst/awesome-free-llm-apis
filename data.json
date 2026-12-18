@@ -362,6 +362,90 @@
       ]
     },
     {
+      "name": "GenMagic",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://genmagic.co/get-api-key",
+      "baseUrl": "https://genmagic.co/api/v1",
+      "description": "Permanent free tier on `:free` open-weight text models (50 requests/day per verified account, no credit card required). OpenAI-compatible endpoint.",
+      "footnoteRef": 20,
+      "models": [
+        {
+          "id": "z-ai/glm-5.3:free",
+          "name": "z-ai/glm-5.3:free",
+          "context": "1M",
+          "maxOutput": "944K",
+          "modality": "Text",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-super-vl:free",
+          "name": "nvidia/nemotron-3.5-super-vl:free",
+          "context": "1M",
+          "maxOutput": "131K",
+          "modality": "Text + Vision",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "nvidia/nemotron-3.5-lightning:free",
+          "name": "nvidia/nemotron-3.5-lightning:free",
+          "context": "1M",
+          "maxOutput": "65K",
+          "modality": "Text",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "context": "1M",
+          "maxOutput": "65K",
+          "modality": "Text",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "google/gemma-4-31b-it:free",
+          "name": "google/gemma-4-31b-it:free",
+          "context": "262K",
+          "maxOutput": "33K",
+          "modality": "Text + Vision",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "google/gemma-4-26b-a4b-it:free",
+          "name": "google/gemma-4-26b-a4b-it:free",
+          "context": "262K",
+          "maxOutput": "33K",
+          "modality": "Text + Vision",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
+          "name": "recursive/flint-v1.1:free",
+          "context": "262K",
+          "maxOutput": "236K",
+          "modality": "Text",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+          "context": "256K",
+          "maxOutput": "65K",
+          "modality": "Text + Audio + Vision",
+          "rateLimit": "50 RPD"
+        },
+        {
+          "id": "liquid/lfm-3-1.7b:free",
+          "name": "liquid/lfm-3-1.7b:free",
+          "context": "262K",
+          "maxOutput": "8K",
+          "modality": "Text",
+          "rateLimit": "50 RPD"
+        }
+      ]
+    },
+    {
       "name": "Gonka Broker",
       "category": "inference_provider",
       "country": "US",
@@ -954,6 +1038,10 @@
     {
       "id": 19,
       "text": "The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api))."
+    },
+    {
+      "id": 20,
+      "text": "GenMagic's `:free` text models allow up to 50 requests/day per account with a verified email address and no credit card or balance required ([API docs](https://genmagic.co/developers), [models catalog](https://genmagic.co/models)). Paid models on the same key use pay-as-you-go prepaid credit, and prompts are never used to train models."
     }
   ],
   "glossary": [
