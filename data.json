@@ -894,7 +894,7 @@
       "category": "inference_provider",
       "country": "US",
       "flag": "🇺🇸",
-      "url": "https://vaaya.ai/free-llm-api/key?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=mnfst",
+      "url": "https://vaaya.ai/free-llm-api/key",
       "baseUrl": "https://vaaya.ai/api/llm/v1",
       "description": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old.",
       "footnoteRef": 19,
@@ -937,7 +937,7 @@
           "context": "8K",
           "maxOutput": "—",
           "modality": "Embeddings",
-          "rateLimit": "30 RPM, 1,000,000 TPD"
+          "rateLimit": "30 RPM per account (shared), 1,000,000 TPD"
         }
       ]
     }
