@@ -172,8 +172,15 @@ function alignTable(header, rows) {
 	return [formatRow(header), separator, ...rows.map(formatRow)].join('\n');
 }
 
+// data.json text is written straight into the README: a "<tag" would arrive as HTML, so a
+// pull request could inject markup. Escape the "<" that starts a tag and leave comparisons
+// such as "<=500 RPD" readable.
+function escapeText(text) {
+	return String(text ?? '').replace(/<(?=[A-Za-z/!?])/g, '&lt;');
+}
+
 function formatModelName(name) {
-	return /[/:]/.test(name) ? `\`${name}\`` : name;
+	return /[/:]/.test(name) ? `\`${escapeText(name)}\`` : escapeText(name);
 }
 
 function buildTable(models) {
@@ -184,10 +191,10 @@ function buildTable(models) {
 
 function buildProviderSection(provider) {
 	const desc = provider.footnoteRef != null
-		? `${provider.description} [^${provider.footnoteRef}]`
-		: provider.description;
+		? `${escapeText(provider.description)} [^${provider.footnoteRef}]`
+		: escapeText(provider.description);
 	const parts = [
-		`### [${provider.name}](${CLICK_COUNTER}/${slug(provider.name)}) ${provider.flag}`,
+		`### [${escapeText(provider.name)}](${CLICK_COUNTER}/${slug(provider.name)}) ${provider.flag}`,
 		'',
 		desc,
 	];
@@ -214,7 +221,7 @@ const inferenceProviders = data.providers
 
 const glossaryTable = alignTable(
 	['Abbreviation', 'Meaning'],
-	data.glossary.map(g => [`**${g.abbreviation}**`, g.meaning]),
+	data.glossary.map(g => [`**${escapeText(g.abbreviation)}**`, escapeText(g.meaning)]),
 );
 
 const footnoteLines = data.footnotes
