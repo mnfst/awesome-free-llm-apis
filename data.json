@@ -894,9 +894,9 @@
       "category": "inference_provider",
       "country": "US",
       "flag": "🇺🇸",
-      "url": "https://vaaya.ai/free-llm-api/key",
+      "url": "https://vaaya.ai/free-llm-api/key?utm_source=github&utm_medium=list&utm_campaign=free-llm-api&utm_content=mnfst",
       "baseUrl": "https://vaaya.ai/api/llm/v1",
-      "description": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.",
+      "description": "Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old.",
       "footnoteRef": 19,
       "models": [
         {
@@ -930,6 +930,14 @@
           "maxOutput": "8K",
           "modality": "Text (reasoning)",
           "rateLimit": "30 RPM, 200,000 TPD"
+        },
+        {
+          "id": "qwen/qwen3-embedding-8b:free",
+          "name": "qwen/qwen3-embedding-8b:free",
+          "context": "8K",
+          "maxOutput": "—",
+          "modality": "Embeddings",
+          "rateLimit": "30 RPM, 1,000,000 TPD"
         }
       ]
     }
@@ -997,7 +1005,7 @@
     },
     {
       "id": 19,
-      "text": "The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api))."
+      "text": "The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)). The same key also gets free embeddings (Qwen3 Embedding 8B, 1,000,000 tokens a day, separate from the chat allowance), speech (Kokoro 82M, 5,000 characters a day) and transcription (Whisper Large v3 Turbo, 30 minutes a day)."
     },
     {
       "id": 20,
