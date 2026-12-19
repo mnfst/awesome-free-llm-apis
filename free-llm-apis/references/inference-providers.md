@@ -2,7 +2,7 @@
 
 Third-party platforms that host open-weight models from various sources.
 
-<!-- Generated from data.json by scripts/generate-skill.js (data last updated 2026-11-15). Do not edit by hand. -->
+<!-- Generated from data.json by scripts/generate-skill.js (data last updated 2026-12-18). Do not edit by hand. -->
 
 ## AxForge 🇮🇪
 
