@@ -43,13 +43,9 @@ if (fs.existsSync(envPath)) {
 
 const KEY = {
   GROQ:        env.GROQ_API_KEY        || process.env.GROQ_API_KEY,
-  MISTRAL:     env.MISTRAL_API_KEY     || process.env.MISTRAL_API_KEY,
-  CEREBRAS:    env.CEREBRAS_API_KEY    || process.env.CEREBRAS_API_KEY,
   OPENROUTER:  env.OPENROUTER_API_KEY  || process.env.OPENROUTER_API_KEY,
-  SAMBANOVA:   env.SAMBANOVA_API_KEY   || process.env.SAMBANOVA_API_KEY,
   SILICONFLOW: env.SILICONFLOW_API_KEY || process.env.SILICONFLOW_API_KEY,
   NVIDIA:      env.NVIDIA_API_KEY      || process.env.NVIDIA_API_KEY,
-  HF:          env.HF_API_KEY          || process.env.HF_API_KEY,
   GEMINI:      env.GEMINI_API_KEY      || process.env.GEMINI_API_KEY,
   COHERE:      env.COHERE_API_KEY      || process.env.COHERE_API_KEY,
   CLOUDFLARE:  env.CF_API_TOKEN        || process.env.CF_API_TOKEN,
@@ -281,13 +277,9 @@ async function callWithRetry(callFn, maxRetries = 3, delays = [2000, 8000, 30000
 function getProviderConfig(providerName, baseUrl) {
   const name = providerName.toLowerCase();
   if (name.includes('groq')) return { key: KEY.GROQ, type: 'standard' };
-  if (name.includes('mistral')) return { key: KEY.MISTRAL, type: 'standard' };
-  if (name.includes('cerebras')) return { key: KEY.CEREBRAS, type: 'standard' };
   if (name.includes('openrouter')) return { key: KEY.OPENROUTER, type: 'standard' };
-  if (name.includes('sambanova')) return { key: KEY.SAMBANOVA, type: 'standard' };
   if (name.includes('siliconflow')) return { key: KEY.SILICONFLOW, type: 'standard' };
   if (name.includes('nvidia')) return { key: KEY.NVIDIA, type: 'standard' };
-  if (name.includes('hugging face') || name.includes('huggingface')) return { key: KEY.HF, type: 'standard' };
   if (name.includes('gemini') || name.includes('google')) return { key: KEY.GEMINI, type: 'gemini' };
   if (name.includes('cohere')) return { key: KEY.COHERE, type: 'cohere' };
   if (name.includes('cloudflare')) return { key: KEY.CLOUDFLARE, type: 'cloudflare', accountId: KEY.CF_ACCOUNT };
