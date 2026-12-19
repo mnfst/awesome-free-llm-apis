@@ -13,8 +13,8 @@ Ask the user what matters most, then recommend accordingly:
 
 | Priority | Best picks |
 |---|---|
-| Fastest inference | Groq (LPU hardware; ~1,000 RPD on chat models) |
-| Largest model selection | NVIDIA NIM (100+ models), Cloudflare Workers AI (60+), Hugging Face (thousands, small credit) |
+| Fastest inference | Groq (LPU hardware; 100 RPD per free model) |
+| Largest model selection | NVIDIA NIM (100+ models), Cloudflare Workers AI (60+), Kilo Code, OpenRouter (`:free` models) |
 | Strongest proprietary models | Google Gemini, Cohere (non-commercial only) |
 | Free frontier open-weight models | OpenRouter (`:free` models), Kilo Code, NVIDIA NIM |
 | European provider / EU hosting | OVHcloud AI Endpoints (FR, EU data centers), LLM7.io (UK) |
@@ -67,6 +67,7 @@ Replace BASE_URL and MODEL_NAME with values from the provider's setup guide, and
 - Google Gemini's free tier works in the EEA, UK, and Switzerland, but its terms require paid services if you ship an app to users there.
 - Free tiers, model lists, and limits change often. The reference files are generated from `data.json`; check the provider's own docs before relying on a limit.
 - "Limits undocumented" = the provider doesn't publish rate limits.
+- The no-key tiers (LLM7.io, Kilo Code, OVHcloud) are limited per IP address, so a shared, NAT or cloud IP often answers `429` or `quota_exceeded` while the same request works from a home connection. Ask for a free key when that happens instead of retrying.
 - Don't hardcode API keys. Use environment variables or a secrets manager.
 
 ## About
