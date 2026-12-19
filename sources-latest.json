@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T12:24:40.027Z",
+  "generatedAt": "2026-12-19T12:25:05.598Z",
   "summary": {
-    "facts": 428,
+    "facts": 444,
     "sourced": 185,
-    "unsourced": 243,
-    "ok": 185,
-    "quoteMissing": 0,
+    "unsourced": 259,
+    "ok": 178,
+    "quoteMissing": 7,
     "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
-    "signals": 0,
+    "signals": 7,
     "modelsGone": 0,
-    "modelsNew": 7,
-    "links": 52,
+    "modelsNew": 8,
+    "links": 55,
     "linksBroken": 1,
     "linkSignals": 1
   },
@@ -1489,8 +1489,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1511,8 +1511,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1533,8 +1533,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1555,8 +1555,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1577,8 +1577,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1599,8 +1599,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -2050,8 +2050,8 @@
       "current": "200 req/hr",
       "url": "https://kilo.ai/docs/gateway/authentication",
       "quote": "200 requests per hour per IP",
-      "state": "OK",
-      "signal": false
+      "state": "QUOTE_MISSING",
+      "signal": true
     }
   ],
   "catalogs": [
@@ -2060,9 +2060,10 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 472,
+      "size": 479,
       "gone": [],
       "new": [
+        "prime-intellect/intellect-4:free",
         "scaledown/toolcall-fast:free",
         "~recursive/flint-latest:free",
         "recursive/flint-v1.1:free",
@@ -2114,6 +2115,15 @@
       "url": "https://console.axforge.ai/",
       "where": [
         "AxForge url"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://app.clod.io",
+      "where": [
+        "CLōD url"
       ],
       "httpStatus": 200,
       "state": "OK",
@@ -2484,8 +2494,8 @@
       "where": [
         "footnote 15"
       ],
-      "httpStatus": 200,
-      "state": "OK",
+      "httpStatus": 403,
+      "state": "UNCHECKED",
       "signal": false
     },
     {
@@ -2541,20 +2551,38 @@
       "httpStatus": 200,
       "state": "OK",
       "signal": false
+    },
+    {
+      "url": "https://app.clod.io/models",
+      "where": [
+        "footnote 20"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://clod.io/pricing",
+      "where": [
+        "footnote 20"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
     }
   ],
   "pages": [
     {
       "url": "https://www.aionlabs.ai/docs/rate-limits/",
       "httpStatus": 200,
-      "chars": 1580,
+      "chars": 1680,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://www.aionlabs.ai/docs/models/",
       "httpStatus": 200,
-      "chars": 2914,
+      "chars": 3014,
       "state": "OK",
       "error": null
     },
@@ -2575,14 +2603,14 @@
     {
       "url": "https://ai.google.dev/gemini-api/docs/billing",
       "httpStatus": 200,
-      "chars": 45092,
+      "chars": 45893,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "httpStatus": 200,
-      "chars": 85531,
+      "chars": 88497,
       "state": "OK",
       "error": null
     },
@@ -2617,7 +2645,7 @@
     {
       "url": "https://ai.google.dev/gemini-api/docs/models/gemini-2.5-flash-lite",
       "httpStatus": 200,
-      "chars": 5101,
+      "chars": 5099,
       "state": "OK",
       "error": null
     },
@@ -2785,21 +2813,21 @@
     {
       "url": "https://kilo.ai/docs/gateway/authentication",
       "httpStatus": 200,
-      "chars": 5057,
+      "chars": 5515,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 631956,
+      "chars": 639303,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 72714,
+      "chars": 77379,
       "state": "OK",
       "error": null
     },
@@ -2820,7 +2848,7 @@
     {
       "url": "https://docs.api.nvidia.com/nim/docs/product",
       "httpStatus": 200,
-      "chars": 8599,
+      "chars": 7987,
       "state": "OK",
       "error": null
     },
@@ -2841,7 +2869,7 @@
     {
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "httpStatus": 200,
-      "chars": 126898,
+      "chars": 126956,
       "state": "OK",
       "error": null
     },
@@ -3166,6 +3194,86 @@
     {
       "provider": "AxForge",
       "model": "mimo-v2.6-flash",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "CLōD",
+      "model": null,
+      "fact": "freeTier"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/gemma-4-31b-it",
+      "fact": "listed"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/gemma-4-31b-it",
+      "fact": "context"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/gemma-4-31b-it",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/gemma-4-31b-it",
+      "fact": "modality"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/gemma-4-31b-it",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/qwen3p5-9b",
+      "fact": "listed"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/qwen3p5-9b",
+      "fact": "context"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/qwen3p5-9b",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/qwen3p5-9b",
+      "fact": "modality"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/qwen3p5-9b",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/trinity-mini",
+      "fact": "listed"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/trinity-mini",
+      "fact": "context"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/trinity-mini",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/trinity-mini",
+      "fact": "modality"
+    },
+    {
+      "provider": "CLōD",
+      "model": "clod/trinity-mini",
       "fact": "rateLimit"
     },
     {
