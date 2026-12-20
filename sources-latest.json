@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:25:05.598Z",
+  "generatedAt": "2026-12-20T12:20:11.198Z",
   "summary": {
     "facts": 444,
     "sourced": 185,
@@ -2494,8 +2494,8 @@
       "where": [
         "footnote 15"
       ],
-      "httpStatus": 403,
-      "state": "UNCHECKED",
+      "httpStatus": 200,
+      "state": "OK",
       "signal": false
     },
     {
@@ -2813,21 +2813,21 @@
     {
       "url": "https://kilo.ai/docs/gateway/authentication",
       "httpStatus": 200,
-      "chars": 5515,
+      "chars": 5555,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 639303,
+      "chars": 635134,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 77379,
+      "chars": 76600,
       "state": "OK",
       "error": null
     },
@@ -2862,7 +2862,7 @@
     {
       "url": "https://openrouter.ai/docs/api-reference/limits.md",
       "httpStatus": 200,
-      "chars": 29108,
+      "chars": 29420,
       "state": "OK",
       "error": null
     },
