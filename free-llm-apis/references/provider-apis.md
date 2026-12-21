@@ -224,3 +224,53 @@ curl -s https://open.bigmodel.cn/api/paas/v4/chat/completions \
   -H "Content-Type: application/json" \
   -d '{"model": "glm-4.7-flash", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
+
+---
+
+## X-APIKEY 🇻🇳
+
+Daily check-in unlocks permanent daily quota for deepseek-v4.1-flash-1017 and hy4-flash: 100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7. Email registration only, no credit card. Paid pay-as-you-go tier available.
+
+**Get a key:** https://x-apikey.com/free-token
+
+**OpenAI-compatible base URL:** `https://api.x-apikey.com/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `deepseek-v4.1-flash-1017` | 1M | Text (reasoning) | 100 RPD, 3M TPD |
+| `hy4-flash` | 1M | Text (reasoning) | 100 RPD, 3M TPD |
+
+### Environment variable
+
+```bash
+export XAPIKEY_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["XAPIKEY_API_KEY"],
+    base_url="https://api.x-apikey.com/v1",
+)
+
+response = client.chat.completions.create(
+    model="deepseek-v4.1-flash-1017",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.x-apikey.com/v1/chat/completions \
+  -H "Authorization: Bearer $XAPIKEY_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "deepseek-v4.1-flash-1017", "messages": [{"role": "user", "content": "Say hello"}]}'
+```

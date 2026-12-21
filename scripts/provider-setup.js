@@ -8,6 +8,7 @@ const SETUP = {
   'google gemini':         { env: 'GEMINI_API_KEY', openaiBaseUrl: 'https://generativelanguage.googleapis.com/v1beta/openai/' },
   'runcrate':              { env: 'RUNCRATE_API_KEY' },
   'mistral ai':            { env: 'MISTRAL_API_KEY' },
+  'x-apikey':              { env: 'XAPIKEY_API_KEY' },
   'z ai (zhipu ai)':       { env: 'ZAI_API_KEY' },
   'clōd':                  { env: 'CLOD_API_KEY' },
   'cloudflare workers ai': { env: 'CF_API_TOKEN', extraEnv: { CF_ACCOUNT_ID: 'your-account-id' },

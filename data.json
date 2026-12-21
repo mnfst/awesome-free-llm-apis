@@ -932,6 +932,34 @@
           "rateLimit": "30 RPM, 200,000 TPD"
         }
       ]
+    },
+    {
+      "name": "X-APIKEY",
+      "category": "provider_api",
+      "country": "VN",
+      "flag": "🇻🇳",
+      "url": "https://x-apikey.com/free-token",
+      "baseUrl": "https://api.x-apikey.com/v1",
+      "description": "Daily check-in unlocks permanent daily quota for deepseek-v4.1-flash-1017 and hy4-flash: 100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7. Email registration only, no credit card. Paid pay-as-you-go tier available.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash-1017",
+          "name": "deepseek-v4.1-flash-1017",
+          "context": "1M",
+          "maxOutput": "393K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "100 RPD, 3M TPD"
+        },
+        {
+          "id": "hy4-flash",
+          "name": "hy4-flash",
+          "context": "1M",
+          "maxOutput": "64K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "100 RPD, 3M TPD"
+        }
+      ]
     }
   ],
   "footnotes": [

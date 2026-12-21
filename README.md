@@ -190,6 +190,17 @@ OpenAI-compatible base URL: `https://generativelanguage.googleapis.com/v1beta/op
 | Gemma 4 31B           | 256K    | 32K        | Text + Image                 | —          |
 | Gemma 4 26B A4B       | 256K    | 32K        | Text + Image                 | —          |
 
+### [X-APIKEY](https://go.manifest.build/x-apikey) 🇻🇳
+
+Daily check-in unlocks permanent daily quota for deepseek-v4.1-flash-1017 and hy4-flash: 100 requests/day, 3,000,000 tokens/model/day, resets 00:00 UTC+7. Email registration only, no credit card. Paid pay-as-you-go tier available.
+
+Base URL: `https://api.x-apikey.com/v1`
+
+| Model Name               | Context | Max Output | Modality         | Rate Limit      |
+| ------------------------ | ------- | ---------- | ---------------- | --------------- |
+| deepseek-v4.1-flash-1017 | 1M      | 393K       | Text (reasoning) | 100 RPD, 3M TPD |
+| hy4-flash                | 1M      | 64K        | Text (reasoning) | 100 RPD, 3M TPD |
+
 ### [Z AI (Zhipu AI)](https://go.manifest.build/z-ai-zhipu-ai) 🇨🇳
 
 Permanent free models, no credit card required. [^12]
