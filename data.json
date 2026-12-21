@@ -870,6 +870,34 @@
       ]
     },
     {
+      "name": "SambaNova Cloud",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://cloud.sambanova.ai",
+      "baseUrl": "https://api.sambanova.ai/v1",
+      "description": "Permanent free tier when no payment method is linked (Free Tier): 20 RPM, 20 RPD and 200,000 tokens/day per model, on open-weight models hosted on SambaNova RDU hardware. OpenAI SDK-compatible.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "gpt-oss-120b",
+          "name": "gpt-oss-120b",
+          "context": "128K",
+          "maxOutput": "\u2014",
+          "modality": "Text",
+          "rateLimit": "20 RPM, 20 RPD, 200,000 TPD (Free Tier)"
+        },
+        {
+          "id": "gemma-4-31B-it",
+          "name": "gemma-4-31B-it",
+          "context": "128K",
+          "maxOutput": "\u2014",
+          "modality": "Text + Image",
+          "rateLimit": "20 RPM, 20 RPD, 200,000 TPD (Free Tier)"
+        }
+      ]
+    },
+    {
       "name": "SiliconFlow",
       "category": "inference_provider",
       "country": "CN",
