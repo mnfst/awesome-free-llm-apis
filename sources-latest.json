@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T12:20:11.198Z",
+  "generatedAt": "2026-12-21T12:25:56.890Z",
   "summary": {
     "facts": 444,
     "sourced": 185,
@@ -2060,7 +2060,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 479,
+      "size": 482,
       "gone": [],
       "new": [
         "prime-intellect/intellect-4:free",
@@ -2610,7 +2610,7 @@
     {
       "url": "https://ai.google.dev/gemini-api/docs/pricing",
       "httpStatus": 200,
-      "chars": 88497,
+      "chars": 88582,
       "state": "OK",
       "error": null
     },
@@ -2820,14 +2820,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 635134,
+      "chars": 632289,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 76600,
+      "chars": 77372,
       "state": "OK",
       "error": null
     },
@@ -2876,14 +2876,14 @@
     {
       "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
       "httpStatus": 200,
-      "chars": 43924,
+      "chars": 43981,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://siliconflow.cn/pricing",
       "httpStatus": 200,
-      "chars": 5536,
+      "chars": 5626,
       "state": "OK",
       "error": null
     },
