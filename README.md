@@ -119,6 +119,14 @@
 				</picture>
 			</a>
 		</td>
+		<td align="center" width="300">
+			<a href="https://go.manifest.build/proxyseller">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/proxy-seller-logo-dark.png">
+					<img src="media/proxy-seller-logo-light.png" width="180" alt="Proxy-Seller">
+				</picture>
+			</a>
+		</td>
 	</tr>
 </table>
 
