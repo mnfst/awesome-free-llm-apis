@@ -119,6 +119,9 @@
 				</picture>
 			</a>
 		</td>
+	</tr>
+	<tr></tr>
+	<tr>
 		<td align="center" width="300">
 			<a href="https://go.manifest.build/proxyseller">
 				<picture>
@@ -127,6 +130,9 @@
 				</picture>
 			</a>
 		</td>
+		<td width="300"></td>
+		<td width="300"></td>
+		<td width="300"></td>
 	</tr>
 </table>
 
