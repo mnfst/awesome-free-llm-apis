@@ -43,8 +43,10 @@ function exampleModel(provider) {
   return m ? m.id : 'MODEL_ID';
 }
 
+// Table cells and prose from data.json are Markdown output: escape the pipe that breaks a
+// table and the "<" that starts an HTML tag (a comparison such as "<=500 RPD" stays readable).
 function escapeCell(s) {
-  return String(s ?? '').replace(/\|/g, '\\|');
+  return String(s ?? '').replace(/\|/g, '\\|').replace(/<(?=[A-Za-z/!?])/g, '&lt;');
 }
 
 function renderProvider(p) {
@@ -60,7 +62,7 @@ function renderProvider(p) {
 
   const lines = [];
   lines.push(`## ${p.name} ${p.flag || ''}`.trimEnd(), '');
-  lines.push(p.description, '');
+  lines.push(escapeCell(p.description), '');
   if (footnote) lines.push(`**Notes:** ${footnote.text}`, '');
   lines.push(`**Get a key:** ${p.url}${s.keyless ? ' (optional: free models work without a key)' : ''}`, '');
   lines.push(`**OpenAI-compatible base URL:** \`${baseUrl}\``);

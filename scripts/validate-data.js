@@ -83,6 +83,21 @@ for (const [i, p] of (data.providers || []).entries()) {
 
 for (const id of footnoteIds) if (!referenced.has(id)) fail(`footnotes id ${id}`, 'not referenced by any provider');
 
+// scripts/provider-setup.js holds the env var and the OpenAI-compatible base URL of each
+// provider, shared by the README and skill generators. A provider without an entry keeps
+// generating but silently loses its OpenAI-compatible URL, so the two files must match.
+let setup = null;
+try {
+	setup = require('./provider-setup');
+} catch (err) {
+	fail('scripts/provider-setup.js', `cannot be loaded: ${err.message}`);
+}
+if (setup) {
+	const listed = new Set((data.providers || []).map(p => String(p.name).toLowerCase()));
+	for (const name of listed) if (!setup[name]) fail(`provider "${name}"`, 'has no entry in scripts/provider-setup.js');
+	for (const name of Object.keys(setup)) if (!listed.has(name)) fail(`scripts/provider-setup.js "${name}"`, 'is not a provider in data.json');
+}
+
 // sources.json: the proof of each fact. scripts/check-sources.js reads it.
 const sourcesFile = path.join(path.dirname(file), 'sources.json');
 if (fs.existsSync(sourcesFile)) {
