@@ -27,6 +27,10 @@
 		"kind": "sponsor",
 		"url": "https://www.testmuai.com/?utm_medium=sponsor&utm_source=awesome-free-llm-apis"
 	},
+	"proxyseller": {
+		"kind": "sponsor",
+		"url": "https://proxy-seller.com/?partner=9444ABCEC4F84C2C"
+	},
 	"aion-labs": {
 		"kind": "provider",
 		"url": "https://www.aionlabs.ai/app/api-keys/"

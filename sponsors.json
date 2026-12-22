@@ -59,5 +59,14 @@
 		"collective": "testmuai",
 		"logoLight": "media/testmu-logo-light.svg",
 		"logoDark": "media/testmu-logo-dark.svg"
+	},
+	{
+		"name": "Proxy-Seller",
+		"link": "proxyseller",
+		"url": "https://proxy-seller.com/?partner=9444ABCEC4F84C2C",
+		"tier": "sponsor",
+		"until": "2027-01-21",
+		"logoLight": "media/proxy-seller-logo-light.png",
+		"logoDark": "media/proxy-seller-logo-dark.png"
 	}
 ]

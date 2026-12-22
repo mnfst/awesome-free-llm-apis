@@ -89,6 +89,7 @@ function sponsorTable(sponsors, tier, columns = sponsors.length) {
 }
 
 const GOLD_COLUMNS = 2;
+const SPONSOR_COLUMNS = 4;
 
 const diamond = SPONSORS.filter(s => s.tier === 'diamond');
 const gold = SPONSORS.filter(s => s.tier === 'gold');
@@ -122,7 +123,13 @@ function sponsorsSection() {
 	sections.push(`<h3 align="center">Diamond sponsor</h3>\n\n${sponsorTable(diamondCells, 'diamond')}`);
 	sections.push(`<h3 align="center">Gold sponsors</h3>\n\n${sponsorTable(goldCells, 'gold', GOLD_COLUMNS)}`);
 	if (sponsors.length > 0) {
-		sections.push(`<h3 align="center">Sponsors</h3>\n\n${sponsorTable(sponsors, 'sponsor')}`);
+		// Sponsors sit four per row. Past four, empty cells (null) fill the last
+		// row, so its logos start on the left under the first row.
+		const sponsorCells = [...sponsors];
+		while (sponsorCells.length > SPONSOR_COLUMNS && sponsorCells.length % SPONSOR_COLUMNS !== 0) {
+			sponsorCells.push(null);
+		}
+		sections.push(`<h3 align="center">Sponsors</h3>\n\n${sponsorTable(sponsorCells, 'sponsor', SPONSOR_COLUMNS)}`);
 	}
 
 	sections.push(`<p align="center"><sub>${MONTHLY_VIEWS} views a month from developers · <a href="${SPONSORS_PAGE}">Become a sponsor</a></sub></p>`);

@@ -120,6 +120,20 @@
 			</a>
 		</td>
 	</tr>
+	<tr></tr>
+	<tr>
+		<td align="center" width="300">
+			<a href="https://go.manifest.build/proxyseller">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/proxy-seller-logo-dark.png">
+					<img src="media/proxy-seller-logo-light.png" width="180" alt="Proxy-Seller">
+				</picture>
+			</a>
+		</td>
+		<td width="300"></td>
+		<td width="300"></td>
+		<td width="300"></td>
+	</tr>
 </table>
 
 <p align="center"><sub>200,000 views a month from developers · <a href="https://opencollective.com/awesome-free-llm-apis">Become a sponsor</a></sub></p>
