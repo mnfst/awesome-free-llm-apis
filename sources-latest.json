@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T12:25:56.890Z",
+  "generatedAt": "2026-12-22T12:27:46.981Z",
   "summary": {
     "facts": 444,
     "sourced": 185,
@@ -12,7 +12,7 @@
     "rowGone": 0,
     "signals": 7,
     "modelsGone": 0,
-    "modelsNew": 8,
+    "modelsNew": 9,
     "links": 55,
     "linksBroken": 1,
     "linkSignals": 1
@@ -2060,7 +2060,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 482,
+      "size": 489,
       "gone": [],
       "new": [
         "prime-intellect/intellect-4:free",
@@ -2069,6 +2069,7 @@
         "recursive/flint-v1.1:free",
         "scaledown/toolcall:free",
         "liquid/lfm-3-1.7b:free",
+        "particle-ai/particle-1:free",
         "~z-ai/glm-latest:free",
         "z-ai/glm-5.3:free"
       ]
@@ -2820,14 +2821,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 632289,
+      "chars": 644505,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 77372,
+      "chars": 77374,
       "state": "OK",
       "error": null
     },
@@ -2869,7 +2870,7 @@
     {
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "httpStatus": 200,
-      "chars": 126956,
+      "chars": 127638,
       "state": "OK",
       "error": null
     },
