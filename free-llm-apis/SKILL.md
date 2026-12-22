@@ -19,7 +19,7 @@ Ask the user what matters most, then recommend accordingly:
 | Free frontier open-weight models | OpenRouter (`:free` models), Kilo Code, NVIDIA NIM |
 | European provider / EU hosting | OVHcloud AI Endpoints (FR, EU data centers), LLM7.io (UK) |
 | No signup or key required | OVHcloud AI Endpoints (2 RPM/IP), Kilo Code (200 req/hr/IP), LLM7.io (anonymous tier) |
-| Privacy-sensitive prompts | Avoid Gemini free tier outside the EEA, Switzerland and the UK, OpenRouter/Kilo free routes, NVIDIA trial endpoints |
+| Privacy-sensitive prompts | Avoid Gemini free tier outside the EEA, Switzerland and the UK, OpenRouter/Kilo free routes, NVIDIA trial endpoints, Inpherio (prompts run on independent hosts' machines) |
 
 ### Provider categories
 
