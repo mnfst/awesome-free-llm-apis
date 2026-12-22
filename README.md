@@ -409,16 +409,17 @@ Base URL: `https://api.siliconflow.cn/v1`
 
 ### [Vaaya](https://go.manifest.build/vaaya) 🇺🇸
 
-Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old. [^19]
+Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old. [^19]
 
 Base URL: `https://vaaya.ai/api/llm/v1`
 
-| Model Name                        | Context | Max Output | Modality         | Rate Limit          |
-| --------------------------------- | ------- | ---------- | ---------------- | ------------------- |
-| `openai/gpt-oss-120b:free`        | 131K    | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD |
-| `deepseek/deepseek-v4-flash:free` | 1M      | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD |
-| `google/gemma-4-26b-a4b-it:free`  | 262K    | 8K         | Text + Image     | 30 RPM, 200,000 TPD |
-| `openai/gpt-oss-20b:free`         | 131K    | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD |
+| Model Name                        | Context | Max Output | Modality         | Rate Limit                                 |
+| --------------------------------- | ------- | ---------- | ---------------- | ------------------------------------------ |
+| `openai/gpt-oss-120b:free`        | 131K    | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD                        |
+| `deepseek/deepseek-v4-flash:free` | 1M      | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD                        |
+| `google/gemma-4-26b-a4b-it:free`  | 262K    | 8K         | Text + Image     | 30 RPM, 200,000 TPD                        |
+| `openai/gpt-oss-20b:free`         | 131K    | 8K         | Text (reasoning) | 30 RPM, 200,000 TPD                        |
+| `qwen/qwen3-embedding-8b:free`    | 8K      | —          | Embeddings       | 30 RPM per account (shared), 1,000,000 TPD |
 
 ## Glossary
 
@@ -459,5 +460,5 @@ Know a free tier that's missing? Read the [contributing guide](contributing.md) 
 [^16]: AxForge's free tier: every new account gets 3M tokens every 30 days, counted across all its serverless models, after a card check: a card is required but nothing is charged ([pricing](https://axforge.ai/pricing/)). After that, calls are paid from a prepaid balance. `qwen3.8-27b` serves up to 16 concurrent sequences, then requests queue. Hosted on AxForge's own hardware in Stockholm, Sweden; prompts and completions are not stored, not logged and never used for training.
 [^17]: Runcrate's free usage is the workspace's: every key and member of the workspace shares it. It is counted by the week, which resets every Monday, and free requests stop until it resets when it runs out. The API keys page shows how much is used and when it resets. The no-card free usage applies to GitHub sign-ins only; with a Google sign-up a card on file is needed to use free models. Past the free usage, requests stop unless the workspace has added credit. Details on the [free inference page](https://www.runcrate.ai/inference/free).
 [^18]: Inpherio's free use: an account needs a verified email address and two-factor sign-in (2FA); no card or credit (accounts that have topped up don't need 2FA). Free use is for one account per person and one per device: email aliases count as the same address, disposable email sign-ups are refused, and accounts created from a VPN, cloud server or hosting network get no free models. Each free model has its own hourly limit and reply cap, shown on its model page; across all free models an account gets up to 25 free calls and 20,000 tokens a day, one free request at a time, with prompts up to about 4,000 tokens. While an account has credit, its free limits are 3 times larger. The limits are on the [free models page](https://inpherio.co.uk/free-models) and each model page (e.g. [gemma4:e4b](https://inpherio.co.uk/models/gemma4:e4b)); full rules in the [free usage terms](https://inpherio.co.uk/free-terms). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
-[^19]: The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)).
+[^19]: The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)). The same key also gets free embeddings (Qwen3 Embedding 8B, 1,000,000 tokens a day, separate from the chat allowance), speech (Kokoro 82M, 5,000 characters a day) and transcription (Whisper Large v3 Turbo, 30 minutes a day).
 [^20]: CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing)).

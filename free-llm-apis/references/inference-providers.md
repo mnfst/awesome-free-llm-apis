@@ -767,9 +767,9 @@ curl -s https://api.siliconflow.cn/v1/chat/completions \
 
 ## Vaaya 🇺🇸
 
-Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models. Sign-up needs a GitHub account at least 90 days old.
+Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account on open-weight models, plus 1,000,000 embedding tokens/day. Sign-up needs a GitHub account at least 90 days old.
 
-**Notes:** The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)).
+**Notes:** The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)). The same key also gets free embeddings (Qwen3 Embedding 8B, 1,000,000 tokens a day, separate from the chat allowance), speech (Kokoro 82M, 5,000 characters a day) and transcription (Whisper Large v3 Turbo, 30 minutes a day).
 
 **Get a key:** https://vaaya.ai/free-llm-api/key
 
@@ -783,6 +783,7 @@ Permanent free tier, no credit card. 200,000 tokens/day and 30 RPM per account o
 | `deepseek/deepseek-v4-flash:free` | 1M | Text (reasoning) | 30 RPM, 200,000 TPD |
 | `google/gemma-4-26b-a4b-it:free` | 262K | Text + Image | 30 RPM, 200,000 TPD |
 | `openai/gpt-oss-20b:free` | 131K | Text (reasoning) | 30 RPM, 200,000 TPD |
+| `qwen/qwen3-embedding-8b:free` | 8K | Embeddings | 30 RPM per account (shared), 1,000,000 TPD |
 
 ### Environment variable
 
