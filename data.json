@@ -398,6 +398,26 @@
       ]
     },
     {
+      "name": "dl.new",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://dl.new/keys",
+      "baseUrl": "https://api.dl.new/v1",
+      "description": "Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints.",
+      "footnoteRef": 21,
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "deepseek/deepseek-v4.1-flash-1214",
+          "context": "1M",
+          "maxOutput": "65K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "10M tokens/week"
+        }
+      ]
+    },
+    {
       "name": "Gonka Broker",
       "category": "inference_provider",
       "country": "US",
@@ -1010,6 +1030,10 @@
     {
       "id": 20,
       "text": "CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing))."
+    },
+    {
+      "id": 21,
+      "text": "dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free)."
     }
   ],
   "glossary": [
