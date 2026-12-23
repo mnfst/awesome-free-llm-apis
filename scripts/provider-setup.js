@@ -12,6 +12,7 @@ const SETUP = {
   'clōd':                  { env: 'CLOD_API_KEY' },
   'cloudflare workers ai': { env: 'CF_API_TOKEN', extraEnv: { CF_ACCOUNT_ID: 'your-account-id' },
                              openaiBaseUrl: 'https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1' },
+  'dl.new':                { env: 'DL_API_KEY' },
   'gonka broker':          { env: 'GONKA_API_KEY' },
   'groq':                  { env: 'GROQ_API_KEY' },
   'inpherio':             { env: 'INPHERIO_API_KEY' },
