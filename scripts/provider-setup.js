@@ -27,6 +27,7 @@ const SETUP = {
   // so the keyless example is a plain HTTP call without an Authorization header.
   'ovhcloud ai endpoints': { env: 'OVH_API_KEY', keyless: true, noBearer: true },
   'siliconflow':           { env: 'SILICONFLOW_API_KEY' },
+  'synap402':              { env: 'SYNAP_API_KEY' },
   'vaaya':                 { env: 'VAAYA_API_KEY' },
 };
 

@@ -890,6 +890,26 @@
       ]
     },
     {
+      "name": "Synap402",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://synap402.com/free",
+      "baseUrl": "https://synap402.com/v1",
+      "description": "Free tier, no credit card: `qwen3-coder-30b` with 100,000 tokens on the first day, then 30,000 tokens and 25 requests a day, after a Google or email sign-in. OpenAI-compatible API; the other models in the catalog need paid credit.",
+      "footnoteRef": 21,
+      "models": [
+        {
+          "id": "qwen3-coder-30b",
+          "name": "qwen3-coder-30b",
+          "context": "128K",
+          "maxOutput": "4K",
+          "modality": "Text",
+          "rateLimit": "10 RPM, 25 RPD, 30K tokens/day"
+        }
+      ]
+    },
+    {
       "name": "Vaaya",
       "category": "inference_provider",
       "country": "US",
@@ -1010,6 +1030,10 @@
     {
       "id": 20,
       "text": "CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing))."
+    },
+    {
+      "id": 21,
+      "text": "The first day, counted from account creation, allows 100,000 tokens and 50 requests; from the second day the allowance is 30,000 tokens and 25 requests a day, input and output counted together, at most 4,096 output tokens per request. One allowance per Google account or mailbox and per network address, whichever limit is reached first; it resets at 00:00 UTC. Free capacity is also capped across all free accounts per day, and the API says so when that cap is reached. Free requests run only on GPUs Synap402 operates: when no `qwen3-coder-30b` node is online, a small request may be answered by `gpt-oss-20b` on the same fleet, otherwise the API returns 503. The live limits are published at [`/api/account/free-tier`](https://synap402.com/api/account/free-tier) ([free tier page](https://synap402.com/free))."
     }
   ],
   "glossary": [
