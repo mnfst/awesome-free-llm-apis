@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:15:11.195Z",
+  "generatedAt": "2026-12-25T12:20:43.550Z",
   "summary": {
     "facts": 449,
     "sourced": 185,
@@ -2060,7 +2060,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 490,
+      "size": 489,
       "gone": [],
       "new": [
         "prime-intellect/intellect-4:free",
@@ -2494,8 +2494,8 @@
       "where": [
         "footnote 15"
       ],
-      "httpStatus": 403,
-      "state": "UNCHECKED",
+      "httpStatus": 200,
+      "state": "OK",
       "signal": false
     },
     {
@@ -2820,14 +2820,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 643681,
+      "chars": 640400,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 64010,
+      "chars": 67866,
       "state": "OK",
       "error": null
     },
@@ -2862,14 +2862,14 @@
     {
       "url": "https://openrouter.ai/docs/api-reference/limits.md",
       "httpStatus": 200,
-      "chars": 31001,
+      "chars": 32168,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://help.ovhcloud.com/csm/en-public-cloud-ai-endpoints-capabilities?id=kb_article_view",
       "httpStatus": 200,
-      "chars": 127399,
+      "chars": 127160,
       "state": "OK",
       "error": null
     },
@@ -2883,7 +2883,7 @@
     {
       "url": "https://siliconflow.cn/pricing",
       "httpStatus": 200,
-      "chars": 5626,
+      "chars": 5564,
       "state": "OK",
       "error": null
     },
