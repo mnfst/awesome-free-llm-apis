@@ -708,14 +708,6 @@
           "rateLimit": "20 RPM, 50 RPD"
         },
         {
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "context": "1M",
-          "maxOutput": "65K",
-          "modality": "Text",
-          "rateLimit": "20 RPM, 50 RPD"
-        },
-        {
           "id": "nvidia/nemotron-3.5-super-vl:free",
           "name": "nvidia/nemotron-3.5-super-vl:free",
           "context": "1M",
