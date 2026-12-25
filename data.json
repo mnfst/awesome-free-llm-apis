@@ -398,6 +398,50 @@
       ]
     },
     {
+      "name": "FLOPMesh",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://flopmesh.com/broker",
+      "baseUrl": "https://api.flopmesh.com/v1",
+      "description": "Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "qwen/qwen3-14b",
+          "name": "qwen/qwen3-14b",
+          "context": "40K",
+          "maxOutput": "32K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen3-32b-fp8",
+          "name": "qwen/qwen3-32b-fp8",
+          "context": "16K",
+          "maxOutput": "16K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen2.5-14b-instruct",
+          "name": "qwen/qwen2.5-14b-instruct",
+          "context": "32K",
+          "maxOutput": "32K",
+          "modality": "Text",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen3-4b",
+          "name": "qwen/qwen3-4b",
+          "context": "40K",
+          "maxOutput": "32K",
+          "modality": "Text",
+          "rateLimit": "30 RPM, 4 concurrent"
+        }
+      ]
+    },
+    {
       "name": "Gonka Broker",
       "category": "inference_provider",
       "country": "US",
