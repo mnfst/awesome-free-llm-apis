@@ -890,6 +890,34 @@
       ]
     },
     {
+      "name": "UncensoredLabs",
+      "category": "inference_provider",
+      "country": "CH",
+      "flag": "🇨🇭",
+      "url": "https://uncensoredlabs.dev",
+      "baseUrl": "https://uncensoredlabs.dev/v1",
+      "description": "Free open-weight abliterated models at $0 balance with no credit card required (email or anonymous account key signup). Supports OpenAI Chat Completions, OpenAI Responses, and Anthropic Messages; prompts are not stored or used for training.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "qwen4-35b-a3b-abliterated:free",
+          "name": "Qwen4 35B A3B Abliterated Free",
+          "context": "256K",
+          "maxOutput": "32K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "10 RPM, 2 concurrent"
+        },
+        {
+          "id": "mistral-5-nano-abliterated:free",
+          "name": "Mistral 5 Nano Abliterated Free",
+          "context": "256K",
+          "maxOutput": "32K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "10 RPM, 2 concurrent"
+        }
+      ]
+    },
+    {
       "name": "Vaaya",
       "category": "inference_provider",
       "country": "US",
