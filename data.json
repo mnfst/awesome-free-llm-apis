@@ -890,6 +890,50 @@
       ]
     },
     {
+      "name": "SuperToken",
+      "category": "inference_provider",
+      "country": "ID",
+      "flag": "🇮🇩",
+      "url": "https://supertoken.id",
+      "baseUrl": "https://std.ai.id/v1",
+      "description": "OpenAI- and Anthropic-compatible AI API gateway with free open-weight models available without a credit card or recurring subscription.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "st/deepseek-v4.1-flash-free",
+          "name": "DeepSeek V4.1 Flash Free",
+          "context": "204.8K",
+          "maxOutput": "-",
+          "modality": "Text",
+          "rateLimit": "Shared free pool"
+        },
+        {
+          "id": "st/deepseek-ai/DeepSeek-V4-Flash-0731-free",
+          "name": "DeepSeek V4 Flash 0731 Free",
+          "context": "204.8K",
+          "maxOutput": "-",
+          "modality": "Text",
+          "rateLimit": "Shared free pool"
+        },
+        {
+          "id": "st/MiniMaxAI/MiniMax-M2.7:FREE",
+          "name": "MiniMax M2.7 Free",
+          "context": "204.8K",
+          "maxOutput": "-",
+          "modality": "Text",
+          "rateLimit": "Shared free pool"
+        },
+        {
+          "id": "st/agnes-3.0-flash",
+          "name": "Agnes 3.0 Flash",
+          "context": "204.8K",
+          "maxOutput": "-",
+          "modality": "Text",
+          "rateLimit": "Shared free pool"
+        }
+      ]
+    },
+    {
       "name": "Vaaya",
       "category": "inference_provider",
       "country": "US",
