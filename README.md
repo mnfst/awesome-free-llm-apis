@@ -440,6 +440,7 @@ This list ships as an agent skill. Your agent picks a free provider with you and
 ```bash
 npx skills add mnfst/awesome-free-llm-apis
 ```
+- [IPtorch](https://iptorch.com) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 
 ## Contributing
 
