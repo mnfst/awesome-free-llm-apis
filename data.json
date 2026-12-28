@@ -488,14 +488,6 @@
       "footnoteRef": 21,
       "models": [
         {
-          "id": "inferdex/muse-glimmer-1.5:free",
-          "name": "inferdex/muse-glimmer-1.5:free",
-          "context": "1M",
-          "maxOutput": "65K",
-          "modality": "Text (reasoning)",
-          "rateLimit": "100M TPD, 1 concurrent"
-        },
-        {
           "id": "inferdex/muse-ember-1.1:free",
           "name": "inferdex/muse-ember-1.1:free",
           "context": "1M",
