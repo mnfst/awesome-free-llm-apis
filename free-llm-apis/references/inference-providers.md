@@ -170,6 +170,110 @@ curl -s https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/v1/chat/
 
 ---
 
+## FLOPMesh 🇺🇸
+
+Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.
+
+**Get a key:** https://flopmesh.com/broker
+
+**OpenAI-compatible base URL:** `https://api.flopmesh.com/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `qwen/qwen3-14b` | 40K | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen3-32b-fp8` | 16K | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen2.5-14b-instruct` | 32K | Text | 30 RPM, 4 concurrent |
+| `qwen/qwen3-4b` | 40K | Text | 30 RPM, 4 concurrent |
+
+### Environment variable
+
+```bash
+export FLOPMESH_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["FLOPMESH_API_KEY"],
+    base_url="https://api.flopmesh.com/v1",
+)
+
+response = client.chat.completions.create(
+    model="qwen/qwen3-14b",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.flopmesh.com/v1/chat/completions \
+  -H "Authorization: Bearer $FLOPMESH_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "qwen/qwen3-14b", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
+## deRouter 🇺🇸
+
+Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key share one daily budget, so the free messages can run out earlier. A router for about 560 models of other suppliers; the free model is an open-weight Gemma 4 31B build that deRouter pays Chutes to serve. OpenAI SDK-compatible.
+
+**Notes:** Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time.
+
+**Get a key:** https://derouter.app/app/#/keys (optional: free models work without a key)
+
+**OpenAI-compatible base URL:** `https://api.derouter.app/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `coder3101/gemma-4-31B-it-heretic-TEE` | 131K | Text + Image | 6 RPM, 10 RPD (per IP, shared daily budget) |
+
+### Environment variable
+
+```bash
+export DEROUTER_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+import requests
+
+# Without a key, send no Authorization header: the anonymous tier rejects any Bearer value.
+key = os.environ.get("DEROUTER_API_KEY")
+headers = {"Authorization": f"Bearer {key}"} if key else {}
+
+response = requests.post(
+    "https://api.derouter.app/v1/chat/completions",
+    headers=headers,
+    json={"model": "coder3101/gemma-4-31B-it-heretic-TEE", "messages": [{"role": "user", "content": "Say hello in one sentence."}]},
+)
+print(response.json()["choices"][0]["message"]["content"])
+```
+
+With a key, the OpenAI SDK works as for any other provider.
+
+### Quick test
+
+```bash
+curl -s https://api.derouter.app/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model": "coder3101/gemma-4-31B-it-heretic-TEE", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
 ## Gonka Broker 🇺🇸
 
 Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models.
