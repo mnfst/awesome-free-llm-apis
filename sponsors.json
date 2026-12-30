@@ -28,14 +28,6 @@
 		"logoDark": "media/scrapely-logo-dark.png"
 	},
 	{
-		"name": "Okapi",
-		"url": "https://okapi.bot/go/awesome-free-llm-apis",
-		"tier": "sponsor",
-		"manual": true,
-		"logoLight": "media/okapi-logo-light.svg",
-		"logoDark": "media/okapi-logo-dark.svg"
-	},
-	{
 		"name": "Weflayr",
 		"url": "https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing",
 		"tier": "sponsor",
@@ -68,5 +60,13 @@
 		"until": "2027-01-21",
 		"logoLight": "media/proxy-seller-logo-light.png",
 		"logoDark": "media/proxy-seller-logo-dark.png"
+	},
+	{
+		"name": "LLM Shutdowns",
+		"url": "https://github.com/mnfst/llm-shutdowns",
+		"tier": "sponsor",
+		"manual": true,
+		"logoLight": "media/llm-shutdowns-logo-light.png",
+		"logoDark": "media/llm-shutdowns-logo-dark.png"
 	}
 ]
