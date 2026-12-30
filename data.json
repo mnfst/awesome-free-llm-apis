@@ -398,6 +398,90 @@
       ]
     },
     {
+      "name": "FLOPMesh",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://flopmesh.com/broker",
+      "baseUrl": "https://api.flopmesh.com/v1",
+      "description": "Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "qwen/qwen3-14b",
+          "name": "qwen/qwen3-14b",
+          "context": "40K",
+          "maxOutput": "32K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen3-32b-fp8",
+          "name": "qwen/qwen3-32b-fp8",
+          "context": "16K",
+          "maxOutput": "16K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen2.5-14b-instruct",
+          "name": "qwen/qwen2.5-14b-instruct",
+          "context": "32K",
+          "maxOutput": "32K",
+          "modality": "Text",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen3-4b",
+          "name": "qwen/qwen3-4b",
+          "context": "40K",
+          "maxOutput": "32K",
+          "modality": "Text",
+          "rateLimit": "30 RPM, 4 concurrent"
+        }
+      ]
+    },
+    {
+      "name": "deRouter",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://derouter.app/app/#/keys",
+      "baseUrl": "https://api.derouter.app/v1",
+      "description": "Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key share one daily budget, so the free messages can run out earlier. A router for about 560 models of other suppliers; the free model is an open-weight Gemma 4 31B build that deRouter pays Chutes to serve. OpenAI SDK-compatible.",
+      "footnoteRef": 21,
+      "models": [
+        {
+          "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+          "name": "coder3101/gemma-4-31B-it-heretic-TEE",
+          "context": "131K",
+          "maxOutput": "1K",
+          "modality": "Text + Image",
+          "rateLimit": "6 RPM, 10 RPD (per IP, shared daily budget)"
+        }
+      ]
+    },
+    {
+      "name": "dl.new",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://dl.new/keys",
+      "baseUrl": "https://api.dl.new/v1",
+      "description": "Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints.",
+      "footnoteRef": 22,
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "deepseek/deepseek-v4.1-flash-1214",
+          "context": "1M",
+          "maxOutput": "65K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "10M tokens/week"
+        }
+      ]
+    },
+    {
       "name": "Gonka Broker",
       "category": "inference_provider",
       "country": "US",
@@ -896,8 +980,8 @@
       "flag": "🇺🇸",
       "url": "https://synap402.com/free",
       "baseUrl": "https://synap402.com/v1",
-      "description": "Free tier, no credit card: `qwen3-coder-30b` with 100,000 tokens on the first day, then 30,000 tokens and 25 requests a day, after a Google or email sign-in. OpenAI-compatible API; the other models in the catalog need paid credit.",
-      "footnoteRef": 21,
+      "description": "Free tier, no credit card: `qwen3-coder-30b` with 100,000 tokens on the first day, then 30,000 tokens and 25 requests a day, after a Google, GitHub or email sign-in. OpenAI-compatible API; the other models in the catalog need paid credit.",
+      "footnoteRef": 23,
       "models": [
         {
           "id": "qwen3-coder-30b",
@@ -1033,7 +1117,15 @@
     },
     {
       "id": 21,
-      "text": "The first day, counted from account creation, allows 100,000 tokens and 50 requests; from the second day the allowance is 30,000 tokens and 25 requests a day, input and output counted together, at most 4,096 output tokens per request. One allowance per Google account or mailbox and per network address, whichever limit is reached first; it resets at 00:00 UTC. Free capacity is also capped across all free accounts per day, and the API says so when that cap is reached. Free requests run only on GPUs Synap402 operates: when no `qwen3-coder-30b` node is online, a small request may be answered by `gpt-oss-20b` on the same fleet, otherwise the API returns 503. The live limits are published at [`/api/account/free-tier`](https://synap402.com/api/account/free-tier) ([free tier page](https://synap402.com/free))."
+      "text": "Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time."
+    },
+    {
+      "id": 22,
+      "text": "dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free)."
+    },
+    {
+      "id": 23,
+      "text": "The first day, counted from account creation, allows 100,000 tokens and 50 requests; from the second day the allowance is 30,000 tokens and 25 requests a day, input and output counted together, at most 4,096 output tokens per request. One allowance per Google account or mailbox and per network address, whichever limit is reached first; it resets at 00:00 UTC. Free capacity is also capped across all free accounts per day, and the API says so when that cap is reached. `qwen3-coder-30b` runs on GPUs Synap402 operates: when no node for it is online, a small request may be answered by `gpt-oss-20b` on the same fleet if it has room, otherwise the API returns 503. A free `gpt-oss-20b` request may go to a commercial provider restricted to zero data retention while that GPU is busy. The live limits are published at [`/api/account/free-tier`](https://synap402.com/api/account/free-tier) ([free tier page](https://synap402.com/free))."
     }
   ],
   "glossary": [
