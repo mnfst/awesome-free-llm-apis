@@ -14,6 +14,7 @@ const SETUP = {
                              openaiBaseUrl: 'https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1' },
   // deRouter refuses every Bearer value that is not a deRouter key, so the keyless example sends no Authorization header.
   'derouter':              { env: 'DEROUTER_API_KEY', keyless: true, noBearer: true },
+  'flopmesh':              { env: 'FLOPMESH_API_KEY' },
   'gonka broker':          { env: 'GONKA_API_KEY' },
   'groq':                  { env: 'GROQ_API_KEY' },
   'inpherio':             { env: 'INPHERIO_API_KEY' },
