@@ -31,6 +31,7 @@ const SETUP = {
   'ovhcloud ai endpoints': { env: 'OVH_API_KEY', keyless: true, noBearer: true },
   'siliconflow':           { env: 'SILICONFLOW_API_KEY' },
   'vaaya':                 { env: 'VAAYA_API_KEY' },
+  'dl.new':                { env: 'DL_API_KEY' },
 };
 
 module.exports = SETUP;
