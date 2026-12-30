@@ -88,14 +88,6 @@
 <table align="center">
 	<tr>
 		<td align="center" width="300">
-			<a href="https://go.manifest.build/okapi">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="media/okapi-logo-dark.svg">
-					<img src="media/okapi-logo-light.svg" width="180" alt="Okapi">
-				</picture>
-			</a>
-		</td>
-		<td align="center" width="300">
 			<a href="https://go.manifest.build/weflayr">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/weflayr-logo-dark.svg">
@@ -119,14 +111,22 @@
 				</picture>
 			</a>
 		</td>
-	</tr>
-	<tr></tr>
-	<tr>
 		<td align="center" width="300">
 			<a href="https://go.manifest.build/proxyseller">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/proxy-seller-logo-dark.png">
 					<img src="media/proxy-seller-logo-light.png" width="180" alt="Proxy-Seller">
+				</picture>
+			</a>
+		</td>
+	</tr>
+	<tr></tr>
+	<tr>
+		<td align="center" width="300">
+			<a href="https://go.manifest.build/llm-shutdowns">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/llm-shutdowns-logo-dark.png">
+					<img src="media/llm-shutdowns-logo-light.png" width="180" alt="LLM Shutdowns">
 				</picture>
 			</a>
 		</td>
