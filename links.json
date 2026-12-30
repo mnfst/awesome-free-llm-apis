@@ -59,6 +59,10 @@
 		"kind": "provider",
 		"url": "https://dash.cloudflare.com/profile/api-tokens"
 	},
+	"flopmesh": {
+		"kind": "provider",
+		"url": "https://flopmesh.com/broker"
+	},
 	"gonka-broker": {
 		"kind": "provider",
 		"url": "https://app.gonkabroker.com/signup"

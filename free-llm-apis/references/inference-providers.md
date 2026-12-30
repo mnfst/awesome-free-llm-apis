@@ -170,6 +170,58 @@ curl -s https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/v1/chat/
 
 ---
 
+## FLOPMesh 🇺🇸
+
+Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.
+
+**Get a key:** https://flopmesh.com/broker
+
+**OpenAI-compatible base URL:** `https://api.flopmesh.com/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `qwen/qwen3-14b` | 40K | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen3-32b-fp8` | 16K | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen2.5-14b-instruct` | 32K | Text | 30 RPM, 4 concurrent |
+| `qwen/qwen3-4b` | 40K | Text | 30 RPM, 4 concurrent |
+
+### Environment variable
+
+```bash
+export FLOPMESH_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["FLOPMESH_API_KEY"],
+    base_url="https://api.flopmesh.com/v1",
+)
+
+response = client.chat.completions.create(
+    model="qwen/qwen3-14b",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.flopmesh.com/v1/chat/completions \
+  -H "Authorization: Bearer $FLOPMESH_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "qwen/qwen3-14b", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
 ## Gonka Broker 🇺🇸
 
 Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models.
