@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15",
+  "lastUpdated": "2026-12-31",
   "providers": [
     {
       "name": "Aion Labs",
@@ -398,6 +398,90 @@
       ]
     },
     {
+      "name": "FLOPMesh",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://flopmesh.com/broker",
+      "baseUrl": "https://api.flopmesh.com/v1",
+      "description": "Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.",
+      "footnoteRef": null,
+      "models": [
+        {
+          "id": "qwen/qwen3-14b",
+          "name": "qwen/qwen3-14b",
+          "context": "40K",
+          "maxOutput": "32K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen3-32b-fp8",
+          "name": "qwen/qwen3-32b-fp8",
+          "context": "16K",
+          "maxOutput": "16K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen2.5-14b-instruct",
+          "name": "qwen/qwen2.5-14b-instruct",
+          "context": "32K",
+          "maxOutput": "32K",
+          "modality": "Text",
+          "rateLimit": "30 RPM, 4 concurrent"
+        },
+        {
+          "id": "qwen/qwen3-4b",
+          "name": "qwen/qwen3-4b",
+          "context": "40K",
+          "maxOutput": "32K",
+          "modality": "Text",
+          "rateLimit": "30 RPM, 4 concurrent"
+        }
+      ]
+    },
+    {
+      "name": "deRouter",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://derouter.app/app/#/keys",
+      "baseUrl": "https://api.derouter.app/v1",
+      "description": "Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key share one daily budget, so the free messages can run out earlier. A router for about 560 models of other suppliers; the free model is an open-weight Gemma 4 31B build that deRouter pays Chutes to serve. OpenAI SDK-compatible.",
+      "footnoteRef": 21,
+      "models": [
+        {
+          "id": "coder3101/gemma-4-31B-it-heretic-TEE",
+          "name": "coder3101/gemma-4-31B-it-heretic-TEE",
+          "context": "131K",
+          "maxOutput": "1K",
+          "modality": "Text + Image",
+          "rateLimit": "6 RPM, 10 RPD (per IP, shared daily budget)"
+        }
+      ]
+    },
+    {
+      "name": "dl.new",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://dl.new/keys",
+      "baseUrl": "https://api.dl.new/v1",
+      "description": "Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints.",
+      "footnoteRef": 22,
+      "models": [
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
+          "name": "deepseek/deepseek-v4.1-flash-1214",
+          "context": "1M",
+          "maxOutput": "65K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "10M tokens/week"
+        }
+      ]
+    },
+    {
       "name": "Gonka Broker",
       "category": "inference_provider",
       "country": "US",
@@ -485,7 +569,7 @@
       "url": "https://inferdex.dev/signup",
       "baseUrl": "https://inferdex.dev/v1",
       "description": "Permanent free models with no credit card required (email verification only). 100M tokens/day and 1 concurrent request on free models (3 concurrent after $5 deposit). OpenAI, Anthropic, and Gemini compatible API.",
-      "footnoteRef": 21,
+      "footnoteRef": 23,
       "models": [
         {
           "id": "inferdex/muse-ember-1.1:free",
@@ -552,20 +636,12 @@
       "footnoteRef": 5,
       "models": [
         {
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "context": "1M",
-          "maxOutput": "65K",
-          "modality": "Text",
-          "rateLimit": "200 req/hr"
-        },
-        {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "context": "256K",
           "maxOutput": "65K",
           "modality": "Multimodal",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "openrouter/free",
@@ -573,7 +649,7 @@
           "context": "Varies",
           "maxOutput": "Varies",
           "modality": "Text",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "nvidia/nemotron-3.5-lightning:free",
@@ -581,7 +657,7 @@
           "context": "1M",
           "maxOutput": "65K",
           "modality": "Text",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "kilo-auto/free",
@@ -589,7 +665,7 @@
           "context": "256K",
           "maxOutput": "32K",
           "modality": "Text",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -597,7 +673,7 @@
           "context": "1M",
           "maxOutput": "131K",
           "modality": "Multimodal",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "stealth/glyph-cluster",
@@ -605,7 +681,7 @@
           "context": "256K",
           "maxOutput": "256K",
           "modality": "Text (code)",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         }
       ]
     },
@@ -670,7 +746,7 @@
       "category": "inference_provider",
       "country": "US",
       "flag": "🇺🇸",
-      "url": "https://build.nvidia.com/explore/discover",
+      "url": "https://build.nvidia.com/models",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "description": "Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.",
       "footnoteRef": 15,
@@ -684,8 +760,16 @@
           "rateLimit": "—"
         },
         {
+          "id": "moonshotai/kimi-k3.1-pro",
+          "name": "moonshotai/kimi-k3.1-pro",
+          "context": "—",
+          "maxOutput": "—",
+          "modality": "Text",
+          "rateLimit": "—"
+        },
+        {
           "id": null,
-          "name": "+ 92 more models",
+          "name": "+ 31 more models",
           "context": "Varies",
           "maxOutput": "Varies",
           "modality": "Text, Image, Video, Speech, Embeddings",
@@ -977,7 +1061,7 @@
     },
     {
       "id": 5,
-      "text": "Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key, at 200 requests per hour per IP ([authentication](https://kilo.ai/docs/gateway/authentication)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it \"may route your requests to providers that log prompts and outputs\". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): \"Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services.\""
+      "text": "Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key. They share a request allowance counted per IP, and Kilo no longer publishes its size ([usage and billing](https://kilo.ai/docs/gateway/usage-and-billing)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it \"may route your requests to providers that log prompts and outputs\". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): \"Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services.\""
     },
     {
       "id": 6,
@@ -1033,7 +1117,15 @@
     },
     {
       "id": 21,
-      "text": "Free models (`inferdex/muse-glimmer-1.5:free`, `inferdex/muse-ember-1.1:free`) require email verification and no credit card, with a 100,000,000 tokens/day allowance and 1 concurrent request (3 concurrent once account deposits reach $5). Promotional zero-cost models and 120+ pay-as-you-go marketplace models are also listed on the [models page](https://inferdex.dev/models). See the [documentation](https://inferdex.dev/docs) for OpenAI, Anthropic, and Gemini wire compatibility."
+      "text": "Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time."
+    },
+    {
+      "id": 22,
+      "text": "dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free)."
+    },
+    {
+      "id": 23,
+      "text": "The free model `inferdex/muse-ember-1.1:free` requires email verification and no credit card, with a 100,000,000 tokens/day allowance and 1 concurrent request (3 concurrent once account deposits reach $5). Promotional zero-cost models and 120+ pay-as-you-go marketplace models are also listed on the [models page](https://inferdex.dev/models). See the [documentation](https://inferdex.dev/docs) for OpenAI, Anthropic, and Gemini wire compatibility."
     }
   ],
   "glossary": [

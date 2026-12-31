@@ -12,6 +12,9 @@ const SETUP = {
   'clōd':                  { env: 'CLOD_API_KEY' },
   'cloudflare workers ai': { env: 'CF_API_TOKEN', extraEnv: { CF_ACCOUNT_ID: 'your-account-id' },
                              openaiBaseUrl: 'https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1' },
+  // deRouter refuses every Bearer value that is not a deRouter key, so the keyless example sends no Authorization header.
+  'derouter':              { env: 'DEROUTER_API_KEY', keyless: true, noBearer: true },
+  'flopmesh':              { env: 'FLOPMESH_API_KEY' },
   'gonka broker':          { env: 'GONKA_API_KEY' },
   'groq':                  { env: 'GROQ_API_KEY' },
   'inpherio':             { env: 'INPHERIO_API_KEY' },
@@ -28,6 +31,7 @@ const SETUP = {
   'ovhcloud ai endpoints': { env: 'OVH_API_KEY', keyless: true, noBearer: true },
   'siliconflow':           { env: 'SILICONFLOW_API_KEY' },
   'vaaya':                 { env: 'VAAYA_API_KEY' },
+  'dl.new':                { env: 'DL_API_KEY' },
 };
 
 module.exports = SETUP;

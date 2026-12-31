@@ -11,10 +11,6 @@
 		"kind": "sponsor",
 		"url": "https://scrape.ly/mcp?utm_source=awesome-free-llm-apis&utm_medium=sponsor&utm_campaign=gold-2026-12"
 	},
-	"okapi": {
-		"kind": "sponsor",
-		"url": "https://okapi.bot/go/awesome-free-llm-apis"
-	},
 	"weflayr": {
 		"kind": "sponsor",
 		"url": "https://weflayr.com/?utm_source=github&utm_medium=awesome-free-llm-apis&utm_campaign=listing"
@@ -30,6 +26,10 @@
 	"proxyseller": {
 		"kind": "sponsor",
 		"url": "https://proxy-seller.com/?partner=9444ABCEC4F84C2C"
+	},
+	"llm-shutdowns": {
+		"kind": "sponsor",
+		"url": "https://github.com/mnfst/llm-shutdowns"
 	},
 	"aion-labs": {
 		"kind": "provider",
@@ -59,6 +59,18 @@
 		"kind": "provider",
 		"url": "https://dash.cloudflare.com/profile/api-tokens"
 	},
+	"flopmesh": {
+		"kind": "provider",
+		"url": "https://flopmesh.com/broker"
+	},
+	"derouter": {
+		"kind": "provider",
+		"url": "https://derouter.app/app/#/keys"
+	},
+	"dl-new": {
+		"kind": "provider",
+		"url": "https://dl.new/keys"
+	},
 	"gonka-broker": {
 		"kind": "provider",
 		"url": "https://app.gonkabroker.com/signup"
@@ -85,7 +97,7 @@
 	},
 	"nvidia-nim": {
 		"kind": "provider",
-		"url": "https://build.nvidia.com/explore/discover"
+		"url": "https://build.nvidia.com/models"
 	},
 	"openrouter": {
 		"kind": "provider",

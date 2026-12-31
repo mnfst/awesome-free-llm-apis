@@ -2,7 +2,7 @@
 
 Third-party platforms that host open-weight models from various sources.
 
-<!-- Generated from data.json by scripts/generate-skill.js (data last updated 2026-11-15). Do not edit by hand. -->
+<!-- Generated from data.json by scripts/generate-skill.js (data last updated 2026-12-31). Do not edit by hand. -->
 
 ## AxForge 🇮🇪
 
@@ -166,6 +166,161 @@ curl -s https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/v1/chat/
   -H "Authorization: Bearer $CF_API_TOKEN" \
   -H "Content-Type: application/json" \
   -d '{"model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
+## FLOPMesh 🇺🇸
+
+Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.
+
+**Get a key:** https://flopmesh.com/broker
+
+**OpenAI-compatible base URL:** `https://api.flopmesh.com/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `qwen/qwen3-14b` | 40K | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen3-32b-fp8` | 16K | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen2.5-14b-instruct` | 32K | Text | 30 RPM, 4 concurrent |
+| `qwen/qwen3-4b` | 40K | Text | 30 RPM, 4 concurrent |
+
+### Environment variable
+
+```bash
+export FLOPMESH_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["FLOPMESH_API_KEY"],
+    base_url="https://api.flopmesh.com/v1",
+)
+
+response = client.chat.completions.create(
+    model="qwen/qwen3-14b",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.flopmesh.com/v1/chat/completions \
+  -H "Authorization: Bearer $FLOPMESH_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "qwen/qwen3-14b", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
+## deRouter 🇺🇸
+
+Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key share one daily budget, so the free messages can run out earlier. A router for about 560 models of other suppliers; the free model is an open-weight Gemma 4 31B build that deRouter pays Chutes to serve. OpenAI SDK-compatible.
+
+**Notes:** Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time.
+
+**Get a key:** https://derouter.app/app/#/keys (optional: free models work without a key)
+
+**OpenAI-compatible base URL:** `https://api.derouter.app/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `coder3101/gemma-4-31B-it-heretic-TEE` | 131K | Text + Image | 6 RPM, 10 RPD (per IP, shared daily budget) |
+
+### Environment variable
+
+```bash
+export DEROUTER_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+import requests
+
+# Without a key, send no Authorization header: the anonymous tier rejects any Bearer value.
+key = os.environ.get("DEROUTER_API_KEY")
+headers = {"Authorization": f"Bearer {key}"} if key else {}
+
+response = requests.post(
+    "https://api.derouter.app/v1/chat/completions",
+    headers=headers,
+    json={"model": "coder3101/gemma-4-31B-it-heretic-TEE", "messages": [{"role": "user", "content": "Say hello in one sentence."}]},
+)
+print(response.json()["choices"][0]["message"]["content"])
+```
+
+With a key, the OpenAI SDK works as for any other provider.
+
+### Quick test
+
+```bash
+curl -s https://api.derouter.app/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{"model": "coder3101/gemma-4-31B-it-heretic-TEE", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
+## dl.new 🇺🇸
+
+Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints.
+
+**Notes:** dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free).
+
+**Get a key:** https://dl.new/keys
+
+**OpenAI-compatible base URL:** `https://api.dl.new/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `deepseek/deepseek-v4.1-flash-1214` | 1M | Text (reasoning) | 10M tokens/week |
+
+### Environment variable
+
+```bash
+export DL_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["DL_API_KEY"],
+    base_url="https://api.dl.new/v1",
+)
+
+response = client.chat.completions.create(
+    model="deepseek/deepseek-v4.1-flash-1214",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.dl.new/v1/chat/completions \
+  -H "Authorization: Bearer $DL_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "deepseek/deepseek-v4.1-flash-1214", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
 
 ---
@@ -335,7 +490,7 @@ curl -s https://inpherio.co.uk/v1/chat/completions \
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool.
 
-**Notes:** Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key, at 200 requests per hour per IP ([authentication](https://kilo.ai/docs/gateway/authentication)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it "may route your requests to providers that log prompts and outputs". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): "Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services."
+**Notes:** Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key. They share a request allowance counted per IP, and Kilo no longer publishes its size ([usage and billing](https://kilo.ai/docs/gateway/usage-and-billing)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it "may route your requests to providers that log prompts and outputs". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): "Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services."
 
 **Get a key:** https://app.kilo.ai/profile (optional: free models work without a key)
 
@@ -345,13 +500,12 @@ Free models with no credit card and no API key required. `kilo-auto/free` auto-r
 
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M | Text | 200 req/hr |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | Multimodal | 200 req/hr |
-| `openrouter/free` | Varies | Text | 200 req/hr |
-| `nvidia/nemotron-3.5-lightning:free` | 1M | Text | 200 req/hr |
-| `kilo-auto/free` | 256K | Text | 200 req/hr |
-| `nvidia/nemotron-3.5-super-vl:free` | 1M | Multimodal | 200 req/hr |
-| `stealth/glyph-cluster` | 256K | Text (code) | 200 req/hr |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | Multimodal | — |
+| `openrouter/free` | Varies | Text | — |
+| `nvidia/nemotron-3.5-lightning:free` | 1M | Text | — |
+| `kilo-auto/free` | 256K | Text | — |
+| `nvidia/nemotron-3.5-super-vl:free` | 1M | Multimodal | — |
+| `stealth/glyph-cluster` | 256K | Text (code) | — |
 
 ### Environment variable
 
@@ -371,7 +525,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="nvidia/nemotron-3-ultra-550b-a55b:free",
+    model="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     messages=[{"role": "user", "content": "Say hello in one sentence."}],
 )
 print(response.choices[0].message.content)
@@ -383,7 +537,7 @@ print(response.choices[0].message.content)
 curl -s https://api.kilo.ai/api/gateway/chat/completions \
   -H "Authorization: Bearer anonymous" \
   -H "Content-Type: application/json" \
-  -d '{"model": "nvidia/nemotron-3-ultra-550b-a55b:free", "messages": [{"role": "user", "content": "Say hello"}]}'
+  -d '{"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
 
 ---
@@ -497,7 +651,7 @@ Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per mod
 
 **Notes:** NVIDIA does not publish a public RPM/RPD table for hosted NIM endpoints. The official FAQ says the rate of requests varies per model and may vary with the number of concurrent users, and that you should check your account at build.nvidia.com ([NIM FAQ](https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317)). Hosted endpoints are for prototyping, research, development, and testing; production use requires an NVIDIA AI Enterprise license.
 
-**Get a key:** https://build.nvidia.com/explore/discover
+**Get a key:** https://build.nvidia.com/models
 
 **OpenAI-compatible base URL:** `https://integrate.api.nvidia.com/v1`
 
@@ -506,7 +660,8 @@ Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per mod
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
 | `nvidia/nemotron-3-ultra-550b-a55b` | 1M | Text | — |
-| + 92 more models | Varies | Text, Image, Video, Speech, Embeddings | — |
+| `moonshotai/kimi-k3.1-pro` | — | Text | — |
+| + 31 more models | Varies | Text, Image, Video, Speech, Embeddings | — |
 
 ### Environment variable
 

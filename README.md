@@ -88,14 +88,6 @@
 <table align="center">
 	<tr>
 		<td align="center" width="300">
-			<a href="https://go.manifest.build/okapi">
-				<picture>
-					<source media="(prefers-color-scheme: dark)" srcset="media/okapi-logo-dark.svg">
-					<img src="media/okapi-logo-light.svg" width="180" alt="Okapi">
-				</picture>
-			</a>
-		</td>
-		<td align="center" width="300">
 			<a href="https://go.manifest.build/weflayr">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/weflayr-logo-dark.svg">
@@ -119,14 +111,22 @@
 				</picture>
 			</a>
 		</td>
-	</tr>
-	<tr></tr>
-	<tr>
 		<td align="center" width="300">
 			<a href="https://go.manifest.build/proxyseller">
 				<picture>
 					<source media="(prefers-color-scheme: dark)" srcset="media/proxy-seller-logo-dark.png">
 					<img src="media/proxy-seller-logo-light.png" width="180" alt="Proxy-Seller">
+				</picture>
+			</a>
+		</td>
+	</tr>
+	<tr></tr>
+	<tr>
+		<td align="center" width="300">
+			<a href="https://go.manifest.build/llm-shutdowns">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="media/llm-shutdowns-logo-dark.png">
+					<img src="media/llm-shutdowns-logo-light.png" width="180" alt="LLM Shutdowns">
 				</picture>
 			</a>
 		</td>
@@ -263,6 +263,39 @@ OpenAI-compatible base URL: `https://api.cloudflare.com/client/v4/accounts/{acco
 | `@cf/mistralai/mistral-small-3.1-24b-instruct` | 128K    | Shared w/ context | Text + Vision                  | 10K neurons/day (shared) |
 | + 55 more models                               | Varies  | Varies            | Text, Image, Audio, Embeddings | 10K neurons/day (shared) |
 
+### [deRouter](https://go.manifest.build/derouter) 🇺🇸
+
+Free messages with no key, no account and no card: 10 a day and 6 a minute per IP address, on the default model only, with answers up to 1,024 tokens. All visitors without a key share one daily budget, so the free messages can run out earlier. A router for about 560 models of other suppliers; the free model is an open-weight Gemma 4 31B build that deRouter pays Chutes to serve. OpenAI SDK-compatible. [^21]
+
+Base URL: `https://api.derouter.app/v1`
+
+| Model Name                             | Context | Max Output | Modality     | Rate Limit                                  |
+| -------------------------------------- | ------- | ---------- | ------------ | ------------------------------------------- |
+| `coder3101/gemma-4-31B-it-heretic-TEE` | 131K    | 1K         | Text + Image | 6 RPM, 10 RPD (per IP, shared daily budget) |
+
+### [dl.new](https://go.manifest.build/dl-new) 🇺🇸
+
+Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints. [^22]
+
+Base URL: `https://api.dl.new/v1`
+
+| Model Name                          | Context | Max Output | Modality         | Rate Limit      |
+| ----------------------------------- | ------- | ---------- | ---------------- | --------------- |
+| `deepseek/deepseek-v4.1-flash-1214` | 1M      | 65K        | Text (reasoning) | 10M tokens/week |
+
+### [FLOPMesh](https://go.manifest.build/flopmesh) 🇺🇸
+
+Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.
+
+Base URL: `https://api.flopmesh.com/v1`
+
+| Model Name                  | Context | Max Output | Modality         | Rate Limit           |
+| --------------------------- | ------- | ---------- | ---------------- | -------------------- |
+| `qwen/qwen3-14b`            | 40K     | 32K        | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen3-32b-fp8`        | 16K     | 16K        | Text (reasoning) | 30 RPM, 4 concurrent |
+| `qwen/qwen2.5-14b-instruct` | 32K     | 32K        | Text             | 30 RPM, 4 concurrent |
+| `qwen/qwen3-4b`             | 40K     | 32K        | Text             | 30 RPM, 4 concurrent |
+
 ### [Gonka Broker](https://go.manifest.build/gonka-broker) 🇺🇸
 
 Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models. [^14]
@@ -309,13 +342,12 @@ Base URL: `https://api.kilo.ai/api/gateway`
 
 | Model Name                                           | Context | Max Output | Modality    | Rate Limit |
 | ---------------------------------------------------- | ------- | ---------- | ----------- | ---------- |
-| `nvidia/nemotron-3-ultra-550b-a55b:free`             | 1M      | 65K        | Text        | 200 req/hr |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K    | 65K        | Multimodal  | 200 req/hr |
-| `openrouter/free`                                    | Varies  | Varies     | Text        | 200 req/hr |
-| `nvidia/nemotron-3.5-lightning:free`                 | 1M      | 65K        | Text        | 200 req/hr |
-| `kilo-auto/free`                                     | 256K    | 32K        | Text        | 200 req/hr |
-| `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Multimodal  | 200 req/hr |
-| `stealth/glyph-cluster`                              | 256K    | 256K       | Text (code) | 200 req/hr |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K    | 65K        | Multimodal  | —          |
+| `openrouter/free`                                    | Varies  | Varies     | Text        | —          |
+| `nvidia/nemotron-3.5-lightning:free`                 | 1M      | 65K        | Text        | —          |
+| `kilo-auto/free`                                     | 256K    | 32K        | Text        | —          |
+| `nvidia/nemotron-3.5-super-vl:free`                  | 1M      | 131K       | Multimodal  | —          |
+| `stealth/glyph-cluster`                              | 256K    | 256K       | Text (code) | —          |
 
 ### [LLM7.io](https://go.manifest.build/llm7-io) 🇬🇧
 
@@ -348,7 +380,8 @@ Base URL: `https://integrate.api.nvidia.com/v1`
 | Model Name                          | Context | Max Output | Modality                               | Rate Limit |
 | ----------------------------------- | ------- | ---------- | -------------------------------------- | ---------- |
 | `nvidia/nemotron-3-ultra-550b-a55b` | 1M      | 262K       | Text                                   | —          |
-| + 92 more models                    | Varies  | Varies     | Text, Image, Video, Speech, Embeddings | —          |
+| `moonshotai/kimi-k3.1-pro`          | —       | —          | Text                                   | —          |
+| + 31 more models                    | Varies  | Varies     | Text, Image, Video, Speech, Embeddings | —          |
 
 ### [OpenRouter](https://go.manifest.build/openrouter) 🇺🇸
 
@@ -448,7 +481,7 @@ Know a free tier that's missing? Read the [contributing guide](contributing.md) 
 [^1]: The Gemini API free tier is available to developers in the EU, UK, and Switzerland; the [available regions](https://ai.google.dev/gemini-api/docs/available-regions) page lists these regions. The [terms](https://ai.google.dev/gemini-api/terms) still require you to use only Paid Services when you make an API Client available to users in the European Economic Area, Switzerland, or the UK. Google no longer publishes per-model free-tier rate limits; check your quotas in [AI Studio](https://aistudio.google.com/). Free-tier prompts may be used by Google to improve products, except for users in the EEA, Switzerland and the UK, where the paid-services data terms also govern the unpaid quota, so those prompts are not used to improve Google products. `gemini-3.1-flash-lite` is on the [deprecation schedule](https://ai.google.dev/gemini-api/docs/deprecations), with a shutdown date of May 7, 2027 and `gemini-3.5-flash-lite` as its replacement; the row stays because the model is live and free today.
 [^2]: Groq shut down qwen/qwen3.6-27b on September 14, 2026 (replaced by qwen/qwen3.8-27b) and groq/compound and groq/compound-mini on September 21, 2026 ([deprecations](https://console.groq.com/docs/deprecations)). Free-plan limits vary by model; the chat models listed get 10 RPM, 100 RPD, 8,000 TPM, and 200,000 TPD on the official [Free Plan Limits](https://console.groq.com/docs/rate-limits) table. Exact organization limits are on the account limits page.
 [^4]: Free models allow 20 requests per minute and 50 requests per day, counted across all free models. Accounts that bought at least 10 credits get 1,000 requests per day ([limits](https://openrouter.ai/docs/api-reference/limits)). OpenRouter also offers a [Free Models Router](https://openrouter.ai/docs/guides/routing/routers/free-router) (`openrouter/free`) and [model fallbacks](https://openrouter.ai/docs/guides/routing/model-fallbacks) for chaining models in priority order. Free providers may log prompts for training.
-[^5]: Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key, at 200 requests per hour per IP ([authentication](https://kilo.ai/docs/gateway/authentication)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it "may route your requests to providers that log prompts and outputs". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): "Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services."
+[^5]: Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key. They share a request allowance counted per IP, and Kilo no longer publishes its size ([usage and billing](https://kilo.ai/docs/gateway/usage-and-billing)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it "may route your requests to providers that log prompts and outputs". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): "Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services."
 [^6]: API-Inference is free for registered users. Current published limits are 2,000 requests/day per user (total across models), with per-model daily quotas dynamically adjusted and capped at 500; concurrency is also dynamically rate-limited. Requires Alibaba Cloud account binding and real-name verification ([limits](https://modelscope.cn/docs/model-service/API-Inference/limits), [intro](https://modelscope.cn/docs/model-service/API-Inference/intro)). This entry is based on ModelScope's documentation. It cannot be tested from outside mainland China.
 [^7]: OVHcloud AI Endpoints offers a permanent free anonymous tier (2 requests per minute per IP, per model) with no signup or API key required. Higher rate limits (400 RPM per Public Cloud project per model) require an API key and are billed pay-as-you-go per token; new Public Cloud accounts get up to $200 in free trial credits. Models are hosted in EU data centers. The catalog lists an end of life on November 4, 2026 for Mistral-Small-3.2-24B-Instruct-2506 and Mistral-Nemo-Instruct-2407.
 [^9]: SiliconFlow requires real-name identity verification to use free models (effective May 15, 2026, per the [release notes](https://api-docs.siliconflow.cn/docs/release-notes/overview)). Verification supports mainland-Chinese documents; international users must contact support. This entry is based on SiliconFlow's [pricing page](https://siliconflow.cn/pricing), which marks these models free. It cannot be tested from outside mainland China.
@@ -462,3 +495,5 @@ Know a free tier that's missing? Read the [contributing guide](contributing.md) 
 [^18]: Inpherio's free use: an account needs a verified email address and two-factor sign-in (2FA); no card or credit (accounts that have topped up don't need 2FA). Free use is for one account per person and one per device: email aliases count as the same address, disposable email sign-ups are refused, and accounts created from a VPN, cloud server or hosting network get no free models. Each free model has its own hourly limit and reply cap, shown on its model page; across all free models an account gets up to 25 free calls and 20,000 tokens a day, one free request at a time, with prompts up to about 4,000 tokens. While an account has credit, its free limits are 3 times larger. The limits are on the [free models page](https://inpherio.co.uk/free-models) and each model page (e.g. [gemma4:e4b](https://inpherio.co.uk/models/gemma4:e4b)); full rules in the [free usage terms](https://inpherio.co.uk/free-terms). Past a limit a call is billed at the model's listed price if the account has credit, and refused otherwise. Every free request is screened by a safety classifier first. Requests run on independent hosts' machines, so free models can be busy or briefly unavailable, and which models are free can change.
 [^19]: The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)). The same key also gets free embeddings (Qwen3 Embedding 8B, 1,000,000 tokens a day, separate from the chat allowance), speech (Kokoro 82M, 5,000 characters a day) and transcription (Whisper Large v3 Turbo, 30 minutes a day).
 [^20]: CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing)).
+[^21]: Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time.
+[^22]: dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free).
