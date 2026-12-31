@@ -321,6 +321,16 @@ Base URL: `https://api.groq.com/openai/v1`
 | `openai/gpt-oss-20b`  | 131K    | 65K        | Text         | 10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD |
 | `qwen/qwen3.8-27b`    | 131K    | 16K        | Text + Image | 10 RPM, 100 RPD, 8,000 TPM, 200,000 TPD |
 
+### [InferDex](https://go.manifest.build/inferdex) 🇺🇸
+
+Permanent free models with no credit card required (email verification only). 100M tokens/day and 1 concurrent request on free models (3 concurrent after $5 deposit). OpenAI, Anthropic, and Gemini compatible API. [^23]
+
+Base URL: `https://inferdex.dev/v1`
+
+| Model Name                     | Context | Max Output | Modality         | Rate Limit             |
+| ------------------------------ | ------- | ---------- | ---------------- | ---------------------- |
+| `inferdex/muse-ember-1.1:free` | 1M      | 65K        | Text (reasoning) | 100M TPD, 1 concurrent |
+
 ### [Inpherio](https://go.manifest.build/inpherio) 🇬🇧
 
 Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible. [^18]
@@ -497,3 +507,4 @@ Know a free tier that's missing? Read the [contributing guide](contributing.md) 
 [^20]: CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing)).
 [^21]: Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time.
 [^22]: dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free).
+[^23]: The free model `inferdex/muse-ember-1.1:free` requires email verification and no credit card, with a 100,000,000 tokens/day allowance and 1 concurrent request (3 concurrent once account deposits reach $5). Promotional zero-cost models and 120+ pay-as-you-go marketplace models are also listed on the [models page](https://inferdex.dev/models). See the [documentation](https://inferdex.dev/docs) for OpenAI, Anthropic, and Gemini wire compatibility.

@@ -432,6 +432,57 @@ curl -s https://api.groq.com/openai/v1/chat/completions \
 
 ---
 
+## InferDex 🇺🇸
+
+Permanent free models with no credit card required (email verification only). 100M tokens/day and 1 concurrent request on free models (3 concurrent after $5 deposit). OpenAI, Anthropic, and Gemini compatible API.
+
+**Notes:** The free model `inferdex/muse-ember-1.1:free` requires email verification and no credit card, with a 100,000,000 tokens/day allowance and 1 concurrent request (3 concurrent once account deposits reach $5). Promotional zero-cost models and 120+ pay-as-you-go marketplace models are also listed on the [models page](https://inferdex.dev/models). See the [documentation](https://inferdex.dev/docs) for OpenAI, Anthropic, and Gemini wire compatibility.
+
+**Get a key:** https://inferdex.dev/signup
+
+**OpenAI-compatible base URL:** `https://inferdex.dev/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `inferdex/muse-ember-1.1:free` | 1M | Text (reasoning) | 100M TPD, 1 concurrent |
+
+### Environment variable
+
+```bash
+export INFERDEX_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["INFERDEX_API_KEY"],
+    base_url="https://inferdex.dev/v1",
+)
+
+response = client.chat.completions.create(
+    model="inferdex/muse-ember-1.1:free",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://inferdex.dev/v1/chat/completions \
+  -H "Authorization: Bearer $INFERDEX_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "inferdex/muse-ember-1.1:free", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
 ## Inpherio 🇬🇧
 
 Permanent free tier, no credit card: an account with a verified email and two-factor sign-in (2FA) can call the models marked Free*, up to 25 free calls a day across them. A UK marketplace where independent hosts serve open models on their own GPUs and Macs. OpenAI SDK-compatible.

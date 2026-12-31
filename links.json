@@ -79,6 +79,10 @@
 		"kind": "provider",
 		"url": "https://console.groq.com/keys"
 	},
+	"inferdex": {
+		"kind": "provider",
+		"url": "https://inferdex.dev/signup"
+	},
 	"inpherio": {
 		"kind": "provider",
 		"url": "https://inpherio.co.uk/register"
