@@ -2,7 +2,7 @@
 
 Third-party platforms that host open-weight models from various sources.
 
-<!-- Generated from data.json by scripts/generate-skill.js (data last updated 2026-11-15). Do not edit by hand. -->
+<!-- Generated from data.json by scripts/generate-skill.js (data last updated 2026-12-31). Do not edit by hand. -->
 
 ## AxForge 🇮🇪
 
@@ -490,7 +490,7 @@ curl -s https://inpherio.co.uk/v1/chat/completions \
 
 Free models with no credit card and no API key required. `kilo-auto/free` auto-router dynamically routes to models in the free pool.
 
-**Notes:** Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key, at 200 requests per hour per IP ([authentication](https://kilo.ai/docs/gateway/authentication)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it "may route your requests to providers that log prompts and outputs". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): "Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services."
+**Notes:** Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key. They share a request allowance counted per IP, and Kilo no longer publishes its size ([usage and billing](https://kilo.ai/docs/gateway/usage-and-billing)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it "may route your requests to providers that log prompts and outputs". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): "Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services."
 
 **Get a key:** https://app.kilo.ai/profile (optional: free models work without a key)
 
@@ -500,13 +500,12 @@ Free models with no credit card and no API key required. `kilo-auto/free` auto-r
 
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
-| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1M | Text | 200 req/hr |
-| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | Multimodal | 200 req/hr |
-| `openrouter/free` | Varies | Text | 200 req/hr |
-| `nvidia/nemotron-3.5-lightning:free` | 1M | Text | 200 req/hr |
-| `kilo-auto/free` | 256K | Text | 200 req/hr |
-| `nvidia/nemotron-3.5-super-vl:free` | 1M | Multimodal | 200 req/hr |
-| `stealth/glyph-cluster` | 256K | Text (code) | 200 req/hr |
+| `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | 256K | Multimodal | — |
+| `openrouter/free` | Varies | Text | — |
+| `nvidia/nemotron-3.5-lightning:free` | 1M | Text | — |
+| `kilo-auto/free` | 256K | Text | — |
+| `nvidia/nemotron-3.5-super-vl:free` | 1M | Multimodal | — |
+| `stealth/glyph-cluster` | 256K | Text (code) | — |
 
 ### Environment variable
 
@@ -526,7 +525,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="nvidia/nemotron-3-ultra-550b-a55b:free",
+    model="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
     messages=[{"role": "user", "content": "Say hello in one sentence."}],
 )
 print(response.choices[0].message.content)
@@ -538,7 +537,7 @@ print(response.choices[0].message.content)
 curl -s https://api.kilo.ai/api/gateway/chat/completions \
   -H "Authorization: Bearer anonymous" \
   -H "Content-Type: application/json" \
-  -d '{"model": "nvidia/nemotron-3-ultra-550b-a55b:free", "messages": [{"role": "user", "content": "Say hello"}]}'
+  -d '{"model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free", "messages": [{"role": "user", "content": "Say hello"}]}'
 ```
 
 ---
@@ -652,7 +651,7 @@ Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per mod
 
 **Notes:** NVIDIA does not publish a public RPM/RPD table for hosted NIM endpoints. The official FAQ says the rate of requests varies per model and may vary with the number of concurrent users, and that you should check your account at build.nvidia.com ([NIM FAQ](https://forums.developer.nvidia.com/t/nvidia-nim-faq/300317)). Hosted endpoints are for prototyping, research, development, and testing; production use requires an NVIDIA AI Enterprise license.
 
-**Get a key:** https://build.nvidia.com/explore/discover
+**Get a key:** https://build.nvidia.com/models
 
 **OpenAI-compatible base URL:** `https://integrate.api.nvidia.com/v1`
 

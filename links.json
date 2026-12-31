@@ -97,7 +97,7 @@
 	},
 	"nvidia-nim": {
 		"kind": "provider",
-		"url": "https://build.nvidia.com/explore/discover"
+		"url": "https://build.nvidia.com/models"
 	},
 	"openrouter": {
 		"kind": "provider",
