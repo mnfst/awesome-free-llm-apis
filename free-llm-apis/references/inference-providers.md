@@ -274,6 +274,57 @@ curl -s https://api.derouter.app/v1/chat/completions \
 
 ---
 
+## dl.new 🇺🇸
+
+Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints.
+
+**Notes:** dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free).
+
+**Get a key:** https://dl.new/keys
+
+**OpenAI-compatible base URL:** `https://api.dl.new/v1`
+
+### Models
+
+| Model ID | Context | Modality | Rate limit |
+| --- | --- | --- | --- |
+| `deepseek/deepseek-v4.1-flash-1214` | 1M | Text (reasoning) | 10M tokens/week |
+
+### Environment variable
+
+```bash
+export DL_API_KEY="your-key-here"
+```
+
+### Usage example
+
+```python
+import os
+from openai import OpenAI
+
+client = OpenAI(
+    api_key=os.environ["DL_API_KEY"],
+    base_url="https://api.dl.new/v1",
+)
+
+response = client.chat.completions.create(
+    model="deepseek/deepseek-v4.1-flash-1214",
+    messages=[{"role": "user", "content": "Say hello in one sentence."}],
+)
+print(response.choices[0].message.content)
+```
+
+### Quick test
+
+```bash
+curl -s https://api.dl.new/v1/chat/completions \
+  -H "Authorization: Bearer $DL_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"model": "deepseek/deepseek-v4.1-flash-1214", "messages": [{"role": "user", "content": "Say hello"}]}'
+```
+
+---
+
 ## Gonka Broker 🇺🇸
 
 Permanent free tier, no credit card required; phone verification required. ~1M tokens/month (shared, varies by model), resets monthly. Model lineup rotates with network governance — live list at /v1/models.

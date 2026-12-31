@@ -67,6 +67,10 @@
 		"kind": "provider",
 		"url": "https://derouter.app/app/#/keys"
 	},
+	"dl-new": {
+		"kind": "provider",
+		"url": "https://dl.new/keys"
+	},
 	"gonka-broker": {
 		"kind": "provider",
 		"url": "https://app.gonkabroker.com/signup"

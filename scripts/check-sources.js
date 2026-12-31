@@ -85,6 +85,16 @@ function allLinks() {
 	// An API root such as https://ollama.com/v1 is an endpoint, not a page. It is
 	// skipped only on the host of a provider's base URL.
 	const apiHosts = new Set(data.providers.filter(p => p.baseUrl).map(p => new URL(p.baseUrl).host));
+	// A host that only serves the API (api.example.com, when the provider's page is
+	// on example.com) has no pages: every address on it is an endpoint.
+	const hostOf = url => {
+		try {
+			return new URL(url).host;
+		} catch {
+			return null;
+		}
+	};
+	const apiOnlyHosts = new Set(data.providers.filter(p => p.baseUrl && hostOf(p.baseUrl) !== hostOf(p.url)).map(p => hostOf(p.baseUrl)));
 	const add = (url, where) => {
 		const clean = url.replace(/[).,;]+$/, '');
 		let u;
@@ -94,6 +104,7 @@ function allLinks() {
 			return;
 		}
 		if (apiHosts.has(u.host) && /^\/(api\/)?v\d+\/?$/.test(u.pathname)) return;
+		if (apiOnlyHosts.has(u.host) && u.pathname !== '/') return;
 		if (!links.has(clean)) links.set(clean, []);
 		links.get(clean).push(where);
 	};

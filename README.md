@@ -273,6 +273,16 @@ Base URL: `https://api.derouter.app/v1`
 | -------------------------------------- | ------- | ---------- | ------------ | ------------------------------------------- |
 | `coder3101/gemma-4-31B-it-heretic-TEE` | 131K    | 1K         | Text + Image | 6 RPM, 10 RPD (per IP, shared daily budget) |
 
+### [dl.new](https://go.manifest.build/dl-new) 🇺🇸
+
+Permanent free tier, no credit card: 10M DeepSeek V4.1 Flash tokens/week (95.5% caching applied) with a GitHub sign-in (account-age check, one free account per person). Flat-rate router for coding agents; the same key works on OpenAI- and Anthropic-compatible endpoints. [^22]
+
+Base URL: `https://api.dl.new/v1`
+
+| Model Name                          | Context | Max Output | Modality         | Rate Limit      |
+| ----------------------------------- | ------- | ---------- | ---------------- | --------------- |
+| `deepseek/deepseek-v4.1-flash-1214` | 1M      | 65K        | Text (reasoning) | 10M tokens/week |
+
 ### [FLOPMesh](https://go.manifest.build/flopmesh) 🇺🇸
 
 Free tier served across calibrated GPUs on the FLOP decentralized network. No credit card, phone, or email required — mint a key directly via `POST https://api.flopmesh.com/v1/free/keys` (up to 3 keys/24h per IP). 30 RPM and 4 concurrent requests per key. Model lineup follows live network capacity — current list at `/v1/models`.
@@ -486,3 +496,4 @@ Know a free tier that's missing? Read the [contributing guide](contributing.md) 
 [^19]: The token allowance is counted per account across all free models and resets at midnight IST (18:30 UTC). `vaaya/free` points to `openai/gpt-oss-120b:free` and falls back to `deepseek/deepseek-v4-flash:free` when it is busy. Paid models on the same key (Claude, GPT, Gemini) need prepaid credit. Prompts are not used to train models ([free LLM API page](https://vaaya.ai/free-llm-api)). The same key also gets free embeddings (Qwen3 Embedding 8B, 1,000,000 tokens a day, separate from the chat allowance), speech (Kokoro 82M, 5,000 characters a day) and transcription (Whisper Large v3 Turbo, 30 minutes a day).
 [^20]: CLōD's free allowance is shared across all free text models (marked Free on the [models page](https://app.clod.io/models)). Each free request is capped at 8,000 input and 2,000 output tokens, free requests are never charged, and past the limit the API returns an error rather than a paid response. The same key also gets 3 free videos and 5 free images a day, plus 5 free premium images per lifetime. Other models need prepaid credit, with top-ups from $5. Zero data retention and no training on customer data ([pricing](https://clod.io/pricing)).
 [^21]: Send no Authorization header to use the free messages: a request with any other value than a deRouter key is refused with 401, and every other model answers that it needs a key. The day starts at 00:00 UTC, and `GET https://api.derouter.app/v1/anonymous` shows how many free messages are left. Web search is not part of the free use ([free use](https://derouter.app/docs#free)). If Chutes fails before the first word, deRouter answers with a backup model in this order: Dolphin Mistral 24B, Cydonia 24B, Mistral Small 3.2 24B, and names it in the `model` field of the answer ([backup models](https://derouter.app/docs#backup)). A new account gets $0.10 of credit once; all other use is paid in SOL or USDC at the supplier's price plus 5%. The [terms](https://derouter.app/terms) say that the free limits can change and that free use can end at any time.
+[^22]: dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free).
