@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-15",
+  "lastUpdated": "2026-12-31",
   "providers": [
     {
       "name": "Aion Labs",
@@ -616,20 +616,12 @@
       "footnoteRef": 5,
       "models": [
         {
-          "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "name": "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "context": "1M",
-          "maxOutput": "65K",
-          "modality": "Text",
-          "rateLimit": "200 req/hr"
-        },
-        {
           "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "name": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
           "context": "256K",
           "maxOutput": "65K",
           "modality": "Multimodal",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "openrouter/free",
@@ -637,7 +629,7 @@
           "context": "Varies",
           "maxOutput": "Varies",
           "modality": "Text",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "nvidia/nemotron-3.5-lightning:free",
@@ -645,7 +637,7 @@
           "context": "1M",
           "maxOutput": "65K",
           "modality": "Text",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "kilo-auto/free",
@@ -653,7 +645,7 @@
           "context": "256K",
           "maxOutput": "32K",
           "modality": "Text",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -661,7 +653,7 @@
           "context": "1M",
           "maxOutput": "131K",
           "modality": "Multimodal",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         },
         {
           "id": "stealth/glyph-cluster",
@@ -669,7 +661,7 @@
           "context": "256K",
           "maxOutput": "256K",
           "modality": "Text (code)",
-          "rateLimit": "200 req/hr"
+          "rateLimit": "—"
         }
       ]
     },
@@ -734,7 +726,7 @@
       "category": "inference_provider",
       "country": "US",
       "flag": "🇺🇸",
-      "url": "https://build.nvidia.com/explore/discover",
+      "url": "https://build.nvidia.com/models",
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "description": "Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per model.",
       "footnoteRef": 15,
@@ -1041,7 +1033,7 @@
     },
     {
       "id": 5,
-      "text": "Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key, at 200 requests per hour per IP ([authentication](https://kilo.ai/docs/gateway/authentication)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it \"may route your requests to providers that log prompts and outputs\". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): \"Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services.\""
+      "text": "Kilo Code's free pool changes frequently, and the /api/gateway/models catalog can lag what is actually served: probe results have confirmed models absent from the catalog still answering. Rows through liquid/lfm-2.5-2.6b:free answered a live request between 2026-08-19 and 2026-08-21; the rows after it were added on 2026-10-05, 2026-10-23 and 2026-10-25 from the catalog, where they are priced at $0, and have not been probed. Free models are reachable with no API key. They share a request allowance counted per IP, and Kilo no longer publishes its size ([usage and billing](https://kilo.ai/docs/gateway/usage-and-billing)). The kilo-auto/free router picks a model from the free pool, and Kilo's docs warn it \"may route your requests to providers that log prompts and outputs\". The NVIDIA free endpoints carry NVIDIA's own condition, quoted on Kilo's [models page](https://kilo.ai/docs/gateway/models-and-providers): \"Trial use only - do not submit personal or confidential data. Your use is logged for security purposes and to improve NVIDIA products and services.\""
     },
     {
       "id": 6,
