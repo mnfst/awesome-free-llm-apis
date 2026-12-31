@@ -660,7 +660,8 @@ Free with NVIDIA Developer Program membership. 100+ models. Rate-limited per mod
 | Model ID | Context | Modality | Rate limit |
 | --- | --- | --- | --- |
 | `nvidia/nemotron-3-ultra-550b-a55b` | 1M | Text | — |
-| + 92 more models | Varies | Text, Image, Video, Speech, Embeddings | — |
+| `moonshotai/kimi-k3.1-pro` | — | Text | — |
+| + 31 more models | Varies | Text, Image, Video, Speech, Embeddings | — |
 
 ### Environment variable
 

@@ -380,7 +380,8 @@ Base URL: `https://integrate.api.nvidia.com/v1`
 | Model Name                          | Context | Max Output | Modality                               | Rate Limit |
 | ----------------------------------- | ------- | ---------- | -------------------------------------- | ---------- |
 | `nvidia/nemotron-3-ultra-550b-a55b` | 1M      | 262K       | Text                                   | —          |
-| + 92 more models                    | Varies  | Varies     | Text, Image, Video, Speech, Embeddings | —          |
+| `moonshotai/kimi-k3.1-pro`          | —       | —          | Text                                   | —          |
+| + 31 more models                    | Varies  | Varies     | Text, Image, Video, Speech, Embeddings | —          |
 
 ### [OpenRouter](https://go.manifest.build/openrouter) 🇺🇸
 
