@@ -740,8 +740,16 @@
           "rateLimit": "—"
         },
         {
+          "id": "moonshotai/kimi-k3.1-pro",
+          "name": "moonshotai/kimi-k3.1-pro",
+          "context": "—",
+          "maxOutput": "—",
+          "modality": "Text",
+          "rateLimit": "—"
+        },
+        {
           "id": null,
-          "name": "+ 92 more models",
+          "name": "+ 31 more models",
           "context": "Varies",
           "maxOutput": "Varies",
           "modality": "Text, Image, Video, Speech, Embeddings",
