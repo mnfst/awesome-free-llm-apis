@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-30T12:21:02.563Z",
+  "generatedAt": "2026-12-31T12:19:51.033Z",
   "summary": {
-    "facts": 449,
-    "sourced": 185,
-    "unsourced": 264,
-    "ok": 177,
-    "quoteMissing": 8,
+    "facts": 488,
+    "sourced": 178,
+    "unsourced": 310,
+    "ok": 178,
+    "quoteMissing": 0,
     "pageError": 0,
     "unverifiable": 0,
     "valueDrift": 0,
     "rowGone": 0,
-    "signals": 8,
+    "signals": 0,
     "modelsGone": 0,
     "modelsNew": 8,
-    "links": 55,
-    "linksBroken": 1,
-    "linkSignals": 1
+    "links": 64,
+    "linksBroken": 0,
+    "linkSignals": 0
   },
   "facts": [
     {
@@ -1483,39 +1483,6 @@
     },
     {
       "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "listed",
-      "value": "yes",
-      "current": "yes",
-      "url": "https://ai-gateway.kilo.ai/api/v1/models",
-      "quote": "\"id\":\"nvidia/nemotron-3-ultra-550b-a55b:free\",\"name\":\"NVIDIA: Nemotron 3 Ultra (free)\"",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
-      "provider": "Kilo Code",
       "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "fact": "listed",
       "value": "yes",
@@ -1528,35 +1495,13 @@
     {
       "provider": "Kilo Code",
       "model": "openrouter/free",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "openrouter/free",
       "fact": "listed",
       "value": "yes",
       "current": "yes",
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
-      "quote": "\"id\":\"openrouter/free\",\"name\":\"OpenRouter Free Models Router\"",
+      "quote": "\"id\":\"openrouter/free\",\"name\":\"OpenRouter: Free Models Router\"",
       "state": "OK",
       "signal": false
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3.5-lightning:free",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "QUOTE_MISSING",
-      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1572,17 +1517,6 @@
     {
       "provider": "Kilo Code",
       "model": "kilo-auto/free",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "QUOTE_MISSING",
-      "signal": true
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "kilo-auto/free",
       "fact": "listed",
       "value": "yes",
       "current": "yes",
@@ -1590,17 +1524,6 @@
       "quote": "\"id\":\"kilo-auto/free\",\"name\":\"Auto Free\"",
       "state": "OK",
       "signal": false
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3.5-super-vl:free",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "subject to rate limiting (200 requests per hour per ip)",
-      "state": "QUOTE_MISSING",
-      "signal": true
     },
     {
       "provider": "Kilo Code",
@@ -1665,6 +1588,17 @@
       "current": "1M",
       "url": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b.md",
       "quote": "context length: 1,048,576 tokens",
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "fact": "listed",
+      "value": "yes",
+      "current": "yes",
+      "url": "https://integrate.api.nvidia.com/v1/models",
+      "quote": "\"id\":\"moonshotai/kimi-k3.1-pro\"",
       "state": "OK",
       "signal": false
     },
@@ -2041,17 +1975,6 @@
       "quote": "Context window 200K tokens",
       "state": "OK",
       "signal": false
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "stealth/glyph-cluster",
-      "fact": "rateLimit",
-      "value": "200 req/hr",
-      "current": "200 req/hr",
-      "url": "https://kilo.ai/docs/gateway/authentication",
-      "quote": "200 requests per hour per IP",
-      "state": "QUOTE_MISSING",
-      "signal": true
     }
   ],
   "catalogs": [
@@ -2139,6 +2062,33 @@
       "signal": false
     },
     {
+      "url": "https://flopmesh.com/broker",
+      "where": [
+        "FLOPMesh url"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://derouter.app/app/#/keys",
+      "where": [
+        "deRouter url"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://dl.new/keys",
+      "where": [
+        "dl.new url"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
       "url": "https://app.gonkabroker.com/signup",
       "where": [
         "Gonka Broker url"
@@ -2151,6 +2101,15 @@
       "url": "https://console.groq.com/keys",
       "where": [
         "Groq url"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://inferdex.dev/signup",
+      "where": [
+        "InferDex url"
       ],
       "httpStatus": 200,
       "state": "OK",
@@ -2193,13 +2152,13 @@
       "signal": false
     },
     {
-      "url": "https://build.nvidia.com/explore/discover",
+      "url": "https://build.nvidia.com/models",
       "where": [
         "NVIDIA NIM url"
       ],
-      "httpStatus": 404,
-      "state": "BROKEN",
-      "signal": true
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
     },
     {
       "url": "https://openrouter.ai/keys",
@@ -2328,7 +2287,7 @@
       "signal": false
     },
     {
-      "url": "https://kilo.ai/docs/gateway/authentication",
+      "url": "https://kilo.ai/docs/gateway/usage-and-billing",
       "where": [
         "footnote 5"
       ],
@@ -2376,15 +2335,6 @@
       "url": "https://siliconflow.cn/pricing",
       "where": [
         "footnote 9"
-      ],
-      "httpStatus": 200,
-      "state": "OK",
-      "signal": false
-    },
-    {
-      "url": "https://api.llm7.io/v1/models",
-      "where": [
-        "footnote 10"
       ],
       "httpStatus": 200,
       "state": "OK",
@@ -2494,8 +2444,8 @@
       "where": [
         "footnote 15"
       ],
-      "httpStatus": 403,
-      "state": "UNCHECKED",
+      "httpStatus": 200,
+      "state": "OK",
       "signal": false
     },
     {
@@ -2565,6 +2515,60 @@
       "url": "https://clod.io/pricing",
       "where": [
         "footnote 20"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://derouter.app/docs#free",
+      "where": [
+        "footnote 21"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://derouter.app/docs#backup",
+      "where": [
+        "footnote 21"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://derouter.app/terms",
+      "where": [
+        "footnote 21"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://dl.new/free",
+      "where": [
+        "footnote 22"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://inferdex.dev/models",
+      "where": [
+        "footnote 23"
+      ],
+      "httpStatus": 200,
+      "state": "OK",
+      "signal": false
+    },
+    {
+      "url": "https://inferdex.dev/docs",
+      "where": [
+        "footnote 23"
       ],
       "httpStatus": 200,
       "state": "OK",
@@ -2820,14 +2824,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 646810,
+      "chars": 646904,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 64761,
+      "chars": 63228,
       "state": "OK",
       "error": null
     },
@@ -2856,6 +2860,13 @@
       "url": "https://build.nvidia.com/nvidia/nemotron-3-ultra-550b-a55b.md",
       "httpStatus": 200,
       "chars": 86769,
+      "state": "OK",
+      "error": null
+    },
+    {
+      "url": "https://integrate.api.nvidia.com/v1/models",
+      "httpStatus": 200,
+      "chars": 3596,
       "state": "OK",
       "error": null
     },
@@ -3357,6 +3368,171 @@
       "fact": "maxOutput"
     },
     {
+      "provider": "FLOPMesh",
+      "model": null,
+      "fact": "freeTier"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-14b",
+      "fact": "listed"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-14b",
+      "fact": "context"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-14b",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-14b",
+      "fact": "modality"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-14b",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-32b-fp8",
+      "fact": "listed"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-32b-fp8",
+      "fact": "context"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-32b-fp8",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-32b-fp8",
+      "fact": "modality"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-32b-fp8",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "fact": "listed"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "fact": "context"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "fact": "modality"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen2.5-14b-instruct",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-4b",
+      "fact": "listed"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-4b",
+      "fact": "context"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-4b",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-4b",
+      "fact": "modality"
+    },
+    {
+      "provider": "FLOPMesh",
+      "model": "qwen/qwen3-4b",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "deRouter",
+      "model": null,
+      "fact": "freeTier"
+    },
+    {
+      "provider": "deRouter",
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "fact": "listed"
+    },
+    {
+      "provider": "deRouter",
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "fact": "context"
+    },
+    {
+      "provider": "deRouter",
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "deRouter",
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "fact": "modality"
+    },
+    {
+      "provider": "deRouter",
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "dl.new",
+      "model": null,
+      "fact": "freeTier"
+    },
+    {
+      "provider": "dl.new",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "fact": "listed"
+    },
+    {
+      "provider": "dl.new",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "fact": "context"
+    },
+    {
+      "provider": "dl.new",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "dl.new",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "fact": "modality"
+    },
+    {
+      "provider": "dl.new",
+      "model": "deepseek/deepseek-v4.1-flash-1214",
+      "fact": "rateLimit"
+    },
+    {
       "provider": "Gonka Broker",
       "model": "MiniMaxAI/MiniMax-M2.7",
       "fact": "listed"
@@ -3392,6 +3568,36 @@
       "fact": "modality"
     },
     {
+      "provider": "InferDex",
+      "model": null,
+      "fact": "freeTier"
+    },
+    {
+      "provider": "InferDex",
+      "model": "inferdex/muse-ember-1.1:free",
+      "fact": "listed"
+    },
+    {
+      "provider": "InferDex",
+      "model": "inferdex/muse-ember-1.1:free",
+      "fact": "context"
+    },
+    {
+      "provider": "InferDex",
+      "model": "inferdex/muse-ember-1.1:free",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "InferDex",
+      "model": "inferdex/muse-ember-1.1:free",
+      "fact": "modality"
+    },
+    {
+      "provider": "InferDex",
+      "model": "inferdex/muse-ember-1.1:free",
+      "fact": "rateLimit"
+    },
+    {
       "provider": "Inpherio",
       "model": null,
       "fact": "freeTier"
@@ -3498,21 +3704,6 @@
     },
     {
       "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "context"
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "maxOutput"
-    },
-    {
-      "provider": "Kilo Code",
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "fact": "modality"
-    },
-    {
-      "provider": "Kilo Code",
       "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "fact": "context"
     },
@@ -3525,6 +3716,11 @@
       "provider": "Kilo Code",
       "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "fact": "modality"
+    },
+    {
+      "provider": "Kilo Code",
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "fact": "rateLimit"
     },
     {
       "provider": "Kilo Code",
@@ -3543,6 +3739,11 @@
     },
     {
       "provider": "Kilo Code",
+      "model": "openrouter/free",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "Kilo Code",
       "model": "nvidia/nemotron-3.5-lightning:free",
       "fact": "context"
     },
@@ -3555,6 +3756,11 @@
       "provider": "Kilo Code",
       "model": "nvidia/nemotron-3.5-lightning:free",
       "fact": "modality"
+    },
+    {
+      "provider": "Kilo Code",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "fact": "rateLimit"
     },
     {
       "provider": "Kilo Code",
@@ -3573,6 +3779,11 @@
     },
     {
       "provider": "Kilo Code",
+      "model": "kilo-auto/free",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "Kilo Code",
       "model": "nvidia/nemotron-3.5-super-vl:free",
       "fact": "context"
     },
@@ -3585,6 +3796,11 @@
       "provider": "Kilo Code",
       "model": "nvidia/nemotron-3.5-super-vl:free",
       "fact": "modality"
+    },
+    {
+      "provider": "Kilo Code",
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "fact": "rateLimit"
     },
     {
       "provider": "Kilo Code",
@@ -3605,6 +3821,11 @@
       "provider": "Kilo Code",
       "model": "stealth/glyph-cluster",
       "fact": "modality"
+    },
+    {
+      "provider": "Kilo Code",
+      "model": "stealth/glyph-cluster",
+      "fact": "rateLimit"
     },
     {
       "provider": "LLM7.io",
@@ -3694,6 +3915,26 @@
     {
       "provider": "NVIDIA NIM",
       "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "fact": "rateLimit"
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "fact": "context"
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "fact": "maxOutput"
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "fact": "modality"
+    },
+    {
+      "provider": "NVIDIA NIM",
+      "model": "moonshotai/kimi-k3.1-pro",
       "fact": "rateLimit"
     },
     {
