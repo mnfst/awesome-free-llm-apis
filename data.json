@@ -562,6 +562,26 @@
       ]
     },
     {
+      "name": "InferDex",
+      "category": "inference_provider",
+      "country": "US",
+      "flag": "🇺🇸",
+      "url": "https://inferdex.dev/signup",
+      "baseUrl": "https://inferdex.dev/v1",
+      "description": "Permanent free models with no credit card required (email verification only). 100M tokens/day and 1 concurrent request on free models (3 concurrent after $5 deposit). OpenAI, Anthropic, and Gemini compatible API.",
+      "footnoteRef": 23,
+      "models": [
+        {
+          "id": "inferdex/muse-ember-1.1:free",
+          "name": "inferdex/muse-ember-1.1:free",
+          "context": "1M",
+          "maxOutput": "65K",
+          "modality": "Text (reasoning)",
+          "rateLimit": "100M TPD, 1 concurrent"
+        }
+      ]
+    },
+    {
       "name": "Inpherio",
       "category": "inference_provider",
       "country": "GB",
@@ -1102,6 +1122,10 @@
     {
       "id": 22,
       "text": "dl.new counts cached input at 2% of a token and fresh input and output in full; the 10M figure assumes a typical coding-agent session with 95.5% of input cached, so sessions with fewer cache hits get fewer tokens. The week resets every Monday at 00:00 UTC; when it is spent, requests pause until the reset, with no overage charges. An Anthropic-style endpoint is at `https://api.dl.new/anthropic` for Claude Code and the Anthropic SDK. Paid plans (from $3/month) add Kimi K3.1, Hy4 Flash and GLM 5.3 Flash. Details on the [free plan page](https://dl.new/free)."
+    },
+    {
+      "id": 23,
+      "text": "The free model `inferdex/muse-ember-1.1:free` requires email verification and no credit card, with a 100,000,000 tokens/day allowance and 1 concurrent request (3 concurrent once account deposits reach $5). Promotional zero-cost models and 120+ pay-as-you-go marketplace models are also listed on the [models page](https://inferdex.dev/models). See the [documentation](https://inferdex.dev/docs) for OpenAI, Anthropic, and Gemini wire compatibility."
     }
   ],
   "glossary": [
