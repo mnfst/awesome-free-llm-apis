@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:19:51.033Z",
+  "generatedAt": "2027-01-01T12:11:09.625Z",
   "summary": {
     "facts": 488,
     "sourced": 178,
@@ -1983,7 +1983,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 491,
+      "size": 489,
       "gone": [],
       "new": [
         "prime-intellect/intellect-4:free",
@@ -2824,14 +2824,14 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 646904,
+      "chars": 647036,
       "state": "OK",
       "error": null
     },
     {
       "url": "https://api.llm7.io/v1/models",
       "httpStatus": 200,
-      "chars": 63228,
+      "chars": 62459,
       "state": "OK",
       "error": null
     },
@@ -2894,7 +2894,7 @@
     {
       "url": "https://siliconflow.cn/pricing",
       "httpStatus": 200,
-      "chars": 5607,
+      "chars": 5524,
       "state": "OK",
       "error": null
     },
