@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T12:11:09.625Z",
+  "generatedAt": "2027-01-02T12:20:02.743Z",
   "summary": {
     "facts": 488,
     "sourced": 178,
@@ -1983,7 +1983,7 @@
       "url": "https://openrouter.ai/api/v1/models",
       "httpStatus": 200,
       "state": "OK",
-      "size": 489,
+      "size": 491,
       "gone": [],
       "new": [
         "prime-intellect/intellect-4:free",
@@ -2824,7 +2824,7 @@
     {
       "url": "https://ai-gateway.kilo.ai/api/v1/models",
       "httpStatus": 200,
-      "chars": 647036,
+      "chars": 651062,
       "state": "OK",
       "error": null
     },
